@@ -1,0 +1,40 @@
+{
+ "cfg": {
+  "nombre": "cv__swin_t__p0",
+  "arq": "swin_t",
+  "tarea": "unificado",
+  "lr": 3e-05,
+  "semilla": 2026,
+  "aumento": "politica",
+  "pc": "DESKTOP-MCONSSA",
+  "epocas": 1,
+  "por_epoca": 32
+ },
+ "minutos": 0.29364513556162514,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.1611174782117208,
+   "perdida": 1.4691452085971832,
+   "val_perdida": 1.5429271459579468,
+   "brecha": 0.07378193736076355,
+   "val_exactitud": 0.40398774714564184,
+   "val_auc": 0.6678373089998375,
+   "pasos_omitidos": 0,
+   "seg_entrenamiento": 1.9797041416168213,
+   "seg_prediccion_val": 7.681347131729126,
+   "ms_por_imagen_prediccion": 16.590382573929
+  }
+ ],
+ "tiempos": {
+  "min_entrenamiento": 0.03299506902694702,
+  "ms_por_imagen_prediccion": 16.590382573929
+ },
+ "final": {
+  "exactitud": 0.40398774714564184,
+  "auc": 0.6678373089998375
+ },
+ "version_corpus": "v2",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

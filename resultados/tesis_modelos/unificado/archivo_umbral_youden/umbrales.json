@@ -1,0 +1,36 @@
+{
+  "criterio": "Youden sobre predicciones fuera de pliegue; se adopta si la ganancia fuera de pliegue >= 0.02",
+  "puntaje": "1 - p(normal) dentro de la region conocida de la radiografia",
+  "umbrales": {
+    "resnet50": {
+      "rodilla": 0.5,
+      "cadera": 0.5,
+      "mandibula": 0.9989351630210876
+    },
+    "densenet121": {
+      "rodilla": 0.5,
+      "cadera": 0.5,
+      "mandibula": 0.9989598393440247
+    },
+    "vgg19_bn": {
+      "rodilla": 0.5,
+      "cadera": 0.5,
+      "mandibula": 0.999512255191803
+    },
+    "efficientnet_b3": {
+      "rodilla": 0.5,
+      "cadera": 0.5,
+      "mandibula": 0.9998005032539368
+    },
+    "swin_t": {
+      "rodilla": 0.5,
+      "cadera": 0.5,
+      "mandibula": 0.9962419271469116
+    },
+    "resnet34_oai": {
+      "rodilla": 0.5,
+      "cadera": 0.5,
+      "mandibula": 0.9966201186180115
+    }
+  }
+}

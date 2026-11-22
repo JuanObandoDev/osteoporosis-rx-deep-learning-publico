@@ -1,0 +1,42 @@
+{
+ "cfg": {
+  "nombre": "pelvixnet_bin__resnet34_oai__s42",
+  "arq": "resnet34_oai",
+  "tarea": "pelvixnet_bin",
+  "lr": 0.0001,
+  "semilla": 42,
+  "epocas": 1,
+  "aumento": "politica",
+  "pc": "DESKTOP-MCONSSA"
+ },
+ "minutos": 0.10539284547170004,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.0921449621518453,
+   "perdida": 0.1205055764876306,
+   "val_exactitud": 0.5,
+   "val_auc": 0.40625,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.5,
+  "auc": 0.40625,
+  "exactitud_balanceada": 0.5,
+  "sensibilidad": 1.0,
+  "especificidad": 0.0,
+  "f1": 0.8,
+  "mcc": 0.0,
+  "auc_roc": 0.40625,
+  "auc_pr": 0.6256565498653095,
+  "prevalencia": 0.6666666666666666,
+  "vp": 16,
+  "vn": 0,
+  "fp": 8,
+  "fn": 0
+ },
+ "version_corpus": "v1",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

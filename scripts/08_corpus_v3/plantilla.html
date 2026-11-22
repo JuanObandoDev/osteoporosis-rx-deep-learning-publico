@@ -1,0 +1,42 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Revisión corpus v3</title>
+<style>
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#111;color:#eee;display:flex;height:100vh}
+#lado{width:330px;padding:14px;background:#1c1c1c;overflow:auto;box-sizing:border-box}
+#vis{flex:1;overflow:auto;display:flex;align-items:center;justify-content:center;cursor:zoom-in}
+#vis img{max-width:100%;max-height:100%}#vis.z{display:block;cursor:zoom-out}#vis.z img{max-width:none;max-height:none}
+.b{display:block;width:100%;margin:5px 0;padding:9px;border:1px solid #555;background:#2a2a2a;color:#eee;border-radius:6px;cursor:pointer;text-align:left;font-size:14px}
+.b.on{background:#2a78d6;border-color:#2a78d6}h3{margin:6px 0}.g{color:#aaa;font-size:13px}#bar{height:6px;background:#333;border-radius:3px;margin:8px 0}#bar div{height:100%;background:#1baf7a;border-radius:3px}
+select,input{width:100%;padding:6px;margin:4px 0;background:#2a2a2a;color:#eee;border:1px solid #555;border-radius:4px;box-sizing:border-box}
+</style></head><body><div id="lado">
+<h3 id="tit"></h3><div class="g" id="pos"></div><div id="bar"><div></div></div>
+<div class="g">Claude: <b id="cc"></b><br><span id="mm"></span></div>
+<p class="g">Tu decisión (tecla):</p>
+<button class="b" data-v="adulto">A — adulto (se conserva)</button>
+<button class="b" data-v="pediatrico">P — pediátrico</button>
+<button class="b" data-v="dudoso">D — dudoso</button>
+<button class="b" data-v="metal">M — metal / osteosíntesis</button>
+<button class="b" data-v="region">R — sin la región</button>
+<p class="g">← / → navegar · Enter = aceptar lo de Claude y avanzar · clic en la imagen = zoom 100 %</p>
+<select id="filtro"><option value="">Todas</option><option value="pend">Solo pendientes</option></select>
+<input id="rev" placeholder="Nombre del revisor">
+<button class="b" id="exp" style="background:#1baf7a;border-color:#1baf7a">Exportar CSV de confirmaciones</button>
+<p class="g" id="res"></p></div><div id="vis"><img id="im"></div>
+<script>
+const D=__DATOS__, K="rev_v3_";let dec={};try{dec=JSON.parse(localStorage.getItem(K+"d")||"{}");document.getElementById("rev").value=localStorage.getItem(K+"r")||""}catch(e){}
+let i=0;const $=x=>document.getElementById(x);
+function lista(){return $("filtro").value=="pend"?D.filter(d=>!dec[d.id]):D}
+function guardar(){try{localStorage.setItem(K+"d",JSON.stringify(dec));localStorage.setItem(K+"r",$("rev").value)}catch(e){}}
+function ver(){const L=lista();if(!L.length){$("tit").textContent="Sin pendientes";return}i=Math.max(0,Math.min(i,L.length-1));const d=L[i];
+$("im").src=d.img;$("tit").textContent=d.id+" · "+d.ds;$("pos").textContent=(i+1)+" / "+L.length;$("cc").textContent=d.c;$("mm").textContent=d.m;
+document.querySelectorAll("[data-v]").forEach(b=>b.classList.toggle("on",dec[d.id]==b.dataset.v));
+const n=Object.keys(dec).length;$("bar").firstChild.style.width=(100*n/D.length)+"%";$("res").textContent=n+" de "+D.length+" confirmadas";$("vis").classList.remove("z")}
+function poner(v){const d=lista()[i];if(!d)return;dec[d.id]=v;guardar();if($("filtro").value!="pend")i++;ver()}
+document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>poner(b.dataset.v));
+document.addEventListener("keydown",e=>{if(e.target.tagName=="INPUT")return;const m={a:"adulto",p:"pediatrico",d:"dudoso",m:"metal",r:"region"}[e.key.toLowerCase()];
+if(m)poner(m);else if(e.key=="ArrowRight"){i++;ver()}else if(e.key=="ArrowLeft"){i--;ver()}else if(e.key=="Enter"){const d=lista()[i];if(d)poner(d.c)}});
+$("vis").onclick=()=>$("vis").classList.toggle("z");$("filtro").onchange=()=>{i=0;ver()};$("rev").oninput=guardar;
+$("exp").onclick=()=>{const f=new Date().toISOString().slice(0,10),r=$("rev").value||"investigador";
+let s="id,clasif_revisor,revisor,fecha_revision\n"+Object.entries(dec).map(([k,v])=>[k,v,r,f].join(",")).join("\n");
+const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([s],{type:"text/csv"}));a.download="confirmaciones_v3.csv";a.click()};
+ver();
+</script></body></html>

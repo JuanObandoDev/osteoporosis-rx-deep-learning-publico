@@ -1,0 +1,86 @@
+{
+ "pc": "TORRE",
+ "fecha": "2026-10-14 00:35",
+ "raiz_drive": "G:\\Mi unidad",
+ "codigo": "C:\\tesis_local\\codigo",
+ "modificaciones": "copia local de verificacionGPU.ipynb: cudnn.benchmark desactivado en ROCm (la busqueda exhaustiva de MIOpen cuelga la RX 9070 XT en Windows); entrenamiento.py sin cambios",
+ "python": "3.12.0",
+ "so": "Windows-11-10.0.26200-SP0",
+ "torch": "2.13.0+rocm10.0.0",
+ "cuda": null,
+ "hip": "7.15.26333",
+ "gpu_disponible": true,
+ "gpu": "AMD Radeon RX 9070 XT",
+ "vram_gb": 17.1,
+ "fp16_error_relativo": 0.0004544415860436857,
+ "corpus": "v1 verificado (SHA-256) en 1 s",
+ "cudnn_benchmark": false,
+ "velocidad": {
+  "resnet50": {
+   "s_por_img": 0.006425905227661133,
+   "vram_gb": 2.46606592,
+   "veces_3050": 4.232866660235528
+  },
+  "densenet121": {
+   "s_por_img": 0.009120738506317139,
+   "vram_gb": 3.208886272,
+   "veces_3050": 3.4865597756119113
+  },
+  "vgg19_bn": {
+   "s_por_img": 0.01852285861968994,
+   "vram_gb": 3.700871168,
+   "veces_3050": 3.903285204754764
+  },
+  "efficientnet_b3": {
+   "s_por_img": 0.016163748502731324,
+   "vram_gb": 4.009422336,
+   "veces_3050": 1.8807518562209167
+  },
+  "swin_t": {
+   "s_por_img": 0.012965947389602661,
+   "vram_gb": 3.848237056,
+   "veces_3050": 3.794554961672394
+  },
+  "resnet34_oai": {
+   "s_por_img": 0.004040053486824036,
+   "vram_gb": 1.12974336,
+   "veces_3050": 3.514804951546049
+  }
+ },
+ "entrenamiento_corto": {
+  "minutos": 0.6274632096290589,
+  "val_exactitud": 0.7972813238770686,
+  "pasos_omitidos": 0
+ },
+ "estimacion_a13_horas": {
+  "esta_pc": 4.3,
+  "rtx3050": 14.0,
+  "por_tarea": [
+   {
+    "tarea": "osteoporosis",
+    "horas_esta_pc": 1.1,
+    "horas_rtx3050": 3.8
+   },
+   {
+    "tarea": "kl",
+    "horas_esta_pc": 2.2,
+    "horas_rtx3050": 7.2
+   },
+   {
+    "tarea": "fracatlas",
+    "horas_esta_pc": 0.3,
+    "horas_rtx3050": 0.9
+   },
+   {
+    "tarea": "pelvixnet",
+    "horas_esta_pc": 0.1,
+    "horas_rtx3050": 0.4
+   },
+   {
+    "tarea": "dental",
+    "horas_esta_pc": 0.5,
+    "horas_rtx3050": 1.8
+   }
+  ]
+ }
+}

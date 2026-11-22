@@ -1,0 +1,13 @@
+{
+ "clave": "efficientnet_b0",
+ "dim": 1280,
+ "parametros_M": 4.007548,
+ "gflops": 2.006348288,
+ "img_s": 290.2332386487262,
+ "vram_inf_gb": 0.999015936,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 1.9895552,
+ "ent_s_por_img": 0.013707280158996582,
+ "ent_min_epoca_kl": 1.3200110793113708,
+ "ent_min_epoca_osteo": 0.22525630394617716
+}

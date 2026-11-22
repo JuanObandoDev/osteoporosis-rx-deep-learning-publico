@@ -1,0 +1,40 @@
+{
+ "cfg": {
+  "nombre": "A__suave_sin_espejo__efficientnet_b3__s43",
+  "arq": "efficientnet_b3",
+  "tarea": "osteoporosis",
+  "epocas": 1,
+  "lr": 0.0001,
+  "semilla": 43,
+  "aumento": {
+   "giro": 5,
+   "escala": 0.05,
+   "desplazamiento": 0.05,
+   "espejo": 0.0,
+   "brillo": 0.05,
+   "contraste": 0.05,
+   "gamma": [
+    0.95,
+    1.05
+   ]
+  }
+ },
+ "minutos": 0.050085302193959555,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.03451550006866455,
+   "perdida": 0.8435626178979874,
+   "val_exactitud": 0.3050847457627119,
+   "val_auc": NaN,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.3050847457627119,
+  "auc": NaN
+ },
+ "version_corpus": "v1",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

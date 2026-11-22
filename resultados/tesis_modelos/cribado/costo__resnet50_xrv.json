@@ -1,0 +1,13 @@
+{
+ "clave": "resnet50_xrv",
+ "dim": 2048,
+ "parametros_M": 23.538642,
+ "gflops": 20.942159872,
+ "img_s": 181.66616960313348,
+ "vram_inf_gb": 1.079809024,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 2.28098048,
+ "ent_s_por_img": 0.019280433654785156,
+ "ent_min_epoca_kl": 1.8567057609558106,
+ "ent_min_epoca_osteo": 0.31684179306030275
+}

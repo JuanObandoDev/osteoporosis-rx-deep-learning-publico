@@ -1,0 +1,13 @@
+{
+ "clave": "resnet18",
+ "dim": 512,
+ "parametros_M": 11.176512,
+ "gflops": 9.474932736,
+ "img_s": 431.8758487851835,
+ "vram_inf_gb": 0.80990464,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 0.769712128,
+ "ent_s_por_img": 0.008665502071380615,
+ "ent_min_epoca_kl": 0.8344878494739533,
+ "ent_min_epoca_osteo": 0.1424030840396881
+}

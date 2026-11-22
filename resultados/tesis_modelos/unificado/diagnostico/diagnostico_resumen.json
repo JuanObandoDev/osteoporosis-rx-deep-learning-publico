@@ -1,0 +1,528 @@
+{
+ "prior": [
+  {
+   "region": "rodilla",
+   "hallazgo_en_muestreo": 0.8888888888888888,
+   "razon_hallazgo_normal": 7.9999999999999964,
+   "hallazgo_en_datos": 0.5575959933222037
+  },
+  {
+   "region": "cadera",
+   "hallazgo_en_muestreo": 0.6666666666666667,
+   "razon_hallazgo_normal": 2.000000000000001,
+   "hallazgo_en_datos": 0.34
+  },
+  {
+   "region": "mandibula",
+   "hallazgo_en_muestreo": 0.7999999999999999,
+   "razon_hallazgo_normal": 3.9999999999999982,
+   "hallazgo_en_datos": 0.927170868347339
+  }
+ ],
+ "calibracion": [
+  {
+   "region": "rodilla",
+   "modelo": "resnet50",
+   "ece": 0.0820209404352282,
+   "brier": 0.11783657222986221,
+   "saturadas": 0.5158597662771286,
+   "prevalencia": 0.5575959933222037
+  },
+  {
+   "region": "rodilla",
+   "modelo": "densenet121",
+   "ece": 0.06942291809782346,
+   "brier": 0.11676432937383652,
+   "saturadas": 0.48497495826377296,
+   "prevalencia": 0.5575959933222037
+  },
+  {
+   "region": "rodilla",
+   "modelo": "vgg19_bn",
+   "ece": 0.07797907134545234,
+   "brier": 0.12107343226671219,
+   "saturadas": 0.48247078464106846,
+   "prevalencia": 0.5575959933222037
+  },
+  {
+   "region": "rodilla",
+   "modelo": "efficientnet_b3",
+   "ece": 0.08683348278860098,
+   "brier": 0.11073637008666992,
+   "saturadas": 0.667779632721202,
+   "prevalencia": 0.5575959933222037
+  },
+  {
+   "region": "rodilla",
+   "modelo": "swin_t",
+   "ece": 0.10437671806374083,
+   "brier": 0.11999043077230453,
+   "saturadas": 0.4515859766277129,
+   "prevalencia": 0.5575959933222037
+  },
+  {
+   "region": "rodilla",
+   "modelo": "resnet34_oai",
+   "ece": 0.08764253512222338,
+   "brier": 0.12493208795785904,
+   "saturadas": 0.5367278797996661,
+   "prevalencia": 0.5575959933222037
+  },
+  {
+   "region": "cadera",
+   "modelo": "resnet50",
+   "ece": 0.0873353726513915,
+   "brier": 0.10223612189292908,
+   "saturadas": 0.695,
+   "prevalencia": 0.34
+  },
+  {
+   "region": "cadera",
+   "modelo": "densenet121",
+   "ece": 0.09134645626581915,
+   "brier": 0.1182718276977539,
+   "saturadas": 0.6075,
+   "prevalencia": 0.34
+  },
+  {
+   "region": "cadera",
+   "modelo": "vgg19_bn",
+   "ece": 0.07519978348082076,
+   "brier": 0.10760917514562607,
+   "saturadas": 0.6175,
+   "prevalencia": 0.34
+  },
+  {
+   "region": "cadera",
+   "modelo": "efficientnet_b3",
+   "ece": 0.0982241062597541,
+   "brier": 0.11501725018024445,
+   "saturadas": 0.8,
+   "prevalencia": 0.34
+  },
+  {
+   "region": "cadera",
+   "modelo": "swin_t",
+   "ece": 0.09994773529368103,
+   "brier": 0.11820712685585022,
+   "saturadas": 0.6525,
+   "prevalencia": 0.34
+  },
+  {
+   "region": "cadera",
+   "modelo": "resnet34_oai",
+   "ece": 0.10327348845421512,
+   "brier": 0.11668447405099869,
+   "saturadas": 0.6675,
+   "prevalencia": 0.34
+  },
+  {
+   "region": "mandibula",
+   "modelo": "resnet50",
+   "ece": 0.07325173325899269,
+   "brier": 0.080204077064991,
+   "saturadas": 0.8333333333333334,
+   "prevalencia": 0.927170868347339
+  },
+  {
+   "region": "mandibula",
+   "modelo": "densenet121",
+   "ece": 0.06398355535098485,
+   "brier": 0.07346211373806,
+   "saturadas": 0.7983193277310925,
+   "prevalencia": 0.927170868347339
+  },
+  {
+   "region": "mandibula",
+   "modelo": "vgg19_bn",
+   "ece": 0.044421002894890406,
+   "brier": 0.06846527010202408,
+   "saturadas": 0.8375350140056023,
+   "prevalencia": 0.927170868347339
+  },
+  {
+   "region": "mandibula",
+   "modelo": "efficientnet_b3",
+   "ece": 0.06187653975660391,
+   "brier": 0.07406249642372131,
+   "saturadas": 0.8543417366946778,
+   "prevalencia": 0.927170868347339
+  },
+  {
+   "region": "mandibula",
+   "modelo": "swin_t",
+   "ece": 0.06335497812396672,
+   "brier": 0.06849005818367004,
+   "saturadas": 0.7086834733893558,
+   "prevalencia": 0.927170868347339
+  },
+  {
+   "region": "mandibula",
+   "modelo": "resnet34_oai",
+   "ece": 0.07298340291536157,
+   "brier": 0.08256717026233673,
+   "saturadas": 0.788515406162465,
+   "prevalencia": 0.927170868347339
+  }
+ ],
+ "dinamica": [
+  {
+   "modelo": "resnet50",
+   "epoca_min_val_perdida": 12,
+   "val_perdida_min": 0.5365932166576386,
+   "val_perdida_final": 0.5576169908046722,
+   "auc_en_min": 0.9722578213859003,
+   "auc_final": 0.9717227746876057,
+   "ba_en_min": 0.8626999195731632,
+   "ba_final": 0.8605699750004348,
+   "perdida_entrenamiento_final": 0.017050320027217444
+  },
+  {
+   "modelo": "densenet121",
+   "epoca_min_val_perdida": 13,
+   "val_perdida_min": 0.5269905984401703,
+   "val_perdida_final": 0.5312747955322266,
+   "auc_en_min": 0.9713923817436723,
+   "auc_final": 0.9717422387877181,
+   "ba_en_min": 0.8424344419329536,
+   "ba_final": 0.8533507239411027,
+   "perdida_entrenamiento_final": 0.034159068010169366
+  },
+  {
+   "modelo": "vgg19_bn",
+   "epoca_min_val_perdida": 13,
+   "val_perdida_min": 0.4965482711791992,
+   "val_perdida_final": 0.5135899126529694,
+   "auc_en_min": 0.9697580656624263,
+   "auc_final": 0.9710758599390577,
+   "ba_en_min": 0.8585460842003471,
+   "ba_final": 0.8663832449249215,
+   "perdida_entrenamiento_final": 0.016832509327324604
+  },
+  {
+   "modelo": "efficientnet_b3",
+   "epoca_min_val_perdida": 3,
+   "val_perdida_min": 0.5433464765548706,
+   "val_perdida_final": 0.5987078547477722,
+   "auc_en_min": 0.9617512278580895,
+   "auc_final": 0.9738602903099662,
+   "ba_en_min": 0.8408143662807868,
+   "ba_final": 0.8656433581016815,
+   "perdida_entrenamiento_final": 0.02088369215362036
+  },
+  {
+   "modelo": "swin_t",
+   "epoca_min_val_perdida": 5,
+   "val_perdida_min": 0.5044727623462677,
+   "val_perdida_final": 0.513830018043518,
+   "auc_en_min": 0.9647858756298998,
+   "auc_final": 0.971701318333251,
+   "ba_en_min": 0.8560341666880127,
+   "ba_final": 0.8808465953264715,
+   "perdida_entrenamiento_final": 0.10449930177519803
+  },
+  {
+   "modelo": "resnet34_oai",
+   "epoca_min_val_perdida": 13,
+   "val_perdida_min": 0.5789088249206543,
+   "val_perdida_final": 0.5916368186473846,
+   "auc_en_min": 0.969033854450822,
+   "auc_final": 0.9695025219743642,
+   "ba_en_min": 0.8337096645250968,
+   "ba_final": 0.8428129995550215,
+   "perdida_entrenamiento_final": 0.035505359957359955
+  }
+ ],
+ "acuerdo": [
+  {
+   "region": "rodilla",
+   "auc_min_individual": 0.902251158061236,
+   "auc_max_individual": 0.9249435092079991,
+   "auc_ensamble": 0.9299683651564795,
+   "correlacion_media": 0.8823709012182841,
+   "errores_de_todas_normal": 64,
+   "errores_de_todas_hallazgo": 11,
+   "errores_de_alguna": 321,
+   "imagenes": 1198
+  },
+  {
+   "region": "cadera",
+   "auc_min_individual": 0.924047459893048,
+   "auc_max_individual": 0.9374721479500892,
+   "auc_ensamble": 0.9449643493761142,
+   "correlacion_media": 0.8838604895676306,
+   "errores_de_todas_normal": 10,
+   "errores_de_todas_hallazgo": 12,
+   "errores_de_alguna": 111,
+   "imagenes": 400
+  },
+  {
+   "region": "mandibula",
+   "auc_min_individual": 0.7520479897745759,
+   "auc_max_individual": 0.8033203578898442,
+   "auc_ensamble": 0.8145189402742273,
+   "correlacion_media": 0.6805692751599925,
+   "errores_de_todas_normal": 31,
+   "errores_de_todas_hallazgo": 0,
+   "errores_de_alguna": 106,
+   "imagenes": 714
+  }
+ ],
+ "cadera_por_fuente": [
+  {
+   "modelo": "resnet50",
+   "fuente": "FracAtlas",
+   "n_fractura": 52,
+   "n_normal": 222,
+   "sensibilidad": 0.6730769230769231,
+   "especificidad": 0.9864864864864865,
+   "auc": 0.9388426888426888
+  },
+  {
+   "modelo": "resnet50",
+   "fuente": "PelviXNet",
+   "n_fractura": 84,
+   "n_normal": 42,
+   "sensibilidad": 0.8809523809523809,
+   "especificidad": 0.5714285714285714,
+   "auc": 0.808390022675737
+  },
+  {
+   "modelo": "densenet121",
+   "fuente": "FracAtlas",
+   "n_fractura": 52,
+   "n_normal": 222,
+   "sensibilidad": 0.6346153846153846,
+   "especificidad": 0.9504504504504504,
+   "auc": 0.9364171864171864
+  },
+  {
+   "modelo": "densenet121",
+   "fuente": "PelviXNet",
+   "n_fractura": 84,
+   "n_normal": 42,
+   "sensibilidad": 0.8214285714285714,
+   "especificidad": 0.5952380952380952,
+   "auc": 0.7919501133786848
+  },
+  {
+   "modelo": "vgg19_bn",
+   "fuente": "FracAtlas",
+   "n_fractura": 52,
+   "n_normal": 222,
+   "sensibilidad": 0.6923076923076923,
+   "especificidad": 0.9774774774774775,
+   "auc": 0.9292273042273043
+  },
+  {
+   "modelo": "vgg19_bn",
+   "fuente": "PelviXNet",
+   "n_fractura": 84,
+   "n_normal": 42,
+   "sensibilidad": 0.8809523809523809,
+   "especificidad": 0.45238095238095233,
+   "auc": 0.7885487528344671
+  },
+  {
+   "modelo": "efficientnet_b3",
+   "fuente": "FracAtlas",
+   "n_fractura": 52,
+   "n_normal": 222,
+   "sensibilidad": 0.6730769230769231,
+   "especificidad": 0.9819819819819819,
+   "auc": 0.9422210672210672
+  },
+  {
+   "modelo": "efficientnet_b3",
+   "fuente": "PelviXNet",
+   "n_fractura": 84,
+   "n_normal": 42,
+   "sensibilidad": 0.8333333333333334,
+   "especificidad": 0.5714285714285714,
+   "auc": 0.7973356009070295
+  },
+  {
+   "modelo": "swin_t",
+   "fuente": "FracAtlas",
+   "n_fractura": 52,
+   "n_normal": 222,
+   "sensibilidad": 0.7692307692307693,
+   "especificidad": 0.9369369369369369,
+   "auc": 0.9472453222453222
+  },
+  {
+   "modelo": "swin_t",
+   "fuente": "PelviXNet",
+   "n_fractura": 84,
+   "n_normal": 42,
+   "sensibilidad": 0.9047619047619048,
+   "especificidad": 0.47619047619047616,
+   "auc": 0.7650226757369614
+  },
+  {
+   "modelo": "resnet34_oai",
+   "fuente": "FracAtlas",
+   "n_fractura": 52,
+   "n_normal": 222,
+   "sensibilidad": 0.6923076923076923,
+   "especificidad": 0.954954954954955,
+   "auc": 0.950883575883576
+  },
+  {
+   "modelo": "resnet34_oai",
+   "fuente": "PelviXNet",
+   "n_fractura": 84,
+   "n_normal": 42,
+   "sensibilidad": 0.7738095238095238,
+   "especificidad": 0.6904761904761905,
+   "auc": 0.8188775510204082
+  }
+ ],
+ "separacion": [
+  {
+   "region": "rodilla",
+   "modelo": "resnet50",
+   "mediana_normal_logit": -4.314690113067627,
+   "mediana_hallazgo_logit": 4.57771110534668,
+   "normales_con_p_mayor_0.5": 0.23018867924528302,
+   "normales_con_p_mayor_0.99": 0.04716981132075472
+  },
+  {
+   "region": "rodilla",
+   "modelo": "densenet121",
+   "mediana_normal_logit": -3.984689235687256,
+   "mediana_hallazgo_logit": 4.467518329620361,
+   "normales_con_p_mayor_0.5": 0.24150943396226415,
+   "normales_con_p_mayor_0.99": 0.045283018867924525
+  },
+  {
+   "region": "rodilla",
+   "modelo": "vgg19_bn",
+   "mediana_normal_logit": -4.017029762268066,
+   "mediana_hallazgo_logit": 4.233181953430176,
+   "normales_con_p_mayor_0.5": 0.22075471698113208,
+   "normales_con_p_mayor_0.99": 0.04150943396226415
+  },
+  {
+   "region": "rodilla",
+   "modelo": "efficientnet_b3",
+   "mediana_normal_logit": -7.37179708480835,
+   "mediana_hallazgo_logit": 5.802311897277832,
+   "normales_con_p_mayor_0.5": 0.19622641509433963,
+   "normales_con_p_mayor_0.99": 0.062264150943396226
+  },
+  {
+   "region": "rodilla",
+   "modelo": "swin_t",
+   "mediana_normal_logit": -2.7364025115966797,
+   "mediana_hallazgo_logit": 4.395797252655029,
+   "normales_con_p_mayor_0.5": 0.2943396226415094,
+   "normales_con_p_mayor_0.99": 0.06037735849056604
+  },
+  {
+   "region": "rodilla",
+   "modelo": "resnet34_oai",
+   "mediana_normal_logit": -3.9648029804229736,
+   "mediana_hallazgo_logit": 4.971216678619385,
+   "normales_con_p_mayor_0.5": 0.22830188679245284,
+   "normales_con_p_mayor_0.99": 0.07169811320754717
+  },
+  {
+   "region": "cadera",
+   "modelo": "resnet50",
+   "mediana_normal_logit": -7.962196350097656,
+   "mediana_hallazgo_logit": 4.79516077041626,
+   "normales_con_p_mayor_0.5": 0.07954545454545454,
+   "normales_con_p_mayor_0.99": 0.022727272727272728
+  },
+  {
+   "region": "cadera",
+   "modelo": "densenet121",
+   "mediana_normal_logit": -6.107624530792236,
+   "mediana_hallazgo_logit": 4.187632083892822,
+   "normales_con_p_mayor_0.5": 0.10606060606060606,
+   "normales_con_p_mayor_0.99": 0.01893939393939394
+  },
+  {
+   "region": "cadera",
+   "modelo": "vgg19_bn",
+   "mediana_normal_logit": -6.234720706939697,
+   "mediana_hallazgo_logit": 3.9519894123077393,
+   "normales_con_p_mayor_0.5": 0.10606060606060606,
+   "normales_con_p_mayor_0.99": 0.01893939393939394
+  },
+  {
+   "region": "cadera",
+   "modelo": "efficientnet_b3",
+   "mediana_normal_logit": -8.522210121154785,
+   "mediana_hallazgo_logit": 7.0142822265625,
+   "normales_con_p_mayor_0.5": 0.08333333333333333,
+   "normales_con_p_mayor_0.99": 0.03409090909090909
+  },
+  {
+   "region": "cadera",
+   "modelo": "swin_t",
+   "mediana_normal_logit": -6.962919235229492,
+   "mediana_hallazgo_logit": 4.956470489501953,
+   "normales_con_p_mayor_0.5": 0.13636363636363635,
+   "normales_con_p_mayor_0.99": 0.045454545454545456
+  },
+  {
+   "region": "cadera",
+   "modelo": "resnet34_oai",
+   "mediana_normal_logit": -6.761863708496094,
+   "mediana_hallazgo_logit": 3.7477002143859863,
+   "normales_con_p_mayor_0.5": 0.08712121212121213,
+   "normales_con_p_mayor_0.99": 0.026515151515151516
+  },
+  {
+   "region": "mandibula",
+   "modelo": "resnet50",
+   "mediana_normal_logit": 5.170167922973633,
+   "mediana_hallazgo_logit": 10.559012413024902,
+   "normales_con_p_mayor_0.5": 0.8269230769230769,
+   "normales_con_p_mayor_0.99": 0.5576923076923077
+  },
+  {
+   "region": "mandibula",
+   "modelo": "densenet121",
+   "mediana_normal_logit": 4.384057521820068,
+   "mediana_hallazgo_logit": 8.837895393371582,
+   "normales_con_p_mayor_0.5": 0.7884615384615384,
+   "normales_con_p_mayor_0.99": 0.5
+  },
+  {
+   "region": "mandibula",
+   "modelo": "vgg19_bn",
+   "mediana_normal_logit": 4.23140811920166,
+   "mediana_hallazgo_logit": 9.222765922546387,
+   "normales_con_p_mayor_0.5": 0.9038461538461539,
+   "normales_con_p_mayor_0.99": 0.4423076923076923
+  },
+  {
+   "region": "mandibula",
+   "modelo": "efficientnet_b3",
+   "mediana_normal_logit": 4.647234916687012,
+   "mediana_hallazgo_logit": 10.325687408447266,
+   "normales_con_p_mayor_0.5": 0.7884615384615384,
+   "normales_con_p_mayor_0.99": 0.5
+  },
+  {
+   "region": "mandibula",
+   "modelo": "swin_t",
+   "mediana_normal_logit": 3.0137734413146973,
+   "mediana_hallazgo_logit": 7.0732421875,
+   "normales_con_p_mayor_0.5": 0.7115384615384616,
+   "normales_con_p_mayor_0.99": 0.36538461538461536
+  },
+  {
+   "region": "mandibula",
+   "modelo": "resnet34_oai",
+   "mediana_normal_logit": 4.057256698608398,
+   "mediana_hallazgo_logit": 8.65248966217041,
+   "normales_con_p_mayor_0.5": 0.8269230769230769,
+   "normales_con_p_mayor_0.99": 0.46153846153846156
+  }
+ ],
+ "representaciones": null
+}

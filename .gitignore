@@ -1,0 +1,31 @@
+# Entornos y cachés
+.venv_gpu/
+.venv*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Archivos temporales de Word y del sistema
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+
+# Documentos personales (no forman parte del proyecto)
+personal/
+
+# Datos: las imágenes y los corpus armonizados no se versionan (se reconstruyen desde Drive / fuentes originales)
+datos/
+*.zip
+*.npz
+!resultados/**/pred__*.npz
+*.pt
+*.pth
+
+# Notas de contexto de sesiones
+documentos/prompt_sesion_*.md
+
+# Videos del entregable final (no van a GitHub)
+video/
+# Presentacion, guion y grabaciones del video final (no van a GitHub)
+documentos/presentacion/

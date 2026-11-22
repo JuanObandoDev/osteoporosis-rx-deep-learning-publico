@@ -1,0 +1,4 @@
+region,datasets_con_etiqueta_de_osteoporosis,imagenes,huella_de_origen_entre_datasets,datasets_con_senal_sobre_azar
+rodilla,2,15425,0.999,2
+cadera,0,627,0.989,2
+mandibula,0,4044,0.99,1

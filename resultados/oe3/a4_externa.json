@@ -1,0 +1,651 @@
+{
+ "n": 264,
+ "capa1": {
+  "anomalias_detectadas": {
+   "valor": 1.0,
+   "ic_inf": 0.3423802239546494,
+   "ic_sup": 1.0,
+   "metodo": "wilson",
+   "k": 2,
+   "n": 2
+  },
+  "validas_aceptadas": {
+   "valor": 0.9961832061068703,
+   "ic_inf": 0.9885496183206107,
+   "ic_sup": 1.0,
+   "metodo": "remuestreo",
+   "k": 261,
+   "n": 262
+  },
+  "anomalias": [
+   {
+    "clave": "mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP25.JPEG",
+    "tipo_anomalia": "metal",
+    "p_capa1_anomalia": 0.9798227
+   },
+   {
+    "clave": "mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N36.jpg",
+    "tipo_anomalia": "metal",
+    "p_capa1_anomalia": 0.9989267
+   }
+  ]
+ },
+ "capa2": {
+  "exactitud": {
+   "valor": 1.0,
+   "ic_inf": 1.0,
+   "ic_sup": 1.0,
+   "metodo": "remuestreo",
+   "k": 262,
+   "n": 262
+  },
+  "por_region": {
+   "rodilla": {
+    "valor": 1.0,
+    "ic_inf": 1.0,
+    "ic_sup": 1.0,
+    "metodo": "remuestreo",
+    "k": 150,
+    "n": 150
+   },
+   "mandibula": {
+    "valor": 1.0,
+    "ic_inf": 1.0,
+    "ic_sup": 1.0,
+    "metodo": "remuestreo",
+    "k": 112,
+    "n": 112
+   }
+  },
+  "confusion": {
+   "mandibula": {
+    "mandibula": 112,
+    "rodilla": 0
+   },
+   "rodilla": {
+    "mandibula": 0,
+    "rodilla": 150
+   }
+  }
+ },
+ "capa3": {
+  "rodilla": {
+   "youden": {
+    "umbral": 0.6160411238670349,
+    "conteos": {
+     "n": 150,
+     "positivos": 123,
+     "tp": 104,
+     "fn": 19,
+     "tn": 9,
+     "fp": 18,
+     "sensibilidad": 0.8455284552845529,
+     "especificidad": 0.3333333333333333,
+     "vpp": 0.8524590163934426,
+     "vpn": 0.32142857142857145,
+     "exactitud": 0.7533333333333333,
+     "exactitud_balanceada": 0.5894308943089431,
+     "f1_macro": 0.5881261595547309,
+     "mcc": 0.17635715175828623,
+     "auc_roc": 0.6531165311653117,
+     "auc_pr": 0.8868255295758468
+    },
+    "metricas": {
+     "sensibilidad": {
+      "valor": 0.8455284552845529,
+      "ic_inf": 0.7796576805018017,
+      "ic_sup": 0.9047619047619048,
+      "metodo": "remuestreo"
+     },
+     "especificidad": {
+      "valor": 0.3333333333333333,
+      "ic_inf": 0.16,
+      "ic_sup": 0.5217391304347826,
+      "metodo": "remuestreo"
+     },
+     "exactitud": {
+      "valor": 0.7533333333333333,
+      "ic_inf": 0.6865,
+      "ic_sup": 0.82,
+      "metodo": "remuestreo"
+     },
+     "exactitud_balanceada": {
+      "valor": 0.5894308943089431,
+      "ic_inf": 0.5001321496340472,
+      "ic_sup": 0.688,
+      "metodo": "remuestreo"
+     },
+     "f1_macro": {
+      "valor": 0.5881261595547309,
+      "ic_inf": 0.4990723562152134,
+      "ic_sup": 0.6793958392704474,
+      "metodo": "remuestreo"
+     },
+     "mcc": {
+      "valor": 0.17635715175828623,
+      "ic_inf": 0.0002709933314523504,
+      "ic_sup": 0.3603038064004441,
+      "metodo": "remuestreo"
+     },
+     "auc_roc": {
+      "valor": 0.6531165311653117,
+      "ic_inf": 0.529672225329447,
+      "ic_sup": 0.7589085226797541,
+      "metodo": "delong"
+     },
+     "auc_pr": {
+      "valor": 0.8868255295758468,
+      "ic_inf": 0.8203396021073021,
+      "ic_sup": 0.9450167951015362,
+      "metodo": "remuestreo"
+     }
+    }
+   },
+   "0_5": {
+    "umbral": 0.5,
+    "conteos": {
+     "n": 150,
+     "positivos": 123,
+     "tp": 106,
+     "fn": 17,
+     "tn": 9,
+     "fp": 18,
+     "sensibilidad": 0.8617886178861789,
+     "especificidad": 0.3333333333333333,
+     "vpp": 0.8548387096774194,
+     "vpn": 0.34615384615384615,
+     "exactitud": 0.7666666666666667,
+     "exactitud_balanceada": 0.5975609756097561,
+     "f1_macro": 0.5989611183255672,
+     "mcc": 0.19803550104562886,
+     "auc_roc": 0.6531165311653117,
+     "auc_pr": 0.8868255295758468
+    },
+    "metricas": {
+     "sensibilidad": {
+      "valor": 0.8617886178861789,
+      "ic_inf": 0.7966101694915254,
+      "ic_sup": 0.9217391304347826,
+      "metodo": "remuestreo"
+     },
+     "especificidad": {
+      "valor": 0.3333333333333333,
+      "ic_inf": 0.16,
+      "ic_sup": 0.5217391304347826,
+      "metodo": "remuestreo"
+     },
+     "exactitud": {
+      "valor": 0.7666666666666667,
+      "ic_inf": 0.7,
+      "ic_sup": 0.8333333333333334,
+      "metodo": "remuestreo"
+     },
+     "exactitud_balanceada": {
+      "valor": 0.5975609756097561,
+      "ic_inf": 0.5079304577345329,
+      "ic_sup": 0.6932938889352385,
+      "metodo": "remuestreo"
+     },
+     "f1_macro": {
+      "valor": 0.5989611183255672,
+      "ic_inf": 0.507295088228554,
+      "ic_sup": 0.688,
+      "metodo": "remuestreo"
+     },
+     "mcc": {
+      "valor": 0.19803550104562886,
+      "ic_inf": 0.016566531383397476,
+      "ic_sup": 0.3821287985556576,
+      "metodo": "remuestreo"
+     },
+     "auc_roc": {
+      "valor": 0.6531165311653117,
+      "ic_inf": 0.529672225329447,
+      "ic_sup": 0.7589085226797541,
+      "metodo": "delong"
+     },
+     "auc_pr": {
+      "valor": 0.8868255295758468,
+      "ic_inf": 0.8203396021073021,
+      "ic_sup": 0.9450167951015362,
+      "metodo": "remuestreo"
+     }
+    }
+   }
+  },
+  "mandibula": {
+   "youden": {
+    "umbral": 0.9967648983001709,
+    "conteos": {
+     "n": 112,
+     "positivos": 107,
+     "tp": 72,
+     "fn": 35,
+     "tn": 1,
+     "fp": 4,
+     "sensibilidad": 0.6728971962616822,
+     "especificidad": 0.2,
+     "vpp": 0.9473684210526315,
+     "vpn": 0.027777777777777776,
+     "exactitud": 0.6517857142857143,
+     "exactitud_balanceada": 0.43644859813084114,
+     "f1_macro": 0.4178328668532587,
+     "mcc": -0.05620487356279393,
+     "auc_roc": 0.6560747663551401,
+     "auc_pr": 0.9801125972090865
+    },
+    "metricas": {
+     "sensibilidad": {
+      "valor": 0.6728971962616822,
+      "ic_inf": 0.5784201295196978,
+      "ic_sup": 0.7619609164420482,
+      "metodo": "remuestreo"
+     },
+     "especificidad": {
+      "valor": 0.2,
+      "ic_inf": 0.03622410822563066,
+      "ic_sup": 0.6244653729700049,
+      "metodo": "wilson"
+     },
+     "exactitud": {
+      "valor": 0.6517857142857143,
+      "ic_inf": 0.5625,
+      "ic_sup": 0.7410714285714286,
+      "metodo": "remuestreo"
+     },
+     "exactitud_balanceada": {
+      "valor": 0.43644859813084114,
+      "ic_inf": 0.30275229357798167,
+      "ic_sup": 0.6806014150943394,
+      "metodo": "remuestreo"
+     },
+     "f1_macro": {
+      "valor": 0.4178328668532587,
+      "ic_inf": 0.3671902810088254,
+      "ic_sup": 0.48553693358162636,
+      "metodo": "remuestreo"
+     },
+     "mcc": {
+      "valor": -0.05620487356279393,
+      "ic_inf": -0.18079459658591523,
+      "ic_sup": 0.13936202145008025,
+      "metodo": "remuestreo"
+     },
+     "auc_roc": {
+      "valor": 0.6560747663551401,
+      "ic_inf": 0.46931956460833973,
+      "ic_sup": 0.8044868600984243,
+      "metodo": "delong"
+     },
+     "auc_pr": {
+      "valor": 0.9801125972090865,
+      "ic_inf": 0.9569716323824455,
+      "ic_sup": 0.995859426392045,
+      "metodo": "remuestreo"
+     }
+    }
+   },
+   "0_5": {
+    "umbral": 0.5,
+    "conteos": {
+     "n": 112,
+     "positivos": 107,
+     "tp": 106,
+     "fn": 1,
+     "tn": 0,
+     "fp": 5,
+     "sensibilidad": 0.9906542056074766,
+     "especificidad": 0.0,
+     "vpp": 0.954954954954955,
+     "vpn": 0.0,
+     "exactitud": 0.9464285714285714,
+     "exactitud_balanceada": 0.4953271028037383,
+     "f1_macro": 0.48623853211009177,
+     "mcc": -0.020517839296401177,
+     "auc_roc": 0.6560747663551401,
+     "auc_pr": 0.9801125972090865
+    },
+    "metricas": {
+     "sensibilidad": {
+      "valor": 0.9906542056074766,
+      "ic_inf": 0.970873786407767,
+      "ic_sup": 1.0,
+      "metodo": "remuestreo"
+     },
+     "especificidad": {
+      "valor": 0.0,
+      "ic_inf": 0.0,
+      "ic_sup": 0.43448246865939283,
+      "metodo": "wilson"
+     },
+     "exactitud": {
+      "valor": 0.9464285714285714,
+      "ic_inf": 0.9017857142857143,
+      "ic_sup": 0.9821428571428571,
+      "metodo": "remuestreo"
+     },
+     "exactitud_balanceada": {
+      "valor": 0.4953271028037383,
+      "ic_inf": 0.4854368932038835,
+      "ic_sup": 0.5,
+      "metodo": "remuestreo"
+     },
+     "f1_macro": {
+      "valor": 0.48623853211009177,
+      "ic_inf": 0.47417840375586856,
+      "ic_sup": 0.4954954954954955,
+      "metodo": "remuestreo"
+     },
+     "mcc": {
+      "valor": -0.020517839296401177,
+      "ic_inf": -0.042835293687811936,
+      "ic_sup": 0.0,
+      "metodo": "remuestreo"
+     },
+     "auc_roc": {
+      "valor": 0.6560747663551401,
+      "ic_inf": 0.46931956460833973,
+      "ic_sup": 0.8044868600984243,
+      "metodo": "delong"
+     },
+     "auc_pr": {
+      "valor": 0.9801125972090865,
+      "ic_inf": 0.9569716323824455,
+      "ic_sup": 0.995859426392045,
+      "metodo": "remuestreo"
+     }
+    }
+   }
+  }
+ },
+ "diferencia": {
+  "rodilla": {
+   "sensibilidad": {
+    "interna": 0.9345794392523364,
+    "externa": 0.8455284552845529,
+    "diferencia": -0.08905098396778355,
+    "ic_inf": -0.16803575786707511,
+    "ic_sup": -0.012460150311535368
+   },
+   "especificidad": {
+    "interna": 0.7866666666666666,
+    "externa": 0.3333333333333333,
+    "diferencia": -0.4533333333333333,
+    "ic_inf": -0.6470307279938775,
+    "ic_sup": -0.25566508491508516
+   },
+   "exactitud_balanceada": {
+    "interna": 0.8606230529595016,
+    "externa": 0.5894308943089431,
+    "diferencia": -0.27119215865055846,
+    "ic_inf": -0.37566619602449014,
+    "ic_sup": -0.1656638917040394
+   },
+   "auc_roc": {
+    "interna": 0.9066666666666666,
+    "externa": 0.6531165311653117,
+    "diferencia": -0.25355013550135497,
+    "ic_inf": -0.3785118667213332,
+    "ic_sup": -0.13510301705415778
+   }
+  },
+  "mandibula": {
+   "sensibilidad": {
+    "interna": 0.7964601769911505,
+    "externa": 0.6728971962616822,
+    "diferencia": -0.12356298072946825,
+    "ic_inf": -0.24274141440456298,
+    "ic_sup": -0.0071562683836087215
+   },
+   "especificidad": {
+    "interna": 0.5,
+    "externa": 0.2,
+    "diferencia": -0.3,
+    "ic_inf": -0.7777777777777778,
+    "ic_sup": 0.27055555555555455
+   },
+   "exactitud_balanceada": {
+    "interna": 0.6482300884955752,
+    "externa": 0.43644859813084114,
+    "diferencia": -0.21178149036473404,
+    "ic_inf": -0.45593814529366,
+    "ic_sup": 0.07758751461165841
+   },
+   "auc_roc": {
+    "interna": 0.7150442477876107,
+    "externa": 0.6560747663551401,
+    "diferencia": -0.058969481432470605,
+    "ic_inf": -0.3034908223868835,
+    "ic_sup": 0.20218186460774265
+   }
+  }
+ },
+ "punta_a_punta": {
+  "destinos": {
+   "anomalia": {
+    "anomalia": 2,
+    "mandibula": 0,
+    "rodilla": 1
+   },
+   "no_radiografia": {
+    "anomalia": 0,
+    "mandibula": 0,
+    "rodilla": 1
+   },
+   "resultado:mandibula": {
+    "anomalia": 0,
+    "mandibula": 112,
+    "rodilla": 0
+   },
+   "resultado:rodilla": {
+    "anomalia": 0,
+    "mandibula": 0,
+    "rodilla": 148
+   }
+  },
+  "anomalias_detenidas": {
+   "valor": 1.0,
+   "ic_inf": 0.3423802239546494,
+   "ic_sup": 1.0,
+   "metodo": "wilson",
+   "k": 2,
+   "n": 2
+  },
+  "anomalias_que_llegan": [],
+  "regiones": {
+   "rodilla": {
+    "sensibilidad": {
+     "valor": 0.8292682926829268,
+     "ic_inf": 0.7560975609756098,
+     "ic_sup": 0.8943089430894309,
+     "metodo": "remuestreo",
+     "k": 102,
+     "n": 123
+    },
+    "especificidad": {
+     "valor": 0.3333333333333333,
+     "ic_inf": 0.14814814814814814,
+     "ic_sup": 0.5185185185185185,
+     "metodo": "remuestreo",
+     "k": 9,
+     "n": 27
+    },
+    "exactitud_balanceada": 0.5813008130081301,
+    "tp": 102,
+    "fn": 21,
+    "tn": 9,
+    "fp": 18,
+    "sin_resultado": {
+     "valor": 0.013333333333333334,
+     "ic_inf": 0.0,
+     "ic_sup": 0.03333333333333333,
+     "metodo": "remuestreo",
+     "k": 2,
+     "n": 150
+    },
+    "sin_resultado_detalle": {
+     "anomalia": 1,
+     "no_radiografia": 1
+    }
+   },
+   "mandibula": {
+    "sensibilidad": {
+     "valor": 0.6728971962616822,
+     "ic_inf": 0.5794392523364486,
+     "ic_sup": 0.7570093457943925,
+     "metodo": "remuestreo",
+     "k": 72,
+     "n": 107
+    },
+    "especificidad": {
+     "valor": 0.2,
+     "ic_inf": 0.03622410822563066,
+     "ic_sup": 0.6244653729700049,
+     "metodo": "wilson",
+     "k": 1,
+     "n": 5
+    },
+    "exactitud_balanceada": 0.43644859813084114,
+    "tp": 72,
+    "fn": 35,
+    "tn": 1,
+    "fp": 4,
+    "sin_resultado": {
+     "valor": 0.0,
+     "ic_inf": 0.0,
+     "ic_sup": 0.0,
+     "metodo": "remuestreo",
+     "k": 0,
+     "n": 112
+    },
+    "sin_resultado_detalle": {}
+   }
+  }
+ },
+ "cadera_por_fuente": {
+  "fracatlas_cadera": {
+   "youden": {
+    "n": 30,
+    "positivos": 4,
+    "tp": 4,
+    "fn": 0,
+    "tn": 25,
+    "fp": 1,
+    "sensibilidad": 1.0,
+    "especificidad": 0.9615384615384616,
+    "vpp": 0.8,
+    "vpn": 1.0,
+    "exactitud": 0.9666666666666667,
+    "exactitud_balanceada": 0.9807692307692308,
+    "f1_macro": 0.934640522875817,
+    "mcc": 0.8770580193070292,
+    "auc_roc": 0.9903846153846154,
+    "auc_pr": 0.95
+   },
+   "0_5": {
+    "n": 30,
+    "positivos": 4,
+    "tp": 3,
+    "fn": 1,
+    "tn": 25,
+    "fp": 1,
+    "sensibilidad": 0.75,
+    "especificidad": 0.9615384615384616,
+    "vpp": 0.75,
+    "vpn": 0.9615384615384616,
+    "exactitud": 0.9333333333333333,
+    "exactitud_balanceada": 0.8557692307692308,
+    "f1_macro": 0.8557692307692308,
+    "mcc": 0.7115384615384616,
+    "auc_roc": 0.9903846153846154,
+    "auc_pr": 0.95
+   },
+   "sens_wilson": [
+    0.5101091596030786,
+    0.9999999999999999
+   ],
+   "esp_wilson": [
+    0.8110722092608273,
+    0.9931780150820144
+   ]
+  },
+  "pelvixnet_cadera": {
+   "youden": {
+    "n": 24,
+    "positivos": 16,
+    "tp": 16,
+    "fn": 0,
+    "tn": 2,
+    "fp": 6,
+    "sensibilidad": 1.0,
+    "especificidad": 0.25,
+    "vpp": 0.7272727272727273,
+    "vpn": 1.0,
+    "exactitud": 0.75,
+    "exactitud_balanceada": 0.625,
+    "f1_macro": 0.6210526315789473,
+    "mcc": 0.42640143271122083,
+    "auc_roc": 0.8828125,
+    "auc_pr": 0.9404777514152514
+   },
+   "0_5": {
+    "n": 24,
+    "positivos": 16,
+    "tp": 15,
+    "fn": 1,
+    "tn": 5,
+    "fp": 3,
+    "sensibilidad": 0.9375,
+    "especificidad": 0.625,
+    "vpp": 0.8333333333333334,
+    "vpn": 0.8333333333333334,
+    "exactitud": 0.8333333333333334,
+    "exactitud_balanceada": 0.78125,
+    "f1_macro": 0.7983193277310925,
+    "mcc": 0.6123724356957945,
+    "auc_roc": 0.8828125,
+    "auc_pr": 0.9404777514152514
+   },
+   "sens_wilson": [
+    0.8063923170025951,
+    1.0
+   ],
+   "esp_wilson": [
+    0.07147921209795555,
+    0.5907245720727483
+   ]
+  }
+ },
+ "anomalias_por_fuente": {
+  "cluj_mandibula": {
+   "detectadas": 4,
+   "n": 4,
+   "particion": "prueba"
+  },
+  "fracatlas_cadera": {
+   "detectadas": 10,
+   "n": 13,
+   "particion": "prueba"
+  },
+  "fracatlas_mano": {
+   "detectadas": 3,
+   "n": 3,
+   "particion": "prueba"
+  },
+  "fracatlas_pierna": {
+   "detectadas": 8,
+   "n": 8,
+   "particion": "prueba"
+  },
+  "mendeley_rodilla": {
+   "detectadas": 2,
+   "n": 2,
+   "particion": "prueba_externa"
+  },
+  "mrkr_rodilla": {
+   "detectadas": 19,
+   "n": 19,
+   "particion": "prueba"
+  }
+ }
+}

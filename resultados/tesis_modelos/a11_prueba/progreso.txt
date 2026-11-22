@@ -1,0 +1,36 @@
+2026-10-11 11:29:54 Inicio | device cuda NVIDIA GeForce RTX 3050 | salida G:\Mi unidad\tesis_modelos\a11_prueba | prueba rapida True
+2026-10-11 11:31:32 Imagenes en memoria: (8778, 512, 512) (2.30 GB)
+2026-10-11 11:32:16 resnet50 E2 [osteoporosis+kl] | ep 1/1 | 0.3 min | osteoporosis 0.348 kl 0.181
+2026-10-11 11:32:40 resnet50 E2 [fracatlas+pelvixnet] | ep 1/1 | 0.0 min | fracatlas 0.529 pelvixnet 0.333
+2026-10-11 11:32:42 resnet50 E2 [dental] | ep 1/1 | 0.0 min | dental 0.494
+2026-10-11 11:32:43 resnet50 / E2 terminado en 1.2 min
+2026-10-11 11:32:44 resnet50 E1 [osteoporosis] | ep 1/1 | 0.0 min | osteoporosis 0.380
+2026-10-11 11:32:46 resnet50 E1 [kl] | ep 1/1 | 0.0 min | kl 0.263
+2026-10-11 11:32:48 resnet50 E1 [fracatlas] | ep 1/1 | 0.0 min | fracatlas 0.583
+2026-10-11 11:32:50 resnet50 E1 [pelvixnet] | ep 1/1 | 0.0 min | pelvixnet 0.208
+2026-10-11 11:32:52 resnet50 E1 [dental] | ep 1/1 | 0.0 min | dental 0.494
+2026-10-11 11:32:53 resnet50 / E1 terminado en 0.2 min
+2026-10-11 11:32:58 resnet50 E3 [osteoporosis+kl+fracatlas+pelvixnet+dental] | ep 1/1 | 0.0 min | osteoporosis 0.411 kl 0.165 fracatlas 0.500 pelvixnet 0.292 dental 0.500
+2026-10-11 11:33:01 resnet50 / E3 terminado en 0.1 min
+2026-10-11 11:33:04 resnet50 E4 [osteoporosis+kl] | ep 1/1 | 0.0 min | osteoporosis 0.360 kl 0.213
+2026-10-11 11:33:08 resnet50 E4 [fracatlas+pelvixnet] | ep 1/1 | 0.0 min | fracatlas 0.512 pelvixnet 0.333
+2026-10-11 11:33:10 resnet50 E4 [dental] | ep 1/1 | 0.0 min | dental 0.500
+2026-10-11 11:33:11 resnet50 / E4 terminado en 0.2 min
+2026-10-11 11:35:13 efficientnet_b3 E2 [osteoporosis+kl] | ep 1/1 | 1.2 min | osteoporosis 0.182 kl 0.188
+2026-10-11 11:36:04 efficientnet_b3 E2 [fracatlas+pelvixnet] | ep 1/1 | 0.0 min | fracatlas 0.696 pelvixnet 0.333
+2026-10-11 11:36:06 efficientnet_b3 E2 [dental] | ep 1/1 | 0.0 min | dental 0.506
+2026-10-11 11:36:07 efficientnet_b3 / E2 terminado en 2.9 min
+2026-10-11 11:36:08 efficientnet_b3 E1 [osteoporosis] | ep 1/1 | 0.0 min | osteoporosis 0.239
+2026-10-11 11:36:11 efficientnet_b3 E1 [kl] | ep 1/1 | 0.0 min | kl 0.234
+2026-10-11 11:36:13 efficientnet_b3 E1 [fracatlas] | ep 1/1 | 0.0 min | fracatlas 0.542
+2026-10-11 11:36:14 efficientnet_b3 E1 [pelvixnet] | ep 1/1 | 0.0 min | pelvixnet 0.333
+2026-10-11 11:36:16 efficientnet_b3 E1 [dental] | ep 1/1 | 0.0 min | dental 0.506
+2026-10-11 11:36:17 efficientnet_b3 / E1 terminado en 0.2 min
+2026-10-11 11:36:23 efficientnet_b3 E3 [osteoporosis+kl+fracatlas+pelvixnet+dental] | ep 1/1 | 0.0 min | osteoporosis 0.241 kl 0.242 fracatlas 0.517 pelvixnet 0.333 dental 0.459
+2026-10-11 11:36:27 efficientnet_b3 / E3 terminado en 0.2 min
+2026-10-11 11:36:30 efficientnet_b3 E4 [osteoporosis+kl] | ep 1/1 | 0.0 min | osteoporosis 0.245 kl 0.225
+2026-10-11 11:36:33 efficientnet_b3 E4 [fracatlas+pelvixnet] | ep 1/1 | 0.0 min | fracatlas 0.521 pelvixnet 0.375
+2026-10-11 11:36:36 efficientnet_b3 E4 [dental] | ep 1/1 | 0.0 min | dental 0.448
+2026-10-11 11:36:37 efficientnet_b3 / E4 terminado en 0.2 min
+2026-10-11 11:36:37 Corridas completas
+2026-10-11 11:39:21 Estrategia elegida: E2

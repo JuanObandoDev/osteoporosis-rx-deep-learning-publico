@@ -1,0 +1,4 @@
+2026-10-11 13:50:10 Inicio | device cuda NVIDIA GeForce RTX 3050 | salida G:\Mi unidad\tesis_modelos\a11_debug | prueba rapida False
+2026-10-11 13:50:12 Imagenes en memoria: (8778, 512, 512) (2.30 GB)
+2026-10-11 13:53:03 Inicio | device cuda NVIDIA GeForce RTX 3050 | salida G:\Mi unidad\tesis_modelos\a11_debug | prueba rapida False
+2026-10-11 13:53:06 Imagenes en memoria: (8778, 512, 512) (2.30 GB)

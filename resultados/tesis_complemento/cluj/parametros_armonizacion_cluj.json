@@ -1,0 +1,12 @@
+{
+ "dataset": "cluj_mandibula",
+ "cadena": [
+  "G3",
+  "I1"
+ ],
+ "zscore_entrenamiento": [
+  121.17595699358661,
+  50.81170254617721
+ ],
+ "lado_base": 1024
+}

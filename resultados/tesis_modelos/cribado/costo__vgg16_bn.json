@@ -1,0 +1,13 @@
+{
+ "clave": "vgg16_bn",
+ "dim": 512,
+ "parametros_M": 138.365992,
+ "gflops": 80.178315264,
+ "img_s": 69.65375577382908,
+ "vram_inf_gb": 2.752802304,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 3.765481984,
+ "ent_s_por_img": 0.05337163805961609,
+ "ent_min_epoca_kl": 5.139688745141029,
+ "ent_min_epoca_osteo": 0.8770739187796911
+}

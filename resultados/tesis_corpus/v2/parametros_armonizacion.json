@@ -1,0 +1,39 @@
+{
+  "version": "v2",
+  "lado_base": 1024,
+  "regiones": {
+    "rodilla": {
+      "geometria": "G0",
+      "intensidad": "I0",
+      "rellenar_a_cuadrado": false
+    },
+    "cadera": {
+      "geometria": "G0",
+      "intensidad": "I0",
+      "rellenar_a_cuadrado": false
+    },
+    "mandibula": {
+      "geometria": "G3",
+      "intensidad": "I1",
+      "rellenar_a_cuadrado": true,
+      "zscore_por_fuente": {
+        "mendeley_mandibula_seg": [
+          116.114332980098,
+          44.209286121408105
+        ],
+        "mendeley_panoramica": [
+          104.28652492786847,
+          41.29042329025631
+        ],
+        "dentex_mandibula": [
+          111.63326274635837,
+          44.98538331544917
+        ],
+        "cluj_mandibula": [
+          121.02576420591994,
+          50.67660136192255
+        ]
+      }
+    }
+  }
+}

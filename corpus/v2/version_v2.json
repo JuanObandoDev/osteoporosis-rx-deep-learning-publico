@@ -1,0 +1,58 @@
+{
+  "version": "v2",
+  "fecha": "2026-10-15",
+  "semilla": 42,
+  "base": "v1",
+  "notebooks": {
+    "complementoMandibulaCluj.ipynb": "auditoria, exploratorio, deduplicacion y armonizacion de Cluj",
+    "corpusV2.ipynb": "este notebook"
+  },
+  "cambios": {
+    "dataset_nuevo": "Cluj-Napoca (Zenodo 15487430, CC BY 4.0, uso no comercial)",
+    "tarea_nueva": "lesion_mandibula: normal (sin hallazgos patologicos, dispositivos ni implantes) vs lesion (periodontitis apical o reabsorcion osea)",
+    "particiones_cluj": "70 / 15 / 15 por grupo, estratificada por etiqueta; otras clinicas = prueba externa",
+    "columna_nueva": "clase_unificada (normal, osteopenia, osteoporosis, fractura, lesion)",
+    "balance": "desbalanceado; pesos clase x fuente en entrenamiento y metricas para datos desbalanceados"
+  },
+  "zscore_cluj": [
+    121.02576420591994,
+    50.67660136192255
+  ],
+  "conteos": {
+    "imagenes": 14377,
+    "por_particion": {
+      "entrenamiento": 10223,
+      "prueba": 2182,
+      "validacion": 1708,
+      "prueba_externa": 264
+    },
+    "por_tarea": {
+      "kl_rodilla": 8260,
+      "sin_etiqueta": 2442,
+      "osteoporosis_rodilla": 1562,
+      "lesion_mandibula": 953,
+      "diagnostico_dental": 678,
+      "fractura_fracatlas": 332,
+      "fractura_pelvixnet": 150
+    },
+    "lesion_mandibula": {
+      "entrenamiento": {
+        "lesion": 545,
+        "normal": 43
+      },
+      "prueba": {
+        "lesion": 117,
+        "normal": 10
+      },
+      "prueba_externa": {
+        "lesion": 107,
+        "normal": 5
+      },
+      "validacion": {
+        "lesion": 117,
+        "normal": 9
+      }
+    }
+  },
+  "checksums_sha256": "4a1d0ff3f1a6f5384d8e8f2c69e69dd0620168306b5dc1433b8d91f8a643f688"
+}

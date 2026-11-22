@@ -1,0 +1,138 @@
+{
+ "capa1": {
+  "umbral": 0.5,
+  "validacion": {
+   "n": 677,
+   "positivos": 54,
+   "sensibilidad": 0.9074074074074074,
+   "especificidad": 1.0
+  },
+  "prueba": {
+   "n": 674,
+   "positivos": 47,
+   "sensibilidad": 0.9361702127659575,
+   "especificidad": 0.9984051036682615
+  },
+  "brier": 0.005480555778799144,
+  "ece": 0.006050691282391764,
+  "brier_platt": 0.006332084612141437,
+  "ece_platt": 0.0073834933093885335,
+  "platt": {
+   "a": 0.7108978191451177,
+   "b": 0.6285205449779862,
+   "umbral_equivalente": 0.6521539246217357
+  },
+  "platt_0_5_prueba": {
+   "sensibilidad": 0.9361702127659575,
+   "especificidad": 0.9984051036682615,
+   "exactitud_balanceada": 0.9672876582171095,
+   "tp": 44,
+   "fn": 3,
+   "tn": 626,
+   "fp": 1
+  },
+  "fraccion_cerca_del_umbral": null
+ },
+ "rodilla": {
+  "umbral": 0.6160411238670349,
+  "validacion": {
+   "n": 187,
+   "positivos": 106,
+   "sensibilidad": 0.9339622641509434,
+   "especificidad": 0.8395061728395061
+  },
+  "prueba": {
+   "n": 182,
+   "positivos": 107,
+   "sensibilidad": 0.9345794392523364,
+   "especificidad": 0.7866666666666666
+  },
+  "brier": 0.10947536881759086,
+  "ece": 0.10243044666402382,
+  "brier_platt": 0.1056773608417552,
+  "ece_platt": 0.05966161987683287,
+  "platt": {
+   "a": 0.3093997972958939,
+   "b": 0.1304873706687923,
+   "umbral_equivalente": 0.5687529111094581
+  },
+  "platt_0_5_prueba": {
+   "sensibilidad": 0.9626168224299065,
+   "especificidad": 0.76,
+   "exactitud_balanceada": 0.8613084112149533,
+   "tp": 103,
+   "fn": 4,
+   "tn": 57,
+   "fp": 18
+  },
+  "fraccion_cerca_del_umbral": 0.016483516483516484
+ },
+ "cadera": {
+  "umbral": 0.10185714811086655,
+  "validacion": {
+   "n": 56,
+   "positivos": 16,
+   "sensibilidad": 1.0,
+   "especificidad": 0.925
+  },
+  "prueba": {
+   "n": 54,
+   "positivos": 20,
+   "sensibilidad": 1.0,
+   "especificidad": 0.7941176470588235
+  },
+  "brier": 0.09386131956066744,
+  "ece": 0.10334483043423595,
+  "brier_platt": 0.09791184972215124,
+  "ece_platt": 0.10867542548072612,
+  "platt": {
+   "a": 1.1994144503156583,
+   "b": 0.8787106712551549,
+   "umbral_equivalente": 0.15031608547873399
+  },
+  "platt_0_5_prueba": {
+   "sensibilidad": 0.95,
+   "especificidad": 0.8235294117647058,
+   "exactitud_balanceada": 0.8867647058823529,
+   "tp": 19,
+   "fn": 1,
+   "tn": 28,
+   "fp": 6
+  },
+  "fraccion_cerca_del_umbral": 0.018518518518518517
+ },
+ "mandibula": {
+  "umbral": 0.9967648983001709,
+  "validacion": {
+   "n": 118,
+   "positivos": 109,
+   "sensibilidad": 0.7889908256880734,
+   "especificidad": 0.4444444444444444
+  },
+  "prueba": {
+   "n": 123,
+   "positivos": 113,
+   "sensibilidad": 0.7964601769911505,
+   "especificidad": 0.5
+  },
+  "brier": 0.0888031083040491,
+  "ece": 0.09065613732105349,
+  "brier_platt": 0.07532777461393635,
+  "ece_platt": 0.03484983142495777,
+  "platt": {
+   "a": 0.14514478213473384,
+   "b": 1.4545125462890436,
+   "umbral_equivalente": 0.9077325302586857
+  },
+  "platt_0_5_prueba": {
+   "sensibilidad": 0.9911504424778761,
+   "especificidad": 0.0,
+   "exactitud_balanceada": 0.49557522123893805,
+   "tp": 112,
+   "fn": 1,
+   "tn": 0,
+   "fp": 10
+  },
+  "fraccion_cerca_del_umbral": 0.8699186991869918
+ }
+}

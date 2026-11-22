@@ -1,0 +1,29 @@
+{
+ "cfg": {
+  "nombre": "A__sin__resnet50__s42",
+  "arq": "resnet50",
+  "tarea": "osteoporosis",
+  "epocas": 1,
+  "lr": 0.0001,
+  "semilla": 42,
+  "aumento": "sin"
+ },
+ "minutos": 0.5017558813095093,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.4860798398653666,
+   "perdida": 1.0451287627220154,
+   "val_exactitud": 0.5,
+   "val_auc": NaN,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.5,
+  "auc": NaN
+ },
+ "version_corpus": "v1",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

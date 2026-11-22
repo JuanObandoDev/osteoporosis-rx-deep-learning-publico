@@ -1,0 +1,129 @@
+clave,region,dataset,hallazgo,p_media
+cluj_mandibula::test/images/v28.jpg,mandibula,cluj_mandibula,0,0.99901253
+cluj_mandibula::test/images/v36.jpg,mandibula,cluj_mandibula,0,0.988734
+cluj_mandibula::test/images/v39.jpg,mandibula,cluj_mandibula,0,0.9790845
+cluj_mandibula::test/images/v52.jpg,mandibula,cluj_mandibula,0,0.9394936
+cluj_mandibula::test/images/v63.jpg,mandibula,cluj_mandibula,0,0.98497015
+cluj_mandibula::train/images/1067.jpg,mandibula,cluj_mandibula,0,0.9944723
+cluj_mandibula::train/images/1072.jpg,mandibula,cluj_mandibula,0,0.99846596
+cluj_mandibula::train/images/1218.jpg,mandibula,cluj_mandibula,0,0.902992
+cluj_mandibula::train/images/1364.jpg,mandibula,cluj_mandibula,0,0.9999895
+cluj_mandibula::train/images/137.jpg,mandibula,cluj_mandibula,0,0.9578207
+cluj_mandibula::train/images/1395.jpg,mandibula,cluj_mandibula,0,0.9721723
+cluj_mandibula::train/images/1416.jpg,mandibula,cluj_mandibula,0,0.99601215
+cluj_mandibula::train/images/1458.jpg,mandibula,cluj_mandibula,0,0.98756915
+cluj_mandibula::train/images/1524.jpg,mandibula,cluj_mandibula,0,0.9808614
+cluj_mandibula::train/images/1534.jpg,mandibula,cluj_mandibula,0,0.99949044
+cluj_mandibula::train/images/156.jpg,mandibula,cluj_mandibula,0,0.992147
+cluj_mandibula::train/images/204.jpg,mandibula,cluj_mandibula,0,0.9969926
+cluj_mandibula::train/images/207.jpg,mandibula,cluj_mandibula,0,0.97267336
+cluj_mandibula::train/images/213.jpg,mandibula,cluj_mandibula,0,0.97892994
+cluj_mandibula::train/images/259.jpg,mandibula,cluj_mandibula,0,0.97806835
+cluj_mandibula::train/images/263.jpg,mandibula,cluj_mandibula,0,0.9362425
+cluj_mandibula::train/images/284.jpg,mandibula,cluj_mandibula,0,0.9181697
+cluj_mandibula::train/images/603.jpg,mandibula,cluj_mandibula,0,0.87185764
+cluj_mandibula::train/images/607.jpg,mandibula,cluj_mandibula,0,0.9993746
+cluj_mandibula::train/images/654.jpg,mandibula,cluj_mandibula,0,0.9594899
+cluj_mandibula::train/images/761.jpg,mandibula,cluj_mandibula,0,0.980906
+cluj_mandibula::train/images/777.jpg,mandibula,cluj_mandibula,0,0.9830758
+cluj_mandibula::train/images/849.jpg,mandibula,cluj_mandibula,0,0.9580817
+cluj_mandibula::train/images/964.jpg,mandibula,cluj_mandibula,0,0.991082
+cluj_mandibula::valid/images/470.jpg,mandibula,cluj_mandibula,0,0.9848068
+cluj_mandibula::valid/images/990.jpg,mandibula,cluj_mandibula,0,0.9985288
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0001578.jpg,cadera,fracatlas_cadera,1,0.058957975
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0001730.jpg,cadera,fracatlas_cadera,1,0.023101816
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0001916.jpg,cadera,fracatlas_cadera,1,0.14501564
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0002457.jpg,cadera,fracatlas_cadera,1,0.12971993
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0002535.jpg,cadera,fracatlas_cadera,1,0.0022344987
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0002594.jpg,cadera,fracatlas_cadera,1,0.0030347605
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0003767.jpg,cadera,fracatlas_cadera,1,0.078639954
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0003821.jpg,cadera,fracatlas_cadera,1,0.12306709
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001575.jpg,cadera,fracatlas_cadera,0,0.804113
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal1.png,cadera,pelvixnet_cadera,0,0.9949055
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal194.png,cadera,pelvixnet_cadera,0,0.9995425
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal241.png,cadera,pelvixnet_cadera,0,0.8795843
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal250.png,cadera,pelvixnet_cadera,0,0.93687063
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal419.png,cadera,pelvixnet_cadera,0,0.98006773
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal643.png,cadera,pelvixnet_cadera,0,0.85931426
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal771.png,cadera,pelvixnet_cadera,0,0.9995727
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal802.png,cadera,pelvixnet_cadera,0,0.980635
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal885.png,cadera,pelvixnet_cadera,0,0.82492965
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/pelvicfx1879.png,cadera,pelvixnet_cadera,1,0.11767603
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/pelvicfx2157.png,cadera,pelvixnet_cadera,1,0.10900099
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/pelvicfx2267.png,cadera,pelvixnet_cadera,1,0.026783705
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/pelvicfx3173.png,cadera,pelvixnet_cadera,1,0.060975004
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/N26_aug_6.jpeg,rodilla,zenodo_rodilla,0,0.7935281
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 711.jpg,rodilla,zenodo_rodilla,0,0.9337321
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 711_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.7709322
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 724_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.92559975
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 731_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.98844737
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 734.jpg,rodilla,zenodo_rodilla,0,0.9834555
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 734_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.8795642
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 742_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.98462176
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 745.jpg,rodilla,zenodo_rodilla,0,0.96580106
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 746_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.786267
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 747_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.90223575
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 751_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.99001366
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 758.jpg,rodilla,zenodo_rodilla,0,0.9567906
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 758_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.9664255
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 779.jpg,rodilla,zenodo_rodilla,1,0.010043502
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N13_aug_4.jpeg,rodilla,zenodo_rodilla,0,0.9760237
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N13_aug_5.jpeg,rodilla,zenodo_rodilla,0,0.87456805
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N14_aug_2.jpeg,rodilla,zenodo_rodilla,0,0.9998117
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N14_aug_3.jpeg,rodilla,zenodo_rodilla,0,0.97524214
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N16_aug_1.jpeg,rodilla,zenodo_rodilla,0,0.8799607
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N17_aug_3.jpeg,rodilla,zenodo_rodilla,0,0.9099173
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N19_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.8487974
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N19_aug_6.jpeg,rodilla,zenodo_rodilla,0,0.97839785
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N20_aug_5.jpeg,rodilla,zenodo_rodilla,0,0.98650557
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N23_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.9859464
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N23_aug_2.jpeg,rodilla,zenodo_rodilla,0,0.9931579
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N24_aug_1.jpeg,rodilla,zenodo_rodilla,0,0.9436727
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 111_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.9335782
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 114.jpg,rodilla,zenodo_rodilla,0,0.9989466
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 121_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.92968464
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 157_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.96236444
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 167_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.9420175
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 180_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.9102473
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 192_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.9842725
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 199_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.9971691
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 209_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.99603415
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 248_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.8962543
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 250_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.83613735
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 295_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.9696674
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 313_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.8595848
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 35_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.8955186
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 372.png,rodilla,zenodo_rodilla,0,0.73773885
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 391.JPEG,rodilla,zenodo_rodilla,0,0.9340024
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 398_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.98358864
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 404.png,rodilla,zenodo_rodilla,0,0.9946172
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 404_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.96624225
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 412_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.8755047
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 415_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.99719214
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 417_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.8972471
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 451_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.84600765
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 453_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.90767473
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 470_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.9200334
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 473_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.98228186
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 474_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.93736833
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 477_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.9780846
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 481_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.94621414
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 515_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.8624796
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 66_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.9211426
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 95_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.995333
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 102_aug_0.jpeg,rodilla,zenodo_rodilla,1,0.0024261475
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 122.jpg,rodilla,zenodo_rodilla,1,0.019090056
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 122_aug_0.jpeg,rodilla,zenodo_rodilla,1,0.0035129588
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 147_aug_0.jpeg,rodilla,zenodo_rodilla,1,0.13695534
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 294_aug_0.jpeg,rodilla,zenodo_rodilla,1,0.01801899
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 301_aug_0.jpeg,rodilla,zenodo_rodilla,1,0.01706021
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 486_aug_0.jpeg,rodilla,zenodo_rodilla,1,0.038381875
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 487_aug_0.jpeg,rodilla,zenodo_rodilla,1,0.11618343
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/N30_aug_2.jpeg,rodilla,zenodo_rodilla,0,0.97669697
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 589_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.9004385
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 659_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.989198
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 693_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.9775066
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 695_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.97329944
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 700_aug_0.jpeg,rodilla,zenodo_rodilla,0,0.9321223
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 582_aug_0.jpeg,rodilla,zenodo_rodilla,1,0.0060044727
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 680_aug_0.jpeg,rodilla,zenodo_rodilla,1,0.17488183

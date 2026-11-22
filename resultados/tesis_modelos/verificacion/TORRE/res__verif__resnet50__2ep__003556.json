@@ -1,0 +1,37 @@
+{
+ "cfg": {
+  "nombre": "verif__resnet50__2ep__003556",
+  "arq": "resnet50",
+  "tarea": "osteoporosis",
+  "epocas": 2,
+  "lr": 0.0001,
+  "semilla": 42,
+  "aumento": "sin"
+ },
+ "minutos": 0.6274632096290589,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.48265499671300255,
+   "perdida": 0.6599938403214177,
+   "val_exactitud": 0.8148975902417704,
+   "val_auc": 0.9027286606122525,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 2,
+   "min": 0.6169065793355306,
+   "perdida": 0.39257022438030087,
+   "val_exactitud": 0.7972813238770686,
+   "val_auc": 0.9129886511254721,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.7972813238770686,
+  "auc": 0.9129886511254721
+ },
+ "version_corpus": "v1",
+ "torch": "2.13.0+rocm10.0.0",
+ "gpu": "AMD Radeon RX 9070 XT"
+}

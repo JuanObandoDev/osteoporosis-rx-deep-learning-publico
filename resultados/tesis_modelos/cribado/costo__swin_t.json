@@ -1,0 +1,13 @@
+{
+ "clave": "swin_t",
+ "dim": 768,
+ "parametros_M": 27.519354,
+ "gflops": 25.502541696,
+ "img_s": 71.35378807304149,
+ "vram_inf_gb": 2.208039424,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 3.71115008,
+ "ent_s_por_img": 0.040555983781814575,
+ "ent_min_epoca_kl": 3.9055412381887438,
+ "ent_min_epoca_osteo": 0.6664700001478195
+}

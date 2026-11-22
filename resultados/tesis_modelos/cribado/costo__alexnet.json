@@ -1,0 +1,13 @@
+{
+ "clave": "alexnet",
+ "dim": 256,
+ "parametros_M": 61.10084,
+ "gflops": 3.64871136,
+ "img_s": 660.2124688078661,
+ "vram_inf_gb": 0.580405248,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 0.413989376,
+ "ent_s_por_img": 0.003441840410232544,
+ "ent_min_epoca_kl": 0.33144923150539396,
+ "ent_min_epoca_osteo": 0.05656091074148814
+}

@@ -1,0 +1,182 @@
+{
+ "cfg": {
+  "nombre": "dental__efficientnet_b3__s43",
+  "arq": "efficientnet_b3",
+  "tarea": "dental",
+  "lr": 0.0001,
+  "semilla": 43,
+  "epocas": 20,
+  "aumento": "politica",
+  "pc": "TORRE"
+ },
+ "minutos": 4.601330208778381,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.22166691223780313,
+   "perdida": 0.7123128185669582,
+   "val_exactitud": 0.5715576895588689,
+   "val_auc": 0.6219459975297239,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 2,
+   "min": 0.43848838408788043,
+   "perdida": 0.688320275147756,
+   "val_exactitud": 0.5904145787061471,
+   "val_auc": 0.6641004910315053,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 3,
+   "min": 0.70697474082311,
+   "perdida": 0.6093201448520025,
+   "val_exactitud": 0.6427881820747388,
+   "val_auc": 0.7014248686978639,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 4,
+   "min": 0.9469961841901143,
+   "perdida": 0.5399832531809807,
+   "val_exactitud": 0.6049085443513509,
+   "val_auc": 0.6970895445291083,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 5,
+   "min": 1.1608267943064372,
+   "perdida": 0.5017627860109012,
+   "val_exactitud": 0.6452899836994765,
+   "val_auc": 0.711897595329199,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 6,
+   "min": 1.3742030580838522,
+   "perdida": 0.44072226583957674,
+   "val_exactitud": 0.6511488215335502,
+   "val_auc": 0.6814157105342247,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 7,
+   "min": 1.6146869818369547,
+   "perdida": 0.40051055550575254,
+   "val_exactitud": 0.6427288544461304,
+   "val_auc": 0.6828830119042383,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 8,
+   "min": 1.8745854854583741,
+   "perdida": 0.3543210243185361,
+   "val_exactitud": 0.635367948351439,
+   "val_auc": 0.6719571130847664,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 9,
+   "min": 2.0876640399297077,
+   "perdida": 0.32129372482498486,
+   "val_exactitud": 0.6155685838336192,
+   "val_auc": 0.6722247488491593,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 10,
+   "min": 2.2994229356447855,
+   "perdida": 0.2628522070745627,
+   "val_exactitud": 0.6303046257660054,
+   "val_auc": 0.6711190758272126,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 11,
+   "min": 2.509819428126017,
+   "perdida": 0.28149933069944383,
+   "val_exactitud": 0.6463029892997464,
+   "val_auc": 0.6865944161315624,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 12,
+   "min": 2.779397471745809,
+   "perdida": 0.23811748636265595,
+   "val_exactitud": 0.6281255222764657,
+   "val_auc": 0.6884721512109484,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 13,
+   "min": 2.998946503798167,
+   "perdida": 0.2038377252717813,
+   "val_exactitud": 0.6481996087966017,
+   "val_auc": 0.692326091099676,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 14,
+   "min": 3.2039819955825806,
+   "perdida": 0.16327363749345145,
+   "val_exactitud": 0.6373123217846095,
+   "val_auc": 0.6897564221679788,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 15,
+   "min": 3.4142748713493347,
+   "perdida": 0.15161872978011767,
+   "val_exactitud": 0.638032676181261,
+   "val_auc": 0.6957438499655481,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 16,
+   "min": 3.6725292801856995,
+   "perdida": 0.14850417512158554,
+   "val_exactitud": 0.6192070823895706,
+   "val_auc": 0.6861713996826025,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 17,
+   "min": 3.9220794081687926,
+   "perdida": 0.1592705602447192,
+   "val_exactitud": 0.6309514880756035,
+   "val_auc": 0.6800218485654808,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 18,
+   "min": 4.12880654335022,
+   "perdida": 0.16098307898888986,
+   "val_exactitud": 0.62269995400302,
+   "val_auc": 0.6835749778261571,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 19,
+   "min": 4.343866078058879,
+   "perdida": 0.16949570123106242,
+   "val_exactitud": 0.6290901462923869,
+   "val_auc": 0.6881127127589391,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 20,
+   "min": 4.581448070208231,
+   "perdida": 0.16221277005970478,
+   "val_exactitud": 0.6424704329671901,
+   "val_auc": 0.6870443458533081,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.6424704329671901,
+  "auc": 0.6870443458533081
+ },
+ "version_corpus": "v1",
+ "torch": "2.13.0+rocm10.0.0",
+ "gpu": "AMD Radeon RX 9070 XT"
+}

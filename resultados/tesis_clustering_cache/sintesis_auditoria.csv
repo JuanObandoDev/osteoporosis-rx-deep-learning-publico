@@ -1,0 +1,10 @@
+region,dataset,etiqueta,imagenes,distintas,conflictos_etiqueta,fuga_entre_particiones,tamanos,tamano_mas_comun
+rodilla,Zenodo,osteoporosis (3 clases),5400,3394,105,529 grupos,1,224x224
+rodilla,Mendeley-rod,osteoporosis (3 clases),239,215,8,sin particion,12,1994x2430
+rodilla,Kaggle,grado KL (5),9786,8260 rodillas / 4130 pacientes,0,0 pacientes,1,224x224
+cadera,FracAtlas,fractura (2),337,332,0,2 grupos,4,454x373
+cadera,Mendeley-cad,sin etiqueta,140,140,-,sin particion,8,512x327
+cadera,PelviXNet,fractura (3),150,150,0,sin particion,43,2308x2688
+mandibula,Mendeley-seg,sin etiqueta,116,115,-,sin particion,96,1100x2900
+mandibula,Mendeley-pan,sin etiqueta,275,149,-,113 grupos,3,1309x2888
+mandibula,DENTEX,diagnosticos dentales,3653,2716,0,633 grupos,365,1504x2872

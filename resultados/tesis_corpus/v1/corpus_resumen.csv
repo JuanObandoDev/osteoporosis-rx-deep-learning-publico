@@ -1,0 +1,36 @@
+region,tarea,dataset,etiqueta,entrenamiento,validacion,prueba,prueba_externa,total
+cadera,fractura_fracatlas,fracatlas_cadera,fracturada,40,12,8,0,60
+cadera,fractura_fracatlas,fracatlas_cadera,no_fracturada,182,40,50,0,272
+cadera,fractura_pelvixnet,pelvixnet_cadera,fractura_cadera,34,8,8,0,50
+cadera,fractura_pelvixnet,pelvixnet_cadera,fractura_pelvis,34,8,8,0,50
+cadera,fractura_pelvixnet,pelvixnet_cadera,normal,34,8,8,0,50
+cadera,sin_etiqueta,mendeley_cadera,,117,23,0,0,140
+mandibula,diagnostico_dental,dentex_mandibula,Caries,132,23,25,0,180
+mandibula,diagnostico_dental,dentex_mandibula,Caries;Deep Caries,105,25,28,0,158
+mandibula,diagnostico_dental,dentex_mandibula,Caries;Deep Caries;Impacted,45,13,10,0,68
+mandibula,diagnostico_dental,dentex_mandibula,Caries;Deep Caries;Impacted;Periapical Lesion,19,1,7,0,27
+mandibula,diagnostico_dental,dentex_mandibula,Caries;Deep Caries;Periapical Lesion,31,6,4,0,41
+mandibula,diagnostico_dental,dentex_mandibula,Caries;Impacted,88,18,16,0,122
+mandibula,diagnostico_dental,dentex_mandibula,Caries;Impacted;Periapical Lesion,8,2,2,0,12
+mandibula,diagnostico_dental,dentex_mandibula,Caries;Periapical Lesion,12,2,1,0,15
+mandibula,diagnostico_dental,dentex_mandibula,Deep Caries,5,5,4,0,14
+mandibula,diagnostico_dental,dentex_mandibula,Deep Caries;Impacted,3,1,0,0,4
+mandibula,diagnostico_dental,dentex_mandibula,Deep Caries;Impacted;Periapical Lesion,2,1,0,0,3
+mandibula,diagnostico_dental,dentex_mandibula,Deep Caries;Periapical Lesion,5,1,0,0,6
+mandibula,diagnostico_dental,dentex_mandibula,Impacted,11,3,2,0,16
+mandibula,diagnostico_dental,dentex_mandibula,Impacted;Periapical Lesion,1,0,1,0,2
+mandibula,diagnostico_dental,dentex_mandibula,Periapical Lesion,6,2,2,0,10
+mandibula,sin_etiqueta,dentex_mandibula,,1732,303,3,0,2038
+mandibula,sin_etiqueta,mendeley_mandibula_seg,,98,17,0,0,115
+mandibula,sin_etiqueta,mendeley_panoramica,,127,22,0,0,149
+rodilla,kl_rodilla,kaggle_rodilla_kl,0,2286,328,639,0,3253
+rodilla,kl_rodilla,kaggle_rodilla_kl,1,1046,153,296,0,1495
+rodilla,kl_rodilla,kaggle_rodilla_kl,2,1516,212,447,0,2175
+rodilla,kl_rodilla,kaggle_rodilla_kl,3,757,106,223,0,1086
+rodilla,kl_rodilla,kaggle_rodilla_kl,4,173,27,51,0,251
+rodilla,osteoporosis_rodilla,mendeley_rodilla,normal,0,0,0,28,28
+rodilla,osteoporosis_rodilla,mendeley_rodilla,osteopenia,0,0,0,86,86
+rodilla,osteoporosis_rodilla,mendeley_rodilla,osteoporosis,0,0,0,38,38
+rodilla,osteoporosis_rodilla,zenodo_rodilla,normal,436,94,94,0,624
+rodilla,osteoporosis_rodilla,zenodo_rodilla,osteopenia,158,34,34,0,226
+rodilla,osteoporosis_rodilla,zenodo_rodilla,osteoporosis,392,84,84,0,560

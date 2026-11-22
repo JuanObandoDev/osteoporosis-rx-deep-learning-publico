@@ -1,0 +1,180 @@
+{
+ "version": 1,
+ "fecha": "2026-11-12",
+ "configuracion": [
+  {
+   "posicion": "Capa 1",
+   "arquitectura": "EfficientNet-B3",
+   "semilla": 44,
+   "umbral": 0.5
+  },
+  {
+   "posicion": "Capa 2",
+   "arquitectura": "ResNet34-OAI",
+   "semilla": 44,
+   "umbral": null
+  },
+  {
+   "posicion": "Rodilla",
+   "arquitectura": "Swin-T",
+   "semilla": 44,
+   "umbral": 0.6160411238670349
+  },
+  {
+   "posicion": "Cadera",
+   "arquitectura": "EfficientNet-B3",
+   "semilla": 43,
+   "umbral": 0.10185714811086655
+  },
+  {
+   "posicion": "Mandíbula",
+   "arquitectura": "EfficientNet-B3",
+   "semilla": 43,
+   "umbral": 0.9967648983001709
+  }
+ ],
+ "capa0": {
+  "limite_distancia": 0.04971182718873024,
+  "limite_color": 0.05,
+  "croma_minima": 20,
+  "desviacion_minima": 8.0,
+  "percentil": 99.5
+ },
+ "datos": {
+  "corpus": "v3",
+  "particiones": [
+   "prueba",
+   "prueba_externa"
+  ],
+  "unidad": "radiografia",
+  "grupo_remuestreo": "grupo_particion"
+ },
+ "primario": {
+  "capa": "capa3",
+  "region": "real",
+  "metricas": [
+   "sensibilidad",
+   "especificidad"
+  ],
+  "umbral": "youden"
+ },
+ "no_inferioridad": {
+  "margen": 0.05,
+  "alfa_unilateral": 0.025,
+  "ic": 0.95,
+  "holm": [
+   "cadera",
+   "mandibula"
+  ],
+  "descriptiva": [
+   "rodilla"
+  ],
+  "referencias": {
+   "cadera": {
+    "principal": {
+     "fuente": "C18 expertos",
+     "sens": 0.993,
+     "esp": 0.877
+    },
+    "secundarias": [
+     {
+      "fuente": "C18 primer contacto",
+      "sens": 0.956,
+      "esp": 0.822
+     }
+    ]
+   },
+   "mandibula": {
+    "principal": {
+     "fuente": "C21",
+     "sens": 0.92,
+     "esp": 0.63
+    },
+    "secundarias": [
+     {
+      "fuente": "C22",
+      "sens": 0.51,
+      "esp": null
+     }
+    ]
+   },
+   "rodilla": {
+    "principal": {
+     "fuente": "C28 seis radiologos",
+     "sens": 0.7677,
+     "esp": 0.6624
+    },
+    "secundarias": [
+     {
+      "fuente": "C28 senior",
+      "sens": 0.8095,
+      "esp": 0.692
+     },
+     {
+      "fuente": "C25 convencional",
+      "sens": 0.86,
+      "esp": 0.36
+     },
+     {
+      "fuente": "C25 digital",
+      "sens": 0.72,
+      "esp": 0.47
+     }
+    ]
+   }
+  }
+ },
+ "remuestreo": {
+  "replicas": 2000,
+  "semilla": 2026,
+  "metodo": "percentiles",
+  "wilson_si_clase_menor_que": 10
+ },
+ "secundario": {
+  "umbral_0_5": true,
+  "calibracion": {
+   "tramos": 10,
+   "recalibracion": "platt_con_validacion"
+  },
+  "robustez": {
+   "contraste": [
+    -0.2,
+    0.2
+   ],
+   "brillo": [
+    -0.2,
+    0.2
+   ],
+   "ruido_sigma": [
+    5,
+    10
+   ],
+   "rotacion_grados": [
+    -5,
+    5
+   ]
+  },
+  "otras_arquitecturas": "probabilidades_TORRE_descriptivas"
+ },
+ "punta_a_punta": {
+  "anomalia_acierto": [
+   "no_radiografia",
+   "anomalia"
+  ],
+  "otra_region_acierto": [
+   "region_no_disponible"
+  ],
+  "valida_rechazada_o_mal_enrutada": {
+   "con_hallazgo": "falso_negativo",
+   "normal": "falso_positivo"
+  }
+ },
+ "enmiendas": [
+  {
+   "version": 2,
+   "fecha": "2026-11-20",
+   "cambio": "Referencia principal de rodilla: C25 (columna) -> C28 (Xie 2024, seis radiologos en radiografia de rodilla; binario calculado de las matrices publicadas). Rodilla sigue fuera de Holm.",
+   "momento": "posterior a conocer los resultados de prueba; el veredicto con C25 ya era no inferior"
+  }
+ ]
+}

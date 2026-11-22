@@ -1,0 +1,16 @@
+{
+ "modelo": "capa2 (resnet34_oai, semilla 44)",
+ "limite_distancia": 0.04971182718873024,
+ "percentil": 99.5,
+ "limite_color": 0.05,
+ "croma_minima": 20,
+ "desviacion_minima": 8.0,
+ "n_referencia": 3161,
+ "validacion_rechazada": 4,
+ "n_validacion": 677,
+ "no_radiografias": {
+  "n": 41,
+  "rechazadas": 41,
+  "rechazadas_sin_color": 29
+ }
+}

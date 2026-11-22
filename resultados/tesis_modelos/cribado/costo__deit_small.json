@@ -1,0 +1,13 @@
+{
+ "clave": "deit_small",
+ "dim": 384,
+ "parametros_M": 21.665664,
+ "gflops": 4.598498304,
+ "img_s": 1108.4968787031755,
+ "vram_inf_gb": 0.258688512,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 0.706552832,
+ "ent_s_por_img": 0.005305588245391846,
+ "ent_min_epoca_kl": 0.5109281480312348,
+ "ent_min_epoca_osteo": 0.08718850016593933
+}

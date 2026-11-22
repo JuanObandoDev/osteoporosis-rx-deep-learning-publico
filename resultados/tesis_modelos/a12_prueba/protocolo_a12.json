@@ -1,0 +1,60 @@
+{
+ "version_corpus": "v1",
+ "lado": 512,
+ "batch": 8,
+ "wd": 0.0001,
+ "factor_lr_cabeza": 10,
+ "optimizador": "AdamW, calentamiento lineal (5 % de los pasos, maximo 200) y coseno hasta 0",
+ "precision": "mixta (fp16) con proteccion contra desbordes",
+ "muestreo": "pesos de muestreo del corpus",
+ "seleccion_epoca": "ultima epoca",
+ "semillas": [
+  42,
+  43,
+  44
+ ],
+ "aumento": {
+  "rodilla": "sin",
+  "parametros_rodilla": null,
+  "cadera": "politica de la Actividad 8 (suave)",
+  "mandibula": "politica de la Actividad 8 (moderada)"
+ },
+ "modelos": {
+  "resnet50": {
+   "lr": 0.0001,
+   "epocas": 15,
+   "epoca_meseta": 1,
+   "media_ult5": 0.5
+  },
+  "densenet121": {
+   "lr": 3e-05,
+   "epocas": 15,
+   "epoca_meseta": 1,
+   "media_ult5": 0.5457627118644068
+  },
+  "vgg19_bn": {
+   "lr": 0.0001,
+   "epocas": 15,
+   "epoca_meseta": 1,
+   "media_ult5": 0.5
+  },
+  "efficientnet_b3": {
+   "lr": 3e-05,
+   "epocas": 15,
+   "epoca_meseta": 1,
+   "media_ult5": 0.4593220338983051
+  },
+  "swin_t": {
+   "lr": 0.0001,
+   "epocas": 15,
+   "epoca_meseta": 1,
+   "media_ult5": 0.5
+  },
+  "resnet34_oai": {
+   "lr": 3e-05,
+   "epocas": 15,
+   "epoca_meseta": 1,
+   "media_ult5": 0.5677966101694916
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "clave": "mobilenet_v3_large",
+ "dim": 960,
+ "parametros_M": 2.971952,
+ "gflops": 1.11209664,
+ "img_s": 357.65953566288556,
+ "vram_inf_gb": 0.726343168,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 1.028811264,
+ "ent_s_por_img": 0.009877204895019531,
+ "ent_min_epoca_kl": 0.9511748313903808,
+ "ent_min_epoca_osteo": 0.16231540044148762
+}

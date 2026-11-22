@@ -1,0 +1,29 @@
+{
+ "cfg": {
+  "nombre": "B__densenet121__lr3e-05",
+  "arq": "densenet121",
+  "tarea": "osteoporosis",
+  "epocas": 1,
+  "lr": 3e-05,
+  "semilla": 42,
+  "aumento": "sin"
+ },
+ "minutos": 0.04628887971242269,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.03057686487833659,
+   "perdida": 1.1079553961753845,
+   "val_exactitud": 0.5457627118644068,
+   "val_auc": NaN,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.5457627118644068,
+  "auc": NaN
+ },
+ "version_corpus": "v1",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

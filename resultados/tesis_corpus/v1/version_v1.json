@@ -1,0 +1,59 @@
+{
+  "version": "v1",
+  "fecha": "2026-10-09",
+  "semilla": 42,
+  "notebooks": {
+    "protocoloDeduplicacion.ipynb (Actividad 5)": "d972ad2bcb96f80bfef15a1fc180616709859b77",
+    "evaluacionArmonizacion.ipynb (Actividad 6)": "e687b5899aa3302b0994c47b61ccbcef4ba583df",
+    "corpusArmonizado.ipynb (Actividad 7)": "9dbd87c114178cc0670f76857553a8c1b33fdf23",
+    "aumentoDatos.ipynb (Actividad 8)": "c06d13b6828dfa7d41cea4bf3d2d6bd46d58373f",
+    "documentacionCorpus.ipynb (Actividad 9)": "este notebook"
+  },
+  "parametros": {
+    "deduplicacion": {
+      "duplicado_confirmado": "correlacion >= 0,97 en 64 px y confirmacion a 224 px",
+      "copia_con_giro_y_zoom (rodilla)": "correlacion fina >= 0,977 (p99 del modelo nulo)",
+      "conflictos": "se excluye el grupo completo"
+    },
+    "armonizacion": {
+      "rodilla": "G0 + I0",
+      "cadera": "G0 + I0",
+      "mandibula": "G3 + I1"
+    },
+    "particiones": {
+      "proporcion": "70 / 15 / 15 por grupo de particion, estratificada por etiqueta y fuente",
+      "kaggle": "particiones originales",
+      "prueba_externa": "mendeley_rodilla completo"
+    },
+    "pesos": "clase x fuente, solo en entrenamiento",
+    "aumento": {
+      "rodilla": "sin",
+      "cadera": "suave",
+      "mandibula": "moderada"
+    }
+  },
+  "conteos": {
+    "imagenes": 13424,
+    "por_particion": {
+      "entrenamiento": 9635,
+      "prueba": 2055,
+      "validacion": 1582,
+      "prueba_externa": 152
+    },
+    "por_tarea": {
+      "kl_rodilla": 8260,
+      "sin_etiqueta": 2442,
+      "osteoporosis_rodilla": 1562,
+      "diagnostico_dental": 678,
+      "fractura_fracatlas": 332,
+      "fractura_pelvixnet": 150
+    }
+  },
+  "entradas_sha256": {
+    "manifiesto_dedup.csv": "7e98eee037749c9882cd1793cc9d8b6e72e0a67fd9ee849bbde22793d0193be5",
+    "armonizacion_seleccion.csv": "dfd92e1b8b9d5729643b0b10a871bf763a47328cebe0cb81dd854d5b58dfa3cc",
+    "dedup_rodilla_enlaces.csv": "d0f354d041676abcd56ced1ed89819888484bde66a474c2950fa25b8b8cbfbe3",
+    "dedup_rodilla_nulo.csv": "00d8caeb45d2e63019c5b5643b578d592c298b42953fcc8164db9db32af3640a"
+  },
+  "checksums_sha256": "5ffb5671ff9db75b9f775ddd552e1f742a20a106c753b8f3b353fdc5d379ec74"
+}

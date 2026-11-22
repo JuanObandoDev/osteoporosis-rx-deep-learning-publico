@@ -1,0 +1,13 @@
+{
+ "clave": "biomedclip",
+ "dim": 512,
+ "parametros_M": 86.191872,
+ "gflops": 17.56345344,
+ "img_s": 431.5985082172195,
+ "vram_inf_gb": 0.715670528,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 2.133766144,
+ "ent_s_por_img": 0.01370742917060852,
+ "ent_min_epoca_kl": 1.3200254291296005,
+ "ent_min_epoca_osteo": 0.2252587527036667
+}

@@ -1,0 +1,42 @@
+{
+ "cfg": {
+  "nombre": "osteoporosis_bin__resnet34_oai__s42",
+  "arq": "resnet34_oai",
+  "tarea": "osteoporosis_bin",
+  "lr": 0.0001,
+  "semilla": 42,
+  "epocas": 1,
+  "aumento": "politica",
+  "pc": "DESKTOP-MCONSSA"
+ },
+ "minutos": 0.3818782965342204,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.35971450408299765,
+   "perdida": 1.0589705854654312,
+   "val_exactitud": 0.9583333333333334,
+   "val_auc": NaN,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.9583333333333334,
+  "auc": NaN,
+  "exactitud_balanceada": 0.9583333333333334,
+  "sensibilidad": 0.0,
+  "especificidad": 0.9583333333333334,
+  "f1": 0.0,
+  "mcc": 0.0,
+  "auc_roc": NaN,
+  "auc_pr": NaN,
+  "prevalencia": 0.0,
+  "vp": 0,
+  "vn": 46,
+  "fp": 2,
+  "fn": 0
+ },
+ "version_corpus": "v1",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

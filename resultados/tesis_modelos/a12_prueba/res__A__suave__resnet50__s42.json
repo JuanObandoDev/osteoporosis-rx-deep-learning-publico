@@ -1,0 +1,40 @@
+{
+ "cfg": {
+  "nombre": "A__suave__resnet50__s42",
+  "arq": "resnet50",
+  "tarea": "osteoporosis",
+  "epocas": 1,
+  "lr": 0.0001,
+  "semilla": 42,
+  "aumento": {
+   "giro": 5,
+   "escala": 0.05,
+   "desplazamiento": 0.05,
+   "espejo": 0.5,
+   "brillo": 0.05,
+   "contraste": 0.05,
+   "gamma": [
+    0.95,
+    1.05
+   ]
+  }
+ },
+ "minutos": 0.04366116126378377,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.029244554042816163,
+   "perdida": 1.1190667152404785,
+   "val_exactitud": 0.4322033898305085,
+   "val_auc": NaN,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.4322033898305085,
+  "auc": NaN
+ },
+ "version_corpus": "v1",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

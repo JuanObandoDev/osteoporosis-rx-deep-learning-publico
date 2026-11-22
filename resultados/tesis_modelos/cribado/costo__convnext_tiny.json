@@ -1,0 +1,13 @@
+{
+ "clave": "convnext_tiny",
+ "dim": 768,
+ "parametros_M": 27.820128,
+ "gflops": 23.273865216,
+ "img_s": 111.30926930556214,
+ "vram_inf_gb": 1.430450176,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 3.137603072,
+ "ent_s_por_img": 0.026606261730194092,
+ "ent_min_epoca_kl": 2.562183004617691,
+ "ent_min_epoca_osteo": 0.4372295677661896
+}

@@ -1,0 +1,29 @@
+{
+ "cfg": {
+  "nombre": "B__efficientnet_b3__lr3e-05",
+  "arq": "efficientnet_b3",
+  "tarea": "osteoporosis",
+  "epocas": 1,
+  "lr": 3e-05,
+  "semilla": 42,
+  "aumento": "sin"
+ },
+ "minutos": 0.046247740586598717,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.030894935131072998,
+   "perdida": 0.9971078932285309,
+   "val_exactitud": 0.4593220338983051,
+   "val_auc": NaN,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.4593220338983051,
+  "auc": NaN
+ },
+ "version_corpus": "v1",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

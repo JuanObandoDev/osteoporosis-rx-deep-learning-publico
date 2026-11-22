@@ -1,0 +1,115 @@
+{
+ "criterios": {
+  "huella": 0.9,
+  "atajo_margen": 0.1,
+  "caida_externa": 0.1,
+  "caida_perturbacion": 0.1
+ },
+ "perturbaciones_leves": [
+  "contraste_-0.2",
+  "contraste_0.2",
+  "brillo_-0.2",
+  "brillo_0.2",
+  "ruido_5",
+  "rotacion_-5",
+  "rotacion_5"
+ ],
+ "regiones": {
+  "rodilla": {
+   "auc_modelo": 0.9066666666666666,
+   "huella_fuente": 0.9920026129152668,
+   "receta": "G0+I0",
+   "atajo": {
+    "auc": 0.6945794392523365,
+    "p_delong": 2.1304262340929268e-06,
+    "modelo": "random_forest",
+    "margen": 0.21208722741433017
+   },
+   "textura": {
+    "auc": 0.9249844236760124,
+    "p_delong": 0.4530561857155232,
+    "modelo": "random_forest"
+   },
+   "perturbacion": {
+    "peor": "brillo_0.2",
+    "caida": 0.15887850467289721
+   },
+   "externa": {
+    "tipo": "prueba externa",
+    "auc": 0.6531165311653117,
+    "caida": 0.25355013550135497
+   },
+   "alertas": {
+    "huella": true,
+    "atajo": false,
+    "generalizacion": true,
+    "perturbacion": true
+   }
+  },
+  "cadera": {
+   "auc_modelo": 0.9676470588235293,
+   "huella_fuente": 0.989029451137885,
+   "receta": "G0+I0",
+   "atajo": {
+    "auc": 0.9014705882352942,
+    "p_delong": 0.0526528870479315,
+    "modelo": "logistica",
+    "margen": 0.06617647058823506
+   },
+   "textura": {
+    "auc": 0.8705882352941177,
+    "p_delong": 0.029664709762909736,
+    "modelo": "random_forest"
+   },
+   "perturbacion": {
+    "peor": "ruido_5",
+    "caida": 0.7058823529411764
+   },
+   "externa": {
+    "tipo": "por fuente (sin prueba externa)",
+    "especificidad_por_fuente": {
+     "fracatlas_cadera": 0.9615384615384616,
+     "pelvixnet_cadera": 0.25
+    },
+    "caida": 0.7115384615384616
+   },
+   "alertas": {
+    "huella": true,
+    "atajo": true,
+    "generalizacion": true,
+    "perturbacion": true
+   }
+  },
+  "mandibula": {
+   "auc_modelo": 0.7150442477876107,
+   "huella_fuente": 0.9464880604999512,
+   "receta": "G3+I1",
+   "atajo": {
+    "auc": 0.5734513274336284,
+    "p_delong": 0.3350747648674014,
+    "modelo": "random_forest",
+    "margen": 0.1415929203539823
+   },
+   "textura": {
+    "auc": 0.6318584070796459,
+    "p_delong": 0.5379693188338306,
+    "modelo": "logistica"
+   },
+   "perturbacion": {
+    "peor": "ruido_5",
+    "caida": 0.4513274336283186
+   },
+   "externa": {
+    "tipo": "prueba externa",
+    "auc": 0.6560747663551401,
+    "caida": 0.058969481432470605
+   },
+   "alertas": {
+    "huella": true,
+    "atajo": true,
+    "generalizacion": false,
+    "perturbacion": true
+   }
+  }
+ }
+}

@@ -1,0 +1,54 @@
+2026-10-14 17:42:49 Inicio A13 | DESKTOP-MCONSSA | NVIDIA GeForce RTX 3050 | ROCm False | tareas ['osteoporosis_bin', 'fracatlas', 'pelvixnet_bin', 'dental', 'kl'] | modelos ['resnet50', 'resnet34_oai']
+2026-10-14 17:43:54 osteoporosis_bin__resnet50__s42 | ep 1/1 | 0.7 min | perdida 0.639 | val 1.000
+2026-10-14 17:43:55 osteoporosis_bin__resnet50__s42 terminado en 0.7 min | val 1.000 (AUC nan)
+2026-10-14 17:43:57 osteoporosis_bin__resnet50__s43 | ep 1/1 | 0.0 min | perdida 0.674 | val 1.000
+2026-10-14 17:43:59 osteoporosis_bin__resnet50__s43 terminado en 0.1 min | val 1.000 (AUC nan)
+2026-10-14 17:44:00 osteoporosis_bin__resnet50__s44 | ep 1/1 | 0.0 min | perdida 0.597 | val 0.979
+2026-10-14 17:44:02 osteoporosis_bin__resnet50__s44 terminado en 0.1 min | val 0.979 (AUC nan)
+2026-10-14 17:44:24 osteoporosis_bin__resnet34_oai__s42 | ep 1/1 | 0.4 min | perdida 1.059 | val 0.958
+2026-10-14 17:44:25 osteoporosis_bin__resnet34_oai__s42 terminado en 0.4 min | val 0.958 (AUC nan)
+2026-10-14 17:44:26 osteoporosis_bin__resnet34_oai__s43 | ep 1/1 | 0.0 min | perdida 0.491 | val 1.000
+2026-10-14 17:44:27 osteoporosis_bin__resnet34_oai__s43 terminado en 0.0 min | val 1.000 (AUC nan)
+2026-10-14 17:44:28 osteoporosis_bin__resnet34_oai__s44 | ep 1/1 | 0.0 min | perdida 0.943 | val 1.000
+2026-10-14 17:44:29 osteoporosis_bin__resnet34_oai__s44 terminado en 0.0 min | val 1.000 (AUC nan)
+2026-10-14 17:44:30 fracatlas__resnet50__s42 | ep 1/1 | 0.0 min | perdida 0.662 | val 0.697
+2026-10-14 17:44:31 fracatlas__resnet50__s42 terminado en 0.0 min | val 0.697 (AUC 0.806)
+2026-10-14 17:44:33 fracatlas__resnet50__s43 | ep 1/1 | 0.0 min | perdida 0.697 | val 0.551
+2026-10-14 17:44:34 fracatlas__resnet50__s43 terminado en 0.0 min | val 0.551 (AUC 0.462)
+2026-10-14 17:44:36 fracatlas__resnet50__s44 | ep 1/1 | 0.0 min | perdida 0.660 | val 0.496
+2026-10-14 17:44:37 fracatlas__resnet50__s44 terminado en 0.0 min | val 0.496 (AUC 0.618)
+2026-10-14 17:44:39 fracatlas__resnet34_oai__s42 | ep 1/1 | 0.0 min | perdida 0.606 | val 0.487
+2026-10-14 17:44:39 fracatlas__resnet34_oai__s42 terminado en 0.0 min | val 0.487 (AUC 0.647)
+2026-10-14 17:44:41 fracatlas__resnet34_oai__s43 | ep 1/1 | 0.0 min | perdida 0.523 | val 0.500
+2026-10-14 17:44:41 fracatlas__resnet34_oai__s43 terminado en 0.0 min | val 0.500 (AUC 0.570)
+2026-10-14 17:44:43 fracatlas__resnet34_oai__s44 | ep 1/1 | 0.0 min | perdida 0.918 | val 0.581
+2026-10-14 17:44:43 fracatlas__resnet34_oai__s44 terminado en 0.0 min | val 0.581 (AUC 0.675)
+2026-10-14 17:44:55 pelvixnet_bin__resnet50__s42 | ep 1/1 | 0.2 min | perdida 0.580 | val 0.500
+2026-10-14 17:44:56 pelvixnet_bin__resnet50__s42 terminado en 0.2 min | val 0.500 (AUC 0.457)
+2026-10-14 17:44:57 pelvixnet_bin__resnet50__s43 | ep 1/1 | 0.0 min | perdida 0.617 | val 0.500
+2026-10-14 17:44:58 pelvixnet_bin__resnet50__s43 terminado en 0.0 min | val 0.500 (AUC 0.531)
+2026-10-14 17:45:00 pelvixnet_bin__resnet50__s44 | ep 1/1 | 0.0 min | perdida 0.700 | val 0.500
+2026-10-14 17:45:00 pelvixnet_bin__resnet50__s44 terminado en 0.0 min | val 0.500 (AUC 0.602)
+2026-10-14 17:45:06 pelvixnet_bin__resnet34_oai__s42 | ep 1/1 | 0.1 min | perdida 0.121 | val 0.500
+2026-10-14 17:45:07 pelvixnet_bin__resnet34_oai__s42 terminado en 0.1 min | val 0.500 (AUC 0.406)
+2026-10-14 17:45:08 pelvixnet_bin__resnet34_oai__s43 | ep 1/1 | 0.0 min | perdida 0.231 | val 0.500
+2026-10-14 17:45:08 pelvixnet_bin__resnet34_oai__s43 terminado en 0.0 min | val 0.500 (AUC 0.477)
+2026-10-14 17:45:10 pelvixnet_bin__resnet34_oai__s44 | ep 1/1 | 0.0 min | perdida 0.170 | val 0.500
+2026-10-14 17:45:10 pelvixnet_bin__resnet34_oai__s44 terminado en 0.0 min | val 0.500 (AUC 0.422)
+2026-10-14 17:45:12 dental__resnet50__s42 | ep 1/1 | 0.0 min | perdida 0.807 | val 0.560
+2026-10-14 17:45:13 dental__resnet50__s42 terminado en 0.0 min | val 0.560 (AUC 0.476)
+2026-10-14 17:45:15 dental__resnet50__s43 | ep 1/1 | 0.0 min | perdida 0.860 | val 0.478
+2026-10-14 17:45:16 dental__resnet50__s43 terminado en 0.0 min | val 0.478 (AUC 0.442)
+2026-10-14 17:45:18 dental__resnet50__s44 | ep 1/1 | 0.0 min | perdida 0.912 | val 0.500
+2026-10-14 17:45:19 dental__resnet50__s44 terminado en 0.0 min | val 0.500 (AUC 0.496)
+2026-10-14 17:45:20 dental__resnet34_oai__s42 | ep 1/1 | 0.0 min | perdida 0.902 | val 0.486
+2026-10-14 17:45:21 dental__resnet34_oai__s42 terminado en 0.0 min | val 0.486 (AUC 0.569)
+2026-10-14 17:45:22 dental__resnet34_oai__s43 | ep 1/1 | 0.0 min | perdida 0.926 | val 0.469
+2026-10-14 17:45:23 dental__resnet34_oai__s43 terminado en 0.0 min | val 0.469 (AUC 0.427)
+2026-10-14 17:45:24 dental__resnet34_oai__s44 | ep 1/1 | 0.0 min | perdida 0.975 | val 0.467
+2026-10-14 17:45:24 dental__resnet34_oai__s44 terminado en 0.0 min | val 0.467 (AUC 0.516)
+2026-10-14 17:45:26 kl__resnet50__s42 | ep 1/1 | 0.0 min | perdida 1.610 | val 0.468
+2026-10-14 17:45:27 kl__resnet50__s42 terminado en 0.0 min | val 0.468 (AUC nan)
+2026-10-14 17:45:28 kl__resnet34_oai__s42 | ep 1/1 | 0.0 min | perdida 1.866 | val 0.296
+2026-10-14 17:45:29 kl__resnet34_oai__s42 terminado en 0.0 min | val 0.296 (AUC nan)
+2026-10-14 17:45:29 A13: corridas de esta PC completas (['osteoporosis_bin', 'fracatlas', 'pelvixnet_bin', 'dental', 'kl'])

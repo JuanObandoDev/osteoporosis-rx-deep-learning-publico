@@ -1,0 +1,254 @@
+{
+ "capa3": {
+  "rodilla": {
+   "sensibilidad": {
+    "valor": 0.9345794392523364,
+    "ic_inf": 0.8878480831584971,
+    "ic_sup": 0.9803921568627451,
+    "metodo": "remuestreo",
+    "referencia": 0.7677,
+    "limite": 0.7177,
+    "veredicto": "no inferior",
+    "p_unilateral": 0.0,
+    "wilson": {
+     "ic_inf": 0.8710845360305289,
+     "ic_sup": 0.9679516958869611,
+     "veredicto": "no inferior"
+    }
+   },
+   "especificidad": {
+    "valor": 0.7866666666666666,
+    "ic_inf": 0.692283950617284,
+    "ic_sup": 0.8732438937421999,
+    "metodo": "remuestreo",
+    "referencia": 0.6624,
+    "limite": 0.6123999999999999,
+    "veredicto": "no inferior",
+    "p_unilateral": 0.0005,
+    "wilson": {
+     "ic_inf": 0.681200341194856,
+     "ic_sup": 0.8641979886957789,
+     "veredicto": "no inferior"
+    }
+   },
+   "region": "no inferior",
+   "region_wilson": "no inferior",
+   "p_region": 0.0005
+  },
+  "cadera": {
+   "sensibilidad": {
+    "valor": 1.0,
+    "ic_inf": 1.0,
+    "ic_sup": 1.0,
+    "metodo": "remuestreo",
+    "referencia": 0.993,
+    "limite": 0.943,
+    "veredicto": "no inferior",
+    "p_unilateral": 0.0,
+    "wilson": {
+     "ic_inf": 0.8388748398148705,
+     "ic_sup": 1.0,
+     "veredicto": "no concluyente"
+    }
+   },
+   "especificidad": {
+    "valor": 0.7941176470588235,
+    "ic_inf": 0.6332894736842105,
+    "ic_sup": 0.9230769230769231,
+    "metodo": "remuestreo",
+    "referencia": 0.877,
+    "limite": 0.827,
+    "veredicto": "no concluyente",
+    "p_unilateral": 0.64,
+    "wilson": {
+     "ic_inf": 0.6320161180801516,
+     "ic_sup": 0.896504731571484,
+     "veredicto": "no concluyente"
+    }
+   },
+   "region": "no concluyente",
+   "region_wilson": "no concluyente",
+   "p_region": 0.64
+  },
+  "mandibula": {
+   "sensibilidad": {
+    "valor": 0.7964601769911505,
+    "ic_inf": 0.7217391304347827,
+    "ic_sup": 0.8695652173913043,
+    "metodo": "remuestreo",
+    "referencia": 0.92,
+    "limite": 0.87,
+    "veredicto": "inferior",
+    "p_unilateral": 0.977,
+    "wilson": {
+     "ic_inf": 0.713059898044117,
+     "ic_sup": 0.8603666976308655,
+     "veredicto": "inferior"
+    }
+   },
+   "especificidad": {
+    "valor": 0.5,
+    "ic_inf": 0.16666666666666666,
+    "ic_sup": 0.8571428571428571,
+    "metodo": "remuestreo",
+    "referencia": 0.63,
+    "limite": 0.58,
+    "veredicto": "no concluyente",
+    "p_unilateral": 0.6675,
+    "wilson": {
+     "ic_inf": 0.23659308901147935,
+     "ic_sup": 0.7634069109885206,
+     "veredicto": "no concluyente"
+    }
+   },
+   "region": "inferior",
+   "region_wilson": "inferior",
+   "p_region": 0.977
+  }
+ },
+ "punta_a_punta": {
+  "rodilla": {
+   "sensibilidad": {
+    "valor": 0.897196261682243,
+    "ic_inf": 0.8317757009345794,
+    "ic_sup": 0.9532710280373832,
+    "metodo": "remuestreo",
+    "k": 96,
+    "n": 107,
+    "referencia": 0.7677,
+    "limite": 0.7177,
+    "veredicto": "no inferior"
+   },
+   "especificidad": {
+    "valor": 0.7066666666666667,
+    "ic_inf": 0.6,
+    "ic_sup": 0.8133333333333334,
+    "metodo": "remuestreo",
+    "k": 53,
+    "n": 75,
+    "referencia": 0.6624,
+    "limite": 0.6123999999999999,
+    "veredicto": "no concluyente"
+   }
+  },
+  "cadera": {
+   "sensibilidad": {
+    "valor": 1.0,
+    "ic_inf": 1.0,
+    "ic_sup": 1.0,
+    "metodo": "remuestreo",
+    "k": 20,
+    "n": 20,
+    "referencia": 0.993,
+    "limite": 0.943,
+    "veredicto": "no inferior"
+   },
+   "especificidad": {
+    "valor": 0.7941176470588235,
+    "ic_inf": 0.6363636363636364,
+    "ic_sup": 0.9210526315789473,
+    "metodo": "remuestreo",
+    "k": 27,
+    "n": 34,
+    "referencia": 0.877,
+    "limite": 0.827,
+    "veredicto": "no concluyente"
+   }
+  },
+  "mandibula": {
+   "sensibilidad": {
+    "valor": 0.7964601769911505,
+    "ic_inf": 0.7256637168141593,
+    "ic_sup": 0.8672566371681416,
+    "metodo": "remuestreo",
+    "k": 90,
+    "n": 113,
+    "referencia": 0.92,
+    "limite": 0.87,
+    "veredicto": "inferior"
+   },
+   "especificidad": {
+    "valor": 0.5,
+    "ic_inf": 0.2,
+    "ic_sup": 0.8,
+    "metodo": "remuestreo",
+    "k": 5,
+    "n": 10,
+    "referencia": 0.63,
+    "limite": 0.58,
+    "veredicto": "no concluyente"
+   }
+  }
+ },
+ "secundarias": {
+  "rodilla": [
+   {
+    "fuente": "C28 senior",
+    "sensibilidad": {
+     "referencia": 0.8095,
+     "veredicto": "no inferior"
+    },
+    "especificidad": {
+     "referencia": 0.692,
+     "veredicto": "no inferior"
+    }
+   },
+   {
+    "fuente": "C25 convencional",
+    "sensibilidad": {
+     "referencia": 0.86,
+     "veredicto": "no inferior"
+    },
+    "especificidad": {
+     "referencia": 0.36,
+     "veredicto": "no inferior"
+    }
+   },
+   {
+    "fuente": "C25 digital",
+    "sensibilidad": {
+     "referencia": 0.72,
+     "veredicto": "no inferior"
+    },
+    "especificidad": {
+     "referencia": 0.47,
+     "veredicto": "no inferior"
+    }
+   }
+  ],
+  "cadera": [
+   {
+    "fuente": "C18 primer contacto",
+    "sensibilidad": {
+     "referencia": 0.956,
+     "veredicto": "no inferior"
+    },
+    "especificidad": {
+     "referencia": 0.822,
+     "veredicto": "no concluyente"
+    }
+   }
+  ],
+  "mandibula": [
+   {
+    "fuente": "C22",
+    "sensibilidad": {
+     "referencia": 0.51,
+     "veredicto": "no inferior"
+    }
+   }
+  ]
+ },
+ "holm": {
+  "cadera": {
+   "p_region": 0.64,
+   "p_holm": 1.0,
+   "rechaza_h0": false
+  },
+  "mandibula": {
+   "p_region": 0.977,
+   "p_holm": 1.0,
+   "rechaza_h0": false
+  }
+ }
+}

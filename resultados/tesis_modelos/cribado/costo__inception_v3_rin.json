@@ -1,0 +1,13 @@
+{
+ "clave": "inception_v3_rin",
+ "dim": 2048,
+ "parametros_M": 21.785568,
+ "gflops": 17.519808864,
+ "img_s": 161.4949548185589,
+ "vram_inf_gb": 0.996555264,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 1.746955776,
+ "ent_s_por_img": 0.023108631372451782,
+ "ent_min_epoca_kl": 2.2253612011671065,
+ "ent_min_epoca_osteo": 0.3797518422206243
+}

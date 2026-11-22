@@ -1,0 +1,10 @@
+dataset,region,imagenes,conservar,excluir_duplicado,excluir_conflicto,excluir_redundante,grupos_particion
+Zenodo,rodilla,5400,1410,2441,1549,0,1410
+Mendeley-rod,rodilla,239,152,8,79,0,152
+Kaggle,rodilla,9786,8260,0,0,1526,4130
+FracAtlas,cadera,337,332,5,0,0,230
+Mendeley-cad,cadera,140,140,0,0,0,58
+PelviXNet,cadera,150,150,0,0,0,150
+Mendeley-seg,mandibula,116,115,1,0,0,115
+Mendeley-pan,mandibula,275,149,126,0,0,143
+DENTEX,mandibula,3653,2716,937,0,0,2654

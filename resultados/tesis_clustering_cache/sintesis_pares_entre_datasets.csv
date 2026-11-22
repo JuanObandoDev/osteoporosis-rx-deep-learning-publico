@@ -1,0 +1,91 @@
+region,similitud,imagen_a,imagen_b
+rodilla,0.9999,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/OS41.jpg,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS41.jpg
+rodilla,0.9999,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/OP130.jpg,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP130.jpg
+rodilla,0.9999,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/OS36.jpg,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS36.jpg
+rodilla,0.9999,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 109.jpg,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS25.jpg
+rodilla,0.9999,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 31.jpg,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP100.jpg
+rodilla,0.9999,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/OS35.jpg,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS35.jpg
+rodilla,0.9999,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/OP95.jpg,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP95.jpg
+rodilla,0.9999,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 156.jpg,ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N34.jpg
+rodilla,0.9999,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N22.jpg,ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N22.jpg
+rodilla,0.9999,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 516.jpg,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS25.jpg
+rodilla,0.9549,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 166_aug_0.jpeg,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9528,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 271_aug_0.jpeg,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9525,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 250_aug_0.jpeg,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9523,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 574_aug_0.jpeg,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9521,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/OP22_aug_0.jpeg,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.95,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 299.png,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9497,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 352.png,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9492,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/OS7_aug_5.jpeg,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9489,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteopenia/Osteopenia 266_aug_2.jpeg,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9487,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 149_aug_0.jpeg,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9359,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP22.JPEG,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9326,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP43.JPEG,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9302,ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N5.JPEG,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9276,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS6.JPEG,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9263,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP19.JPEG,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9249,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS3.JPEG,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9242,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS7.JPEG,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9238,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP33.JPEG,ds_kaggle_rodilla_kl/train/1/9225792L.png
+rodilla,0.9237,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP34.JPEG,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+rodilla,0.9227,ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP13.JPEG,ds_kaggle_rodilla_kl/auto_test/2/9290752_2.png
+cadera,0.865,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003250.jpg,ds_mendeley_cadera/images/image_017.nii.gz
+cadera,0.8465,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003250.jpg,ds_mendeley_cadera/images/image_007.nii.gz
+cadera,0.8416,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003250.jpg,ds_mendeley_cadera/images/image_100.nii.gz
+cadera,0.8377,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003250.jpg,ds_mendeley_cadera/images/image_073.nii.gz
+cadera,0.8359,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003250.jpg,ds_mendeley_cadera/images/image_054.nii.gz
+cadera,0.8336,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003250.jpg,ds_mendeley_cadera/images/image_080.nii.gz
+cadera,0.8329,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003250.jpg,ds_mendeley_cadera/images/image_112.nii.gz
+cadera,0.8311,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003250.jpg,ds_mendeley_cadera/images/image_043.nii.gz
+cadera,0.8305,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003250.jpg,ds_mendeley_cadera/images/image_078.nii.gz
+cadera,0.8266,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003250.jpg,ds_mendeley_cadera/images/image_042.nii.gz
+cadera,0.9642,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001941.jpg,ds_pelvixnet/pxr-150/images_all/hipfx481.png
+cadera,0.9623,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001879.jpg,ds_pelvixnet/pxr-150/images_all/pelvicfx1884.png
+cadera,0.9584,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000931.jpg,ds_pelvixnet/pxr-150/images_all/pelvicfx110.png
+cadera,0.9577,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001941.jpg,ds_pelvixnet/pxr-150/images_all/hipfx512.png
+cadera,0.9574,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000932.jpg,ds_pelvixnet/pxr-150/images_all/pelvicfx110.png
+cadera,0.9527,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001879.jpg,ds_pelvixnet/pxr-150/images_all/pelvicfx3183.png
+cadera,0.9511,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001216.jpg,ds_pelvixnet/pxr-150/images_all/hipfx389.png
+cadera,0.9506,ds_fracatlas/FracAtlas/images/Fractured/IMG0002541.jpg,ds_pelvixnet/pxr-150/images_all/pelvicfx110.png
+cadera,0.9498,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000463.jpg,ds_pelvixnet/pxr-150/images_all/pelvicfx809.png
+cadera,0.9436,ds_fracatlas/FracAtlas/images/Fractured/IMG0002545.jpg,ds_pelvixnet/pxr-150/images_all/pelvicfx110.png
+cadera,0.9132,ds_mendeley_cadera/images/image_015.nii.gz,ds_pelvixnet/pxr-150/images_all/pelvicfx835.png
+cadera,0.8907,ds_mendeley_cadera/images/image_012.nii.gz,ds_pelvixnet/pxr-150/images_all/pelvicfx835.png
+cadera,0.886,ds_mendeley_cadera/images/image_017.nii.gz,ds_pelvixnet/pxr-150/images_all/pelvicfx835.png
+cadera,0.8841,ds_mendeley_cadera/images/image_043.nii.gz,ds_pelvixnet/pxr-150/images_all/pelvicfx835.png
+cadera,0.8821,ds_mendeley_cadera/images/image_100.nii.gz,ds_pelvixnet/pxr-150/images_all/pelvicfx835.png
+cadera,0.8785,ds_mendeley_cadera/images/image_004.nii.gz,ds_pelvixnet/pxr-150/images_all/pelvicfx835.png
+cadera,0.8577,ds_mendeley_cadera/images/image_007.nii.gz,ds_pelvixnet/pxr-150/images_all/pelvicfx835.png
+cadera,0.8498,ds_mendeley_cadera/images/image_130.nii.gz,ds_pelvixnet/pxr-150/images_all/pelvicfx835.png
+cadera,0.849,ds_mendeley_cadera/images/image_073.nii.gz,ds_pelvixnet/pxr-150/images_all/pelvicfx835.png
+cadera,0.8478,ds_mendeley_cadera/images/image_025.nii.gz,ds_pelvixnet/pxr-150/images_all/pelvicfx835.png
+mandibula,0.9667,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/116.png,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/27.jpg
+mandibula,0.963,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/116.png,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/__rar__secondpanoramicdataset/secondpanoramicdataset/panoramic (21).jpg
+mandibula,0.9621,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/19.png,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/83.jpg
+mandibula,0.961,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/11.png,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/53.jpg
+mandibula,0.9604,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/78.png,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/83.jpg
+mandibula,0.9595,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/43.png,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/83.jpg
+mandibula,0.9581,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/77.png,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/__rar__secondpanoramicdataset/secondpanoramicdataset/panoramic (4).jpg
+mandibula,0.9556,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/57.png,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/__rar__secondpanoramicdataset/secondpanoramicdataset/panoramic (26).jpg
+mandibula,0.9556,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/115.png,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/83.jpg
+mandibula,0.9524,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/57.png,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/83.jpg
+mandibula,0.9746,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/22.png,ds_dentex/training_data/unlabelled/xrays/train_813.png
+mandibula,0.9743,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/91.png,ds_dentex/validation_data/quadrant_enumeration_disease/xrays/val_9.png
+mandibula,0.9722,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/83.png,ds_dentex/training_data/unlabelled/xrays/train_76.png
+mandibula,0.9719,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/22.png,ds_dentex/training_data/quadrant/xrays/train_345.png
+mandibula,0.9708,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/22.png,ds_dentex/training_data/quadrant/xrays/train_295.png
+mandibula,0.9706,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/45.png,ds_dentex/training_data/unlabelled/xrays/train_931.png
+mandibula,0.97,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/66.png,ds_dentex/training_data/quadrant/xrays/train_295.png
+mandibula,0.9696,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/94.png,ds_dentex/training_data/unlabelled/xrays/train_123.png
+mandibula,0.9696,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/56.png,ds_dentex/training_data/quadrant_enumeration/xrays/train_173.png
+mandibula,0.9691,ds_mendeley_mandibula_seg/Panoramic Dental X-rays With Segmented Mandibles/DentalPanoramicXrays/Images/71.png,ds_dentex/training_data/unlabelled/xrays/train_1017.png
+mandibula,0.9938,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/__rar__secondpanoramicdataset/secondpanoramicdataset/panoramic (48).jpg,ds_dentex/validation_data/quadrant_enumeration_disease/xrays/val_31.png
+mandibula,0.9937,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/__rar__secondpanoramicdataset/secondpanoramicdataset/panoramic (42).jpg,ds_dentex/validation_data/quadrant_enumeration_disease/xrays/val_31.png
+mandibula,0.9936,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/__rar__secondpanoramicdataset/secondpanoramicdataset/panoramic (42).jpg,ds_dentex/training_data/quadrant-enumeration-disease/xrays/train_157.png
+mandibula,0.9928,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/__rar__secondpanoramicdataset/secondpanoramicdataset/panoramic (13).jpg,ds_dentex/training_data/unlabelled/xrays/train_1014.png
+mandibula,0.9924,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/__rar__secondpanoramicdataset/secondpanoramicdataset/panoramic (42).jpg,ds_dentex/training_data/unlabelled/xrays/train_409.png
+mandibula,0.9923,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/__rar__secondpanoramicdataset/secondpanoramicdataset/panoramic (47).jpg,ds_dentex/training_data/quadrant-enumeration-disease/xrays/train_243.png
+mandibula,0.9923,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/__rar__secondpanoramicdataset/secondpanoramicdataset/panoramic (43).jpg,ds_dentex/training_data/unlabelled/xrays/train_1014.png
+mandibula,0.9921,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/__rar__secondpanoramicdataset/secondpanoramicdataset/panoramic (13).jpg,ds_dentex/training_data/unlabelled/xrays/train_1130.png
+mandibula,0.992,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/__rar__secondpanoramicdataset/secondpanoramicdataset/panoramic (43).jpg,ds_dentex/training_data/quadrant-enumeration-disease/xrays/train_243.png
+mandibula,0.992,ds_mendeley_panoramica/Panoramic Dental Xray Dataset/__rar__secondpanoramicdataset/secondpanoramicdataset/panoramic (42).jpg,ds_dentex/training_data/unlabelled/xrays/train_51.png

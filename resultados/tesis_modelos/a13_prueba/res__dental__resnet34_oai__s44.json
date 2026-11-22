@@ -1,0 +1,30 @@
+{
+ "cfg": {
+  "nombre": "dental__resnet34_oai__s44",
+  "arq": "resnet34_oai",
+  "tarea": "dental",
+  "lr": 0.0001,
+  "semilla": 44,
+  "epocas": 1,
+  "aumento": "politica",
+  "pc": "DESKTOP-MCONSSA"
+ },
+ "minutos": 0.0319609006245931,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.016702977816263835,
+   "perdida": 0.9747842252254486,
+   "val_exactitud": 0.4665032679738562,
+   "val_auc": 0.5162186669539611,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.4665032679738562,
+  "auc": 0.5162186669539611
+ },
+ "version_corpus": "v1",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

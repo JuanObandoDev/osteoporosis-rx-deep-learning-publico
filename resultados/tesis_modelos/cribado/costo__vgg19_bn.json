@@ -1,0 +1,13 @@
+{
+ "clave": "vgg19_bn",
+ "dim": 512,
+ "parametros_M": 143.678248,
+ "gflops": 101.9215872,
+ "img_s": 54.89712847760543,
+ "vram_inf_gb": 2.7731456,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 4.058233856,
+ "ent_s_por_img": 0.0609307587146759,
+ "ent_min_epoca_kl": 5.867632064223289,
+ "ent_min_epoca_osteo": 1.001295468211174
+}

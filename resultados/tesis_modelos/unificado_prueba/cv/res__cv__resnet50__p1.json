@@ -1,0 +1,40 @@
+{
+ "cfg": {
+  "nombre": "cv__resnet50__p1",
+  "arq": "resnet50",
+  "tarea": "unificado",
+  "lr": 0.0001,
+  "semilla": 2027,
+  "aumento": "politica",
+  "pc": "DESKTOP-MCONSSA",
+  "epocas": 1,
+  "por_epoca": 32
+ },
+ "minutos": 0.3191650946935018,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.24534125328063966,
+   "perdida": 1.6212824285030365,
+   "val_perdida": 1.6195262670516968,
+   "brecha": -0.0017561614513397217,
+   "val_exactitud": 0.21972386587771203,
+   "val_auc": 0.42634247657142244,
+   "pasos_omitidos": 0,
+   "seg_entrenamiento": 1.0651209354400635,
+   "seg_prediccion_val": 13.649354457855225,
+   "ms_por_imagen_prediccion": 29.544057268084902
+  }
+ ],
+ "tiempos": {
+  "min_entrenamiento": 0.017752015590667726,
+  "ms_por_imagen_prediccion": 29.544057268084902
+ },
+ "final": {
+  "exactitud": 0.21972386587771203,
+  "auc": 0.42634247657142244
+ },
+ "version_corpus": "v2",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

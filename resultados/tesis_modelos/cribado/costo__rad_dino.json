@@ -1,0 +1,13 @@
+{
+ "clave": "rad_dino",
+ "dim": 768,
+ "parametros_M": 86.58048,
+ "gflops": 151.573718016,
+ "img_s": 38.2312960028977,
+ "vram_inf_gb": 1.210940416,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 6.188857856,
+ "ent_s_por_img": 0.09448662400245667,
+ "ent_min_epoca_kl": 9.099061891436577,
+ "ent_min_epoca_osteo": 1.5527301877737045
+}

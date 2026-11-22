@@ -1,0 +1,30 @@
+{
+ "cfg": {
+  "nombre": "kl__resnet34_oai__s42",
+  "arq": "resnet34_oai",
+  "tarea": "kl",
+  "lr": 0.0001,
+  "semilla": 42,
+  "epocas": 1,
+  "aumento": "politica",
+  "pc": "DESKTOP-MCONSSA"
+ },
+ "minutos": 0.027897191047668458,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.012456357479095459,
+   "perdida": 1.8656305968761444,
+   "val_exactitud": 0.2962962962962963,
+   "val_auc": NaN,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.2962962962962963,
+  "auc": NaN
+ },
+ "version_corpus": "v1",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

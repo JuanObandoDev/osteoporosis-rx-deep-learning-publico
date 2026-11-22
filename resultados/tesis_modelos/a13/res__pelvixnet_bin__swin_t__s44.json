@@ -1,0 +1,154 @@
+{
+ "cfg": {
+  "nombre": "pelvixnet_bin__swin_t__s44",
+  "arq": "swin_t",
+  "tarea": "pelvixnet_bin",
+  "lr": 3e-05,
+  "semilla": 44,
+  "epocas": 15,
+  "aumento": "politica",
+  "pc": "TORRE"
+ },
+ "minutos": 0.6263453841209412,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.04192363023757935,
+   "perdida": 0.7034329634446365,
+   "val_exactitud": 0.53125,
+   "val_auc": 0.7578125,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 2,
+   "min": 0.08202902475992839,
+   "perdida": 0.6877891513017508,
+   "val_exactitud": 0.53125,
+   "val_auc": 0.8359375,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 3,
+   "min": 0.12135571241378784,
+   "perdida": 0.6549106652920063,
+   "val_exactitud": 0.71875,
+   "val_auc": 0.8359375,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 4,
+   "min": 0.16083850065867106,
+   "perdida": 0.6224732674085177,
+   "val_exactitud": 0.75,
+   "val_auc": 0.875,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 5,
+   "min": 0.20022574265797932,
+   "perdida": 0.597142008634714,
+   "val_exactitud": 0.75,
+   "val_auc": 0.875,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 6,
+   "min": 0.2396453340848287,
+   "perdida": 0.6143911618452805,
+   "val_exactitud": 0.75,
+   "val_auc": 0.875,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 7,
+   "min": 0.2791066567103068,
+   "perdida": 0.5148149453676664,
+   "val_exactitud": 0.53125,
+   "val_auc": 0.875,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 8,
+   "min": 0.3189507563908895,
+   "perdida": 0.4579485494356889,
+   "val_exactitud": 0.75,
+   "val_auc": 0.8984375,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 9,
+   "min": 0.358925461769104,
+   "perdida": 0.4882396230330834,
+   "val_exactitud": 0.78125,
+   "val_auc": 0.875,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 10,
+   "min": 0.40168826580047606,
+   "perdida": 0.4565167816785666,
+   "val_exactitud": 0.8125,
+   "val_auc": 0.8828125,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 11,
+   "min": 0.4445799827575684,
+   "perdida": 0.4915485382080078,
+   "val_exactitud": 0.75,
+   "val_auc": 0.90625,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 12,
+   "min": 0.4881451805432638,
+   "perdida": 0.38525153123415434,
+   "val_exactitud": 0.78125,
+   "val_auc": 0.8984375,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 13,
+   "min": 0.5305412292480469,
+   "perdida": 0.38420523129976714,
+   "val_exactitud": 0.78125,
+   "val_auc": 0.8984375,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 14,
+   "min": 0.5730329473813375,
+   "perdida": 0.43068278523591846,
+   "val_exactitud": 0.78125,
+   "val_auc": 0.8984375,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 15,
+   "min": 0.6155728856722514,
+   "perdida": 0.375555619597435,
+   "val_exactitud": 0.75,
+   "val_auc": 0.8984375,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.75,
+  "auc": 0.8984375,
+  "exactitud_balanceada": 0.75,
+  "sensibilidad": 0.75,
+  "especificidad": 0.75,
+  "f1": 0.8,
+  "mcc": 0.47809144373375745,
+  "auc_roc": 0.8984375,
+  "auc_pr": 0.9509214743589745,
+  "prevalencia": 0.6666666666666666,
+  "vp": 12,
+  "vn": 6,
+  "fp": 2,
+  "fn": 4
+ },
+ "version_corpus": "v1",
+ "torch": "2.13.0+rocm10.0.0",
+ "gpu": "AMD Radeon RX 9070 XT"
+}

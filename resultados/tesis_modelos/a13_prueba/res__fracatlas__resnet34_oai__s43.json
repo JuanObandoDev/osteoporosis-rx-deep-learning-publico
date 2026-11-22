@@ -1,0 +1,42 @@
+{
+ "cfg": {
+  "nombre": "fracatlas__resnet34_oai__s43",
+  "arq": "resnet34_oai",
+  "tarea": "fracatlas",
+  "lr": 0.0001,
+  "semilla": 43,
+  "epocas": 1,
+  "aumento": "politica",
+  "pc": "DESKTOP-MCONSSA"
+ },
+ "minutos": 0.03256292740503947,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.01688339710235596,
+   "perdida": 0.5229175463318825,
+   "val_exactitud": 0.5,
+   "val_auc": 0.5698005698005698,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.5,
+  "auc": 0.5698005698005698,
+  "exactitud_balanceada": 0.5,
+  "sensibilidad": 0.0,
+  "especificidad": 1.0,
+  "f1": 0.0,
+  "mcc": 0.0,
+  "auc_roc": 0.5698005698005698,
+  "auc_pr": 0.23425467937663058,
+  "prevalencia": 0.1875,
+  "vp": 0,
+  "vn": 39,
+  "fp": 0,
+  "fn": 9
+ },
+ "version_corpus": "v1",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

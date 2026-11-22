@@ -1,0 +1,538 @@
+2026-10-12 00:11:25 Inicio A12 | NVIDIA GeForce RTX 3050 | entrenamiento 986, validacion 212 | salida G:\Mi unidad\tesis_modelos\a12
+2026-10-12 00:12:52 A__sin__resnet50__s42 | ep 1/15 | 1.4 min | perdida 0.783 | val 0.772
+2026-10-12 00:13:23 A__sin__resnet50__s42 | ep 2/15 | 2.0 min | perdida 0.490 | val 0.833
+2026-10-12 00:13:54 A__sin__resnet50__s42 | ep 3/15 | 2.5 min | perdida 0.333 | val 0.771
+2026-10-12 00:14:25 A__sin__resnet50__s42 | ep 4/15 | 3.0 min | perdida 0.285 | val 0.854
+2026-10-12 00:14:56 A__sin__resnet50__s42 | ep 5/15 | 3.5 min | perdida 0.194 | val 0.730
+2026-10-12 00:15:27 A__sin__resnet50__s42 | ep 6/15 | 4.0 min | perdida 0.169 | val 0.816
+2026-10-12 00:15:58 A__sin__resnet50__s42 | ep 7/15 | 4.6 min | perdida 0.088 | val 0.877
+2026-10-12 00:16:29 A__sin__resnet50__s42 | ep 8/15 | 5.1 min | perdida 0.048 | val 0.851
+2026-10-12 00:17:01 A__sin__resnet50__s42 | ep 9/15 | 5.6 min | perdida 0.067 | val 0.846
+2026-10-12 00:17:32 A__sin__resnet50__s42 | ep 10/15 | 6.1 min | perdida 0.021 | val 0.851
+2026-10-12 00:18:03 A__sin__resnet50__s42 | ep 11/15 | 6.6 min | perdida 0.023 | val 0.862
+2026-10-12 00:18:34 A__sin__resnet50__s42 | ep 12/15 | 7.1 min | perdida 0.021 | val 0.865
+2026-10-12 00:19:05 A__sin__resnet50__s42 | ep 13/15 | 7.7 min | perdida 0.018 | val 0.849
+2026-10-12 00:19:36 A__sin__resnet50__s42 | ep 14/15 | 8.2 min | perdida 0.010 | val 0.861
+2026-10-12 00:20:08 A__sin__resnet50__s42 | ep 15/15 | 8.7 min | perdida 0.013 | val 0.861
+2026-10-12 00:20:09 A__sin__resnet50__s42 terminado en 8.7 min | val 0.861 (AUC 0.929)
+2026-10-12 00:20:47 A__suave_sin_espejo__resnet50__s42 | ep 1/15 | 0.6 min | perdida 0.811 | val 0.775
+2026-10-12 00:21:25 A__suave_sin_espejo__resnet50__s42 | ep 2/15 | 1.2 min | perdida 0.549 | val 0.830
+2026-10-12 00:22:02 A__suave_sin_espejo__resnet50__s42 | ep 3/15 | 1.9 min | perdida 0.441 | val 0.757
+2026-10-12 00:22:39 A__suave_sin_espejo__resnet50__s42 | ep 4/15 | 2.5 min | perdida 0.429 | val 0.783
+2026-10-12 00:23:17 A__suave_sin_espejo__resnet50__s42 | ep 5/15 | 3.1 min | perdida 0.301 | val 0.861
+2026-10-12 00:23:54 A__suave_sin_espejo__resnet50__s42 | ep 6/15 | 3.7 min | perdida 0.229 | val 0.821
+2026-10-12 00:24:32 A__suave_sin_espejo__resnet50__s42 | ep 7/15 | 4.4 min | perdida 0.244 | val 0.848
+2026-10-12 00:25:09 A__suave_sin_espejo__resnet50__s42 | ep 8/15 | 5.0 min | perdida 0.203 | val 0.849
+2026-10-12 00:25:46 A__suave_sin_espejo__resnet50__s42 | ep 9/15 | 5.6 min | perdida 0.140 | val 0.859
+2026-10-12 00:26:24 A__suave_sin_espejo__resnet50__s42 | ep 10/15 | 6.2 min | perdida 0.097 | val 0.861
+2026-10-12 00:27:01 A__suave_sin_espejo__resnet50__s42 | ep 11/15 | 6.9 min | perdida 0.093 | val 0.859
+2026-10-12 00:27:39 A__suave_sin_espejo__resnet50__s42 | ep 12/15 | 7.5 min | perdida 0.063 | val 0.845
+2026-10-12 00:28:16 A__suave_sin_espejo__resnet50__s42 | ep 13/15 | 8.1 min | perdida 0.058 | val 0.841
+2026-10-12 00:28:54 A__suave_sin_espejo__resnet50__s42 | ep 14/15 | 8.7 min | perdida 0.051 | val 0.849
+2026-10-12 00:29:32 A__suave_sin_espejo__resnet50__s42 | ep 15/15 | 9.4 min | perdida 0.047 | val 0.847
+2026-10-12 00:29:34 A__suave_sin_espejo__resnet50__s42 terminado en 9.4 min | val 0.847 (AUC 0.941)
+2026-10-12 00:30:12 A__suave__resnet50__s42 | ep 1/15 | 0.6 min | perdida 0.825 | val 0.795
+2026-10-12 00:30:49 A__suave__resnet50__s42 | ep 2/15 | 1.3 min | perdida 0.555 | val 0.812
+2026-10-12 00:31:27 A__suave__resnet50__s42 | ep 3/15 | 1.9 min | perdida 0.474 | val 0.736
+2026-10-12 00:32:04 A__suave__resnet50__s42 | ep 4/15 | 2.5 min | perdida 0.452 | val 0.795
+2026-10-12 00:32:42 A__suave__resnet50__s42 | ep 5/15 | 3.1 min | perdida 0.369 | val 0.848
+2026-10-12 00:33:20 A__suave__resnet50__s42 | ep 6/15 | 3.8 min | perdida 0.314 | val 0.830
+2026-10-12 00:33:57 A__suave__resnet50__s42 | ep 7/15 | 4.4 min | perdida 0.302 | val 0.857
+2026-10-12 00:34:35 A__suave__resnet50__s42 | ep 8/15 | 5.0 min | perdida 0.276 | val 0.834
+2026-10-12 00:35:12 A__suave__resnet50__s42 | ep 9/15 | 5.6 min | perdida 0.227 | val 0.863
+2026-10-12 00:35:49 A__suave__resnet50__s42 | ep 10/15 | 6.3 min | perdida 0.172 | val 0.876
+2026-10-12 00:36:27 A__suave__resnet50__s42 | ep 11/15 | 6.9 min | perdida 0.140 | val 0.855
+2026-10-12 00:37:04 A__suave__resnet50__s42 | ep 12/15 | 7.5 min | perdida 0.117 | val 0.883
+2026-10-12 00:37:42 A__suave__resnet50__s42 | ep 13/15 | 8.1 min | perdida 0.120 | val 0.886
+2026-10-12 00:38:19 A__suave__resnet50__s42 | ep 14/15 | 8.8 min | perdida 0.100 | val 0.883
+2026-10-12 00:38:56 A__suave__resnet50__s42 | ep 15/15 | 9.4 min | perdida 0.091 | val 0.887
+2026-10-12 00:38:58 A__suave__resnet50__s42 terminado en 9.4 min | val 0.887 (AUC 0.946)
+2026-10-12 00:39:30 A__sin__resnet50__s43 | ep 1/15 | 0.5 min | perdida 0.781 | val 0.618
+2026-10-12 00:40:01 A__sin__resnet50__s43 | ep 2/15 | 1.0 min | perdida 0.441 | val 0.835
+2026-10-12 00:40:32 A__sin__resnet50__s43 | ep 3/15 | 1.6 min | perdida 0.351 | val 0.818
+2026-10-12 00:41:03 A__sin__resnet50__s43 | ep 4/15 | 2.1 min | perdida 0.297 | val 0.824
+2026-10-12 00:41:35 A__sin__resnet50__s43 | ep 5/15 | 2.6 min | perdida 0.204 | val 0.819
+2026-10-12 00:42:06 A__sin__resnet50__s43 | ep 6/15 | 3.1 min | perdida 0.130 | val 0.767
+2026-10-12 00:42:37 A__sin__resnet50__s43 | ep 7/15 | 3.6 min | perdida 0.093 | val 0.824
+2026-10-12 00:43:08 A__sin__resnet50__s43 | ep 8/15 | 4.2 min | perdida 0.094 | val 0.846
+2026-10-12 00:43:39 A__sin__resnet50__s43 | ep 9/15 | 4.7 min | perdida 0.062 | val 0.837
+2026-10-12 00:44:10 A__sin__resnet50__s43 | ep 10/15 | 5.2 min | perdida 0.035 | val 0.870
+2026-10-12 00:44:42 A__sin__resnet50__s43 | ep 11/15 | 5.7 min | perdida 0.020 | val 0.869
+2026-10-12 00:45:13 A__sin__resnet50__s43 | ep 12/15 | 6.2 min | perdida 0.020 | val 0.847
+2026-10-12 00:45:44 A__sin__resnet50__s43 | ep 13/15 | 6.8 min | perdida 0.015 | val 0.872
+2026-10-12 00:46:15 A__sin__resnet50__s43 | ep 14/15 | 7.3 min | perdida 0.013 | val 0.840
+2026-10-12 00:46:46 A__sin__resnet50__s43 | ep 15/15 | 7.8 min | perdida 0.009 | val 0.856
+2026-10-12 00:46:48 A__sin__resnet50__s43 terminado en 7.8 min | val 0.856 (AUC 0.924)
+2026-10-12 00:47:26 A__suave_sin_espejo__resnet50__s43 | ep 1/15 | 0.6 min | perdida 0.822 | val 0.666
+2026-10-12 00:48:03 A__suave_sin_espejo__resnet50__s43 | ep 2/15 | 1.2 min | perdida 0.511 | val 0.845
+2026-10-12 00:48:41 A__suave_sin_espejo__resnet50__s43 | ep 3/15 | 1.9 min | perdida 0.445 | val 0.788
+2026-10-12 00:49:18 A__suave_sin_espejo__resnet50__s43 | ep 4/15 | 2.5 min | perdida 0.371 | val 0.846
+2026-10-12 00:49:56 A__suave_sin_espejo__resnet50__s43 | ep 5/15 | 3.1 min | perdida 0.335 | val 0.851
+2026-10-12 00:50:33 A__suave_sin_espejo__resnet50__s43 | ep 6/15 | 3.7 min | perdida 0.288 | val 0.768
+2026-10-12 00:51:10 A__suave_sin_espejo__resnet50__s43 | ep 7/15 | 4.4 min | perdida 0.214 | val 0.834
+2026-10-12 00:51:48 A__suave_sin_espejo__resnet50__s43 | ep 8/15 | 5.0 min | perdida 0.182 | val 0.803
+2026-10-12 00:52:25 A__suave_sin_espejo__resnet50__s43 | ep 9/15 | 5.6 min | perdida 0.141 | val 0.880
+2026-10-12 00:53:03 A__suave_sin_espejo__resnet50__s43 | ep 10/15 | 6.2 min | perdida 0.089 | val 0.824
+2026-10-12 00:53:40 A__suave_sin_espejo__resnet50__s43 | ep 11/15 | 6.9 min | perdida 0.072 | val 0.840
+2026-10-12 00:54:17 A__suave_sin_espejo__resnet50__s43 | ep 12/15 | 7.5 min | perdida 0.076 | val 0.825
+2026-10-12 00:54:55 A__suave_sin_espejo__resnet50__s43 | ep 13/15 | 8.1 min | perdida 0.054 | val 0.847
+2026-10-12 00:55:32 A__suave_sin_espejo__resnet50__s43 | ep 14/15 | 8.7 min | perdida 0.045 | val 0.855
+2026-10-12 00:56:10 A__suave_sin_espejo__resnet50__s43 | ep 15/15 | 9.4 min | perdida 0.043 | val 0.861
+2026-10-12 00:56:11 A__suave_sin_espejo__resnet50__s43 terminado en 9.4 min | val 0.861 (AUC 0.941)
+2026-10-12 00:56:49 A__suave__resnet50__s43 | ep 1/15 | 0.6 min | perdida 0.811 | val 0.674
+2026-10-12 00:57:27 A__suave__resnet50__s43 | ep 2/15 | 1.3 min | perdida 0.534 | val 0.835
+2026-10-12 00:58:05 A__suave__resnet50__s43 | ep 3/15 | 1.9 min | perdida 0.465 | val 0.800
+2026-10-12 00:58:42 A__suave__resnet50__s43 | ep 4/15 | 2.5 min | perdida 0.419 | val 0.830
+2026-10-12 00:59:20 A__suave__resnet50__s43 | ep 5/15 | 3.1 min | perdida 0.381 | val 0.852
+2026-10-12 00:59:57 A__suave__resnet50__s43 | ep 6/15 | 3.8 min | perdida 0.342 | val 0.815
+2026-10-12 01:00:35 A__suave__resnet50__s43 | ep 7/15 | 4.4 min | perdida 0.290 | val 0.819
+2026-10-12 01:01:12 A__suave__resnet50__s43 | ep 8/15 | 5.0 min | perdida 0.271 | val 0.867
+2026-10-12 01:01:50 A__suave__resnet50__s43 | ep 9/15 | 5.6 min | perdida 0.202 | val 0.849
+2026-10-12 01:02:27 A__suave__resnet50__s43 | ep 10/15 | 6.3 min | perdida 0.156 | val 0.852
+2026-10-12 01:03:05 A__suave__resnet50__s43 | ep 11/15 | 6.9 min | perdida 0.149 | val 0.859
+2026-10-12 01:03:42 A__suave__resnet50__s43 | ep 12/15 | 7.5 min | perdida 0.119 | val 0.861
+2026-10-12 01:04:20 A__suave__resnet50__s43 | ep 13/15 | 8.1 min | perdida 0.109 | val 0.884
+2026-10-12 01:04:57 A__suave__resnet50__s43 | ep 14/15 | 8.8 min | perdida 0.098 | val 0.881
+2026-10-12 01:05:35 A__suave__resnet50__s43 | ep 15/15 | 9.4 min | perdida 0.100 | val 0.865
+2026-10-12 01:05:37 A__suave__resnet50__s43 terminado en 9.4 min | val 0.865 (AUC 0.947)
+2026-10-12 01:09:12 A__sin__efficientnet_b3__s42 | ep 1/15 | 3.6 min | perdida 0.812 | val 0.801
+2026-10-12 01:09:49 A__sin__efficientnet_b3__s42 | ep 2/15 | 4.2 min | perdida 0.488 | val 0.839
+2026-10-12 01:10:26 A__sin__efficientnet_b3__s42 | ep 3/15 | 4.8 min | perdida 0.314 | val 0.771
+2026-10-12 01:11:03 A__sin__efficientnet_b3__s42 | ep 4/15 | 5.4 min | perdida 0.275 | val 0.857
+2026-10-12 01:11:41 A__sin__efficientnet_b3__s42 | ep 5/15 | 6.1 min | perdida 0.211 | val 0.858
+2026-10-12 01:12:18 A__sin__efficientnet_b3__s42 | ep 6/15 | 6.7 min | perdida 0.171 | val 0.867
+2026-10-12 01:12:55 A__sin__efficientnet_b3__s42 | ep 7/15 | 7.3 min | perdida 0.122 | val 0.868
+2026-10-12 01:13:33 A__sin__efficientnet_b3__s42 | ep 8/15 | 7.9 min | perdida 0.058 | val 0.854
+2026-10-12 01:14:10 A__sin__efficientnet_b3__s42 | ep 9/15 | 8.5 min | perdida 0.068 | val 0.843
+2026-10-12 01:14:47 A__sin__efficientnet_b3__s42 | ep 10/15 | 9.2 min | perdida 0.078 | val 0.864
+2026-10-12 01:15:25 A__sin__efficientnet_b3__s42 | ep 11/15 | 9.8 min | perdida 0.042 | val 0.872
+2026-10-12 01:16:02 A__sin__efficientnet_b3__s42 | ep 12/15 | 10.4 min | perdida 0.044 | val 0.871
+2026-10-12 01:16:39 A__sin__efficientnet_b3__s42 | ep 13/15 | 11.0 min | perdida 0.046 | val 0.858
+2026-10-12 01:17:16 A__sin__efficientnet_b3__s42 | ep 14/15 | 11.7 min | perdida 0.034 | val 0.851
+2026-10-12 01:17:54 A__sin__efficientnet_b3__s42 | ep 15/15 | 12.3 min | perdida 0.027 | val 0.847
+2026-10-12 01:17:57 A__sin__efficientnet_b3__s42 terminado en 12.3 min | val 0.847 (AUC 0.936)
+2026-10-12 01:18:39 A__suave_sin_espejo__efficientnet_b3__s42 | ep 1/15 | 0.7 min | perdida 0.824 | val 0.785
+2026-10-12 01:19:22 A__suave_sin_espejo__efficientnet_b3__s42 | ep 2/15 | 1.4 min | perdida 0.511 | val 0.798
+2026-10-12 01:20:04 A__suave_sin_espejo__efficientnet_b3__s42 | ep 3/15 | 2.1 min | perdida 0.419 | val 0.794
+2026-10-12 01:20:47 A__suave_sin_espejo__efficientnet_b3__s42 | ep 4/15 | 2.8 min | perdida 0.380 | val 0.840
+2026-10-12 01:21:29 A__suave_sin_espejo__efficientnet_b3__s42 | ep 5/15 | 3.5 min | perdida 0.294 | val 0.834
+2026-10-12 01:22:11 A__suave_sin_espejo__efficientnet_b3__s42 | ep 6/15 | 4.2 min | perdida 0.201 | val 0.861
+2026-10-12 01:22:54 A__suave_sin_espejo__efficientnet_b3__s42 | ep 7/15 | 4.9 min | perdida 0.230 | val 0.841
+2026-10-12 01:23:36 A__suave_sin_espejo__efficientnet_b3__s42 | ep 8/15 | 5.7 min | perdida 0.177 | val 0.860
+2026-10-12 01:24:18 A__suave_sin_espejo__efficientnet_b3__s42 | ep 9/15 | 6.4 min | perdida 0.134 | val 0.865
+2026-10-12 01:25:01 A__suave_sin_espejo__efficientnet_b3__s42 | ep 10/15 | 7.1 min | perdida 0.088 | val 0.844
+2026-10-12 01:25:43 A__suave_sin_espejo__efficientnet_b3__s42 | ep 11/15 | 7.8 min | perdida 0.114 | val 0.837
+2026-10-12 01:26:25 A__suave_sin_espejo__efficientnet_b3__s42 | ep 12/15 | 8.5 min | perdida 0.090 | val 0.841
+2026-10-12 01:27:08 A__suave_sin_espejo__efficientnet_b3__s42 | ep 13/15 | 9.2 min | perdida 0.085 | val 0.845
+2026-10-12 01:27:50 A__suave_sin_espejo__efficientnet_b3__s42 | ep 14/15 | 9.9 min | perdida 0.074 | val 0.853
+2026-10-12 01:28:33 A__suave_sin_espejo__efficientnet_b3__s42 | ep 15/15 | 10.6 min | perdida 0.074 | val 0.849
+2026-10-12 01:28:35 A__suave_sin_espejo__efficientnet_b3__s42 terminado en 10.6 min | val 0.849 (AUC 0.938)
+2026-10-12 01:29:18 A__suave__efficientnet_b3__s42 | ep 1/15 | 0.7 min | perdida 0.824 | val 0.780
+2026-10-12 01:30:01 A__suave__efficientnet_b3__s42 | ep 2/15 | 1.4 min | perdida 0.513 | val 0.795
+2026-10-12 01:30:43 A__suave__efficientnet_b3__s42 | ep 3/15 | 2.1 min | perdida 0.417 | val 0.799
+2026-10-12 01:31:26 A__suave__efficientnet_b3__s42 | ep 4/15 | 2.8 min | perdida 0.409 | val 0.836
+2026-10-12 01:32:08 A__suave__efficientnet_b3__s42 | ep 5/15 | 3.5 min | perdida 0.321 | val 0.837
+2026-10-12 01:32:51 A__suave__efficientnet_b3__s42 | ep 6/15 | 4.3 min | perdida 0.261 | val 0.847
+2026-10-12 01:33:33 A__suave__efficientnet_b3__s42 | ep 7/15 | 5.0 min | perdida 0.243 | val 0.851
+2026-10-12 01:34:16 A__suave__efficientnet_b3__s42 | ep 8/15 | 5.7 min | perdida 0.217 | val 0.847
+2026-10-12 01:34:58 A__suave__efficientnet_b3__s42 | ep 9/15 | 6.4 min | perdida 0.193 | val 0.860
+2026-10-12 01:35:41 A__suave__efficientnet_b3__s42 | ep 10/15 | 7.1 min | perdida 0.130 | val 0.848
+2026-10-12 01:36:23 A__suave__efficientnet_b3__s42 | ep 11/15 | 7.8 min | perdida 0.145 | val 0.841
+2026-10-12 01:37:06 A__suave__efficientnet_b3__s42 | ep 12/15 | 8.5 min | perdida 0.103 | val 0.837
+2026-10-12 01:37:48 A__suave__efficientnet_b3__s42 | ep 13/15 | 9.2 min | perdida 0.115 | val 0.855
+2026-10-12 01:38:31 A__suave__efficientnet_b3__s42 | ep 14/15 | 9.9 min | perdida 0.102 | val 0.856
+2026-10-12 01:39:13 A__suave__efficientnet_b3__s42 | ep 15/15 | 10.6 min | perdida 0.099 | val 0.857
+2026-10-12 01:39:15 A__suave__efficientnet_b3__s42 terminado en 10.7 min | val 0.857 (AUC 0.945)
+2026-10-12 01:39:52 A__sin__efficientnet_b3__s43 | ep 1/15 | 0.6 min | perdida 0.809 | val 0.809
+2026-10-12 01:40:28 A__sin__efficientnet_b3__s43 | ep 2/15 | 1.2 min | perdida 0.430 | val 0.809
+2026-10-12 01:41:04 A__sin__efficientnet_b3__s43 | ep 3/15 | 1.8 min | perdida 0.353 | val 0.811
+2026-10-12 01:41:41 A__sin__efficientnet_b3__s43 | ep 4/15 | 2.4 min | perdida 0.291 | val 0.818
+2026-10-12 01:42:17 A__sin__efficientnet_b3__s43 | ep 5/15 | 3.0 min | perdida 0.197 | val 0.836
+2026-10-12 01:42:53 A__sin__efficientnet_b3__s43 | ep 6/15 | 3.6 min | perdida 0.166 | val 0.811
+2026-10-12 01:43:29 A__sin__efficientnet_b3__s43 | ep 7/15 | 4.2 min | perdida 0.089 | val 0.836
+2026-10-12 01:44:05 A__sin__efficientnet_b3__s43 | ep 8/15 | 4.8 min | perdida 0.121 | val 0.804
+2026-10-12 01:44:41 A__sin__efficientnet_b3__s43 | ep 9/15 | 5.4 min | perdida 0.080 | val 0.789
+2026-10-12 01:45:18 A__sin__efficientnet_b3__s43 | ep 10/15 | 6.0 min | perdida 0.063 | val 0.835
+2026-10-12 01:45:54 A__sin__efficientnet_b3__s43 | ep 11/15 | 6.6 min | perdida 0.044 | val 0.860
+2026-10-12 01:46:30 A__sin__efficientnet_b3__s43 | ep 12/15 | 7.2 min | perdida 0.044 | val 0.851
+2026-10-12 01:47:06 A__sin__efficientnet_b3__s43 | ep 13/15 | 7.8 min | perdida 0.043 | val 0.858
+2026-10-12 01:47:42 A__sin__efficientnet_b3__s43 | ep 14/15 | 8.4 min | perdida 0.027 | val 0.847
+2026-10-12 01:48:18 A__sin__efficientnet_b3__s43 | ep 15/15 | 9.0 min | perdida 0.042 | val 0.846
+2026-10-12 01:48:21 A__sin__efficientnet_b3__s43 terminado en 9.1 min | val 0.846 (AUC 0.935)
+2026-10-12 01:49:04 A__suave_sin_espejo__efficientnet_b3__s43 | ep 1/15 | 0.7 min | perdida 0.825 | val 0.769
+2026-10-12 01:49:46 A__suave_sin_espejo__efficientnet_b3__s43 | ep 2/15 | 1.4 min | perdida 0.460 | val 0.853
+2026-10-12 01:50:28 A__suave_sin_espejo__efficientnet_b3__s43 | ep 3/15 | 2.1 min | perdida 0.399 | val 0.815
+2026-10-12 01:51:11 A__suave_sin_espejo__efficientnet_b3__s43 | ep 4/15 | 2.8 min | perdida 0.350 | val 0.838
+2026-10-12 01:51:53 A__suave_sin_espejo__efficientnet_b3__s43 | ep 5/15 | 3.5 min | perdida 0.312 | val 0.843
+2026-10-12 01:52:35 A__suave_sin_espejo__efficientnet_b3__s43 | ep 6/15 | 4.2 min | perdida 0.257 | val 0.807
+2026-10-12 01:53:18 A__suave_sin_espejo__efficientnet_b3__s43 | ep 7/15 | 4.9 min | perdida 0.202 | val 0.811
+2026-10-12 01:54:00 A__suave_sin_espejo__efficientnet_b3__s43 | ep 8/15 | 5.7 min | perdida 0.153 | val 0.857
+2026-10-12 01:54:42 A__suave_sin_espejo__efficientnet_b3__s43 | ep 9/15 | 6.4 min | perdida 0.151 | val 0.846
+2026-10-12 01:55:25 A__suave_sin_espejo__efficientnet_b3__s43 | ep 10/15 | 7.1 min | perdida 0.132 | val 0.844
+2026-10-12 01:56:07 A__suave_sin_espejo__efficientnet_b3__s43 | ep 11/15 | 7.8 min | perdida 0.093 | val 0.851
+2026-10-12 01:56:49 A__suave_sin_espejo__efficientnet_b3__s43 | ep 12/15 | 8.5 min | perdida 0.087 | val 0.856
+2026-10-12 01:57:32 A__suave_sin_espejo__efficientnet_b3__s43 | ep 13/15 | 9.2 min | perdida 0.081 | val 0.843
+2026-10-12 01:58:14 A__suave_sin_espejo__efficientnet_b3__s43 | ep 14/15 | 9.9 min | perdida 0.078 | val 0.860
+2026-10-12 01:58:57 A__suave_sin_espejo__efficientnet_b3__s43 | ep 15/15 | 10.6 min | perdida 0.086 | val 0.851
+2026-10-12 01:58:59 A__suave_sin_espejo__efficientnet_b3__s43 terminado en 10.6 min | val 0.851 (AUC 0.927)
+2026-10-12 01:59:42 A__suave__efficientnet_b3__s43 | ep 1/15 | 0.7 min | perdida 0.823 | val 0.803
+2026-10-12 02:00:24 A__suave__efficientnet_b3__s43 | ep 2/15 | 1.4 min | perdida 0.479 | val 0.830
+2026-10-12 02:01:07 A__suave__efficientnet_b3__s43 | ep 3/15 | 2.1 min | perdida 0.433 | val 0.794
+2026-10-12 02:01:49 A__suave__efficientnet_b3__s43 | ep 4/15 | 2.8 min | perdida 0.397 | val 0.836
+2026-10-12 02:02:32 A__suave__efficientnet_b3__s43 | ep 5/15 | 3.5 min | perdida 0.342 | val 0.845
+2026-10-12 02:03:14 A__suave__efficientnet_b3__s43 | ep 6/15 | 4.3 min | perdida 0.298 | val 0.842
+2026-10-12 02:03:57 A__suave__efficientnet_b3__s43 | ep 7/15 | 5.0 min | perdida 0.257 | val 0.819
+2026-10-12 02:04:39 A__suave__efficientnet_b3__s43 | ep 8/15 | 5.7 min | perdida 0.209 | val 0.839
+2026-10-12 02:05:21 A__suave__efficientnet_b3__s43 | ep 9/15 | 6.4 min | perdida 0.197 | val 0.856
+2026-10-12 02:06:04 A__suave__efficientnet_b3__s43 | ep 10/15 | 7.1 min | perdida 0.144 | val 0.852
+2026-10-12 02:06:47 A__suave__efficientnet_b3__s43 | ep 11/15 | 7.8 min | perdida 0.141 | val 0.846
+2026-10-12 02:07:29 A__suave__efficientnet_b3__s43 | ep 12/15 | 8.5 min | perdida 0.128 | val 0.847
+2026-10-12 02:08:12 A__suave__efficientnet_b3__s43 | ep 13/15 | 9.2 min | perdida 0.143 | val 0.861
+2026-10-12 02:08:55 A__suave__efficientnet_b3__s43 | ep 14/15 | 9.9 min | perdida 0.118 | val 0.851
+2026-10-12 02:09:37 A__suave__efficientnet_b3__s43 | ep 15/15 | 10.6 min | perdida 0.121 | val 0.865
+2026-10-12 02:09:39 A__suave__efficientnet_b3__s43 terminado en 10.7 min | val 0.865 (AUC 0.931)
+2026-10-12 02:09:40 Exp. A completo
+2026-10-12 02:10:20 Exp. A: aumento de rodilla elegido = sin
+2026-10-12 02:10:52 B__resnet50__lr0.0001 | ep 1/25 | 0.5 min | perdida 0.845 | val 0.787
+2026-10-12 02:11:23 B__resnet50__lr0.0001 | ep 2/25 | 1.0 min | perdida 0.513 | val 0.799
+2026-10-12 02:11:54 B__resnet50__lr0.0001 | ep 3/25 | 1.6 min | perdida 0.354 | val 0.762
+2026-10-12 02:12:25 B__resnet50__lr0.0001 | ep 4/25 | 2.1 min | perdida 0.335 | val 0.866
+2026-10-12 02:12:56 B__resnet50__lr0.0001 | ep 5/25 | 2.6 min | perdida 0.212 | val 0.792
+2026-10-12 02:13:28 B__resnet50__lr0.0001 | ep 6/25 | 3.1 min | perdida 0.204 | val 0.838
+2026-10-12 02:13:59 B__resnet50__lr0.0001 | ep 7/25 | 3.6 min | perdida 0.119 | val 0.828
+2026-10-12 02:14:30 B__resnet50__lr0.0001 | ep 8/25 | 4.2 min | perdida 0.137 | val 0.820
+2026-10-12 02:15:01 B__resnet50__lr0.0001 | ep 9/25 | 4.7 min | perdida 0.114 | val 0.810
+2026-10-12 02:15:32 B__resnet50__lr0.0001 | ep 10/25 | 5.2 min | perdida 0.083 | val 0.848
+2026-10-12 02:16:03 B__resnet50__lr0.0001 | ep 11/25 | 5.7 min | perdida 0.039 | val 0.848
+2026-10-12 02:16:35 B__resnet50__lr0.0001 | ep 12/25 | 6.2 min | perdida 0.048 | val 0.871
+2026-10-12 02:17:06 B__resnet50__lr0.0001 | ep 13/25 | 6.8 min | perdida 0.035 | val 0.854
+2026-10-12 02:17:37 B__resnet50__lr0.0001 | ep 14/25 | 7.3 min | perdida 0.011 | val 0.883
+2026-10-12 02:18:08 B__resnet50__lr0.0001 | ep 15/25 | 7.8 min | perdida 0.009 | val 0.878
+2026-10-12 02:18:39 B__resnet50__lr0.0001 | ep 16/25 | 8.3 min | perdida 0.005 | val 0.880
+2026-10-12 02:19:10 B__resnet50__lr0.0001 | ep 17/25 | 8.8 min | perdida 0.016 | val 0.882
+2026-10-12 02:19:42 B__resnet50__lr0.0001 | ep 18/25 | 9.3 min | perdida 0.012 | val 0.875
+2026-10-12 02:20:13 B__resnet50__lr0.0001 | ep 19/25 | 9.9 min | perdida 0.009 | val 0.867
+2026-10-12 02:20:44 B__resnet50__lr0.0001 | ep 20/25 | 10.4 min | perdida 0.004 | val 0.875
+2026-10-12 02:21:15 B__resnet50__lr0.0001 | ep 21/25 | 10.9 min | perdida 0.004 | val 0.862
+2026-10-12 02:21:46 B__resnet50__lr0.0001 | ep 22/25 | 11.4 min | perdida 0.004 | val 0.858
+2026-10-12 02:22:17 B__resnet50__lr0.0001 | ep 23/25 | 11.9 min | perdida 0.013 | val 0.856
+2026-10-12 02:22:48 B__resnet50__lr0.0001 | ep 24/25 | 12.5 min | perdida 0.002 | val 0.875
+2026-10-12 02:23:20 B__resnet50__lr0.0001 | ep 25/25 | 13.0 min | perdida 0.003 | val 0.864
+2026-10-12 02:23:22 B__resnet50__lr0.0001 terminado en 13.0 min | val 0.864 (AUC 0.936)
+2026-10-12 02:23:53 B__resnet50__lr3e-05 | ep 1/25 | 0.5 min | perdida 1.005 | val 0.747
+2026-10-12 02:24:24 B__resnet50__lr3e-05 | ep 2/25 | 1.0 min | perdida 0.633 | val 0.815
+2026-10-12 02:24:55 B__resnet50__lr3e-05 | ep 3/25 | 1.6 min | perdida 0.378 | val 0.827
+2026-10-12 02:25:26 B__resnet50__lr3e-05 | ep 4/25 | 2.1 min | perdida 0.340 | val 0.846
+2026-10-12 02:25:58 B__resnet50__lr3e-05 | ep 5/25 | 2.6 min | perdida 0.259 | val 0.861
+2026-10-12 02:26:29 B__resnet50__lr3e-05 | ep 6/25 | 3.1 min | perdida 0.235 | val 0.803
+2026-10-12 02:27:00 B__resnet50__lr3e-05 | ep 7/25 | 3.6 min | perdida 0.134 | val 0.843
+2026-10-12 02:27:31 B__resnet50__lr3e-05 | ep 8/25 | 4.2 min | perdida 0.095 | val 0.829
+2026-10-12 02:28:02 B__resnet50__lr3e-05 | ep 9/25 | 4.7 min | perdida 0.098 | val 0.815
+2026-10-12 02:28:34 B__resnet50__lr3e-05 | ep 10/25 | 5.2 min | perdida 0.058 | val 0.847
+2026-10-12 02:29:05 B__resnet50__lr3e-05 | ep 11/25 | 5.7 min | perdida 0.064 | val 0.817
+2026-10-12 02:29:36 B__resnet50__lr3e-05 | ep 12/25 | 6.2 min | perdida 0.043 | val 0.810
+2026-10-12 02:30:07 B__resnet50__lr3e-05 | ep 13/25 | 6.8 min | perdida 0.038 | val 0.832
+2026-10-12 02:30:38 B__resnet50__lr3e-05 | ep 14/25 | 7.3 min | perdida 0.025 | val 0.797
+2026-10-12 02:31:09 B__resnet50__lr3e-05 | ep 15/25 | 7.8 min | perdida 0.019 | val 0.816
+2026-10-12 02:31:40 B__resnet50__lr3e-05 | ep 16/25 | 8.3 min | perdida 0.011 | val 0.819
+2026-10-12 02:32:12 B__resnet50__lr3e-05 | ep 17/25 | 8.8 min | perdida 0.017 | val 0.828
+2026-10-12 02:32:43 B__resnet50__lr3e-05 | ep 18/25 | 9.3 min | perdida 0.022 | val 0.831
+2026-10-12 02:33:14 B__resnet50__lr3e-05 | ep 19/25 | 9.9 min | perdida 0.019 | val 0.843
+2026-10-12 02:33:45 B__resnet50__lr3e-05 | ep 20/25 | 10.4 min | perdida 0.009 | val 0.833
+2026-10-12 02:34:16 B__resnet50__lr3e-05 | ep 21/25 | 10.9 min | perdida 0.009 | val 0.811
+2026-10-12 02:34:47 B__resnet50__lr3e-05 | ep 22/25 | 11.4 min | perdida 0.007 | val 0.827
+2026-10-12 02:35:18 B__resnet50__lr3e-05 | ep 23/25 | 11.9 min | perdida 0.010 | val 0.807
+2026-10-12 02:35:50 B__resnet50__lr3e-05 | ep 24/25 | 12.5 min | perdida 0.006 | val 0.839
+2026-10-12 02:36:21 B__resnet50__lr3e-05 | ep 25/25 | 13.0 min | perdida 0.009 | val 0.819
+2026-10-12 02:36:23 B__resnet50__lr3e-05 terminado en 13.0 min | val 0.819 (AUC 0.934)
+2026-10-12 02:39:03 B__densenet121__lr0.0001 | ep 1/25 | 2.7 min | perdida 0.816 | val 0.762
+2026-10-12 02:39:41 B__densenet121__lr0.0001 | ep 2/25 | 3.3 min | perdida 0.604 | val 0.817
+2026-10-12 02:40:18 B__densenet121__lr0.0001 | ep 3/25 | 3.9 min | perdida 0.443 | val 0.747
+2026-10-12 02:40:55 B__densenet121__lr0.0001 | ep 4/25 | 4.5 min | perdida 0.461 | val 0.806
+2026-10-12 02:41:32 B__densenet121__lr0.0001 | ep 5/25 | 5.2 min | perdida 0.376 | val 0.799
+2026-10-12 02:42:09 B__densenet121__lr0.0001 | ep 6/25 | 5.8 min | perdida 0.311 | val 0.860
+2026-10-12 02:42:46 B__densenet121__lr0.0001 | ep 7/25 | 6.4 min | perdida 0.236 | val 0.821
+2026-10-12 02:43:23 B__densenet121__lr0.0001 | ep 8/25 | 7.0 min | perdida 0.217 | val 0.832
+2026-10-12 02:44:01 B__densenet121__lr0.0001 | ep 9/25 | 7.6 min | perdida 0.209 | val 0.786
+2026-10-12 02:44:38 B__densenet121__lr0.0001 | ep 10/25 | 8.3 min | perdida 0.181 | val 0.843
+2026-10-12 02:45:15 B__densenet121__lr0.0001 | ep 11/25 | 8.9 min | perdida 0.164 | val 0.826
+2026-10-12 02:45:52 B__densenet121__lr0.0001 | ep 12/25 | 9.5 min | perdida 0.103 | val 0.857
+2026-10-12 02:46:29 B__densenet121__lr0.0001 | ep 13/25 | 10.1 min | perdida 0.103 | val 0.824
+2026-10-12 02:47:06 B__densenet121__lr0.0001 | ep 14/25 | 10.7 min | perdida 0.047 | val 0.831
+2026-10-12 02:47:43 B__densenet121__lr0.0001 | ep 15/25 | 11.3 min | perdida 0.049 | val 0.860
+2026-10-12 02:48:20 B__densenet121__lr0.0001 | ep 16/25 | 12.0 min | perdida 0.048 | val 0.837
+2026-10-12 02:48:58 B__densenet121__lr0.0001 | ep 17/25 | 12.6 min | perdida 0.024 | val 0.849
+2026-10-12 02:49:35 B__densenet121__lr0.0001 | ep 18/25 | 13.2 min | perdida 0.048 | val 0.845
+2026-10-12 02:50:12 B__densenet121__lr0.0001 | ep 19/25 | 13.8 min | perdida 0.038 | val 0.858
+2026-10-12 02:50:49 B__densenet121__lr0.0001 | ep 20/25 | 14.4 min | perdida 0.016 | val 0.836
+2026-10-12 02:51:26 B__densenet121__lr0.0001 | ep 21/25 | 15.1 min | perdida 0.014 | val 0.838
+2026-10-12 02:52:03 B__densenet121__lr0.0001 | ep 22/25 | 15.7 min | perdida 0.016 | val 0.824
+2026-10-12 02:52:40 B__densenet121__lr0.0001 | ep 23/25 | 16.3 min | perdida 0.028 | val 0.830
+2026-10-12 02:53:17 B__densenet121__lr0.0001 | ep 24/25 | 16.9 min | perdida 0.008 | val 0.854
+2026-10-12 02:53:54 B__densenet121__lr0.0001 | ep 25/25 | 17.5 min | perdida 0.019 | val 0.824
+2026-10-12 02:53:56 B__densenet121__lr0.0001 terminado en 17.6 min | val 0.824 (AUC 0.929)
+2026-10-12 02:54:34 B__densenet121__lr3e-05 | ep 1/25 | 0.6 min | perdida 0.952 | val 0.779
+2026-10-12 02:55:11 B__densenet121__lr3e-05 | ep 2/25 | 1.2 min | perdida 0.632 | val 0.806
+2026-10-12 02:55:48 B__densenet121__lr3e-05 | ep 3/25 | 1.9 min | perdida 0.430 | val 0.818
+2026-10-12 02:56:25 B__densenet121__lr3e-05 | ep 4/25 | 2.5 min | perdida 0.391 | val 0.827
+2026-10-12 02:57:02 B__densenet121__lr3e-05 | ep 5/25 | 3.1 min | perdida 0.331 | val 0.845
+2026-10-12 02:57:39 B__densenet121__lr3e-05 | ep 6/25 | 3.7 min | perdida 0.283 | val 0.836
+2026-10-12 02:58:16 B__densenet121__lr3e-05 | ep 7/25 | 4.3 min | perdida 0.231 | val 0.841
+2026-10-12 02:58:53 B__densenet121__lr3e-05 | ep 8/25 | 4.9 min | perdida 0.168 | val 0.834
+2026-10-12 02:59:30 B__densenet121__lr3e-05 | ep 9/25 | 5.6 min | perdida 0.158 | val 0.809
+2026-10-12 03:00:07 B__densenet121__lr3e-05 | ep 10/25 | 6.2 min | perdida 0.142 | val 0.831
+2026-10-12 03:00:44 B__densenet121__lr3e-05 | ep 11/25 | 6.8 min | perdida 0.120 | val 0.840
+2026-10-12 03:01:21 B__densenet121__lr3e-05 | ep 12/25 | 7.4 min | perdida 0.092 | val 0.844
+2026-10-12 03:01:59 B__densenet121__lr3e-05 | ep 13/25 | 8.0 min | perdida 0.072 | val 0.818
+2026-10-12 03:02:36 B__densenet121__lr3e-05 | ep 14/25 | 8.7 min | perdida 0.047 | val 0.842
+2026-10-12 03:03:13 B__densenet121__lr3e-05 | ep 15/25 | 9.3 min | perdida 0.055 | val 0.851
+2026-10-12 03:03:50 B__densenet121__lr3e-05 | ep 16/25 | 9.9 min | perdida 0.042 | val 0.813
+2026-10-12 03:04:27 B__densenet121__lr3e-05 | ep 17/25 | 10.5 min | perdida 0.039 | val 0.840
+2026-10-12 03:05:04 B__densenet121__lr3e-05 | ep 18/25 | 11.1 min | perdida 0.055 | val 0.822
+2026-10-12 03:05:41 B__densenet121__lr3e-05 | ep 19/25 | 11.7 min | perdida 0.046 | val 0.844
+2026-10-12 03:06:18 B__densenet121__lr3e-05 | ep 20/25 | 12.4 min | perdida 0.025 | val 0.836
+2026-10-12 03:06:55 B__densenet121__lr3e-05 | ep 21/25 | 13.0 min | perdida 0.025 | val 0.828
+2026-10-12 03:07:32 B__densenet121__lr3e-05 | ep 22/25 | 13.6 min | perdida 0.019 | val 0.828
+2026-10-12 03:08:09 B__densenet121__lr3e-05 | ep 23/25 | 14.2 min | perdida 0.039 | val 0.806
+2026-10-12 03:08:46 B__densenet121__lr3e-05 | ep 24/25 | 14.8 min | perdida 0.018 | val 0.848
+2026-10-12 03:09:23 B__densenet121__lr3e-05 | ep 25/25 | 15.4 min | perdida 0.031 | val 0.822
+2026-10-12 03:09:25 B__densenet121__lr3e-05 terminado en 15.5 min | val 0.822 (AUC 0.928)
+2026-10-12 03:11:49 B__vgg19_bn__lr0.0001 | ep 1/25 | 2.4 min | perdida 0.835 | val 0.762
+2026-10-12 03:13:24 B__vgg19_bn__lr0.0001 | ep 2/25 | 4.0 min | perdida 0.580 | val 0.821
+2026-10-12 03:15:00 B__vgg19_bn__lr0.0001 | ep 3/25 | 5.6 min | perdida 0.418 | val 0.805
+2026-10-12 03:16:35 B__vgg19_bn__lr0.0001 | ep 4/25 | 7.1 min | perdida 0.428 | val 0.816
+2026-10-12 03:18:10 B__vgg19_bn__lr0.0001 | ep 5/25 | 8.7 min | perdida 0.360 | val 0.785
+2026-10-12 03:19:45 B__vgg19_bn__lr0.0001 | ep 6/25 | 10.3 min | perdida 0.339 | val 0.822
+2026-10-12 03:21:20 B__vgg19_bn__lr0.0001 | ep 7/25 | 11.9 min | perdida 0.234 | val 0.822
+2026-10-12 03:22:55 B__vgg19_bn__lr0.0001 | ep 8/25 | 13.5 min | perdida 0.198 | val 0.770
+2026-10-12 03:24:30 B__vgg19_bn__lr0.0001 | ep 9/25 | 15.1 min | perdida 0.168 | val 0.811
+2026-10-12 03:26:05 B__vgg19_bn__lr0.0001 | ep 10/25 | 16.6 min | perdida 0.143 | val 0.806
+2026-10-12 03:27:40 B__vgg19_bn__lr0.0001 | ep 11/25 | 18.2 min | perdida 0.119 | val 0.771
+2026-10-12 03:29:15 B__vgg19_bn__lr0.0001 | ep 12/25 | 19.8 min | perdida 0.085 | val 0.819
+2026-10-12 03:30:50 B__vgg19_bn__lr0.0001 | ep 13/25 | 21.4 min | perdida 0.055 | val 0.836
+2026-10-12 03:32:26 B__vgg19_bn__lr0.0001 | ep 14/25 | 23.0 min | perdida 0.037 | val 0.784
+2026-10-12 03:34:01 B__vgg19_bn__lr0.0001 | ep 15/25 | 24.6 min | perdida 0.029 | val 0.840
+2026-10-12 03:35:36 B__vgg19_bn__lr0.0001 | ep 16/25 | 26.2 min | perdida 0.022 | val 0.838
+2026-10-12 03:37:11 B__vgg19_bn__lr0.0001 | ep 17/25 | 27.7 min | perdida 0.016 | val 0.813
+2026-10-12 03:38:46 B__vgg19_bn__lr0.0001 | ep 18/25 | 29.3 min | perdida 0.023 | val 0.837
+2026-10-12 03:40:21 B__vgg19_bn__lr0.0001 | ep 19/25 | 30.9 min | perdida 0.023 | val 0.836
+2026-10-12 03:41:56 B__vgg19_bn__lr0.0001 | ep 20/25 | 32.5 min | perdida 0.012 | val 0.827
+2026-10-12 03:43:33 B__vgg19_bn__lr0.0001 | ep 21/25 | 34.1 min | perdida 0.008 | val 0.833
+2026-10-12 03:45:10 B__vgg19_bn__lr0.0001 | ep 22/25 | 35.7 min | perdida 0.008 | val 0.829
+2026-10-12 03:46:46 B__vgg19_bn__lr0.0001 | ep 23/25 | 37.3 min | perdida 0.009 | val 0.808
+2026-10-12 03:48:23 B__vgg19_bn__lr0.0001 | ep 24/25 | 38.9 min | perdida 0.006 | val 0.841
+2026-10-12 03:50:00 B__vgg19_bn__lr0.0001 | ep 25/25 | 40.6 min | perdida 0.008 | val 0.819
+2026-10-12 03:50:23 B__vgg19_bn__lr0.0001 terminado en 41.0 min | val 0.819 (AUC 0.920)
+2026-10-12 03:51:55 B__vgg19_bn__lr3e-05 | ep 1/25 | 1.5 min | perdida 0.962 | val 0.719
+2026-10-12 03:53:26 B__vgg19_bn__lr3e-05 | ep 2/25 | 3.0 min | perdida 0.650 | val 0.826
+2026-10-12 03:54:57 B__vgg19_bn__lr3e-05 | ep 3/25 | 4.6 min | perdida 0.439 | val 0.848
+2026-10-12 03:56:28 B__vgg19_bn__lr3e-05 | ep 4/25 | 6.1 min | perdida 0.412 | val 0.850
+2026-10-12 03:57:59 B__vgg19_bn__lr3e-05 | ep 5/25 | 7.6 min | perdida 0.317 | val 0.800
+2026-10-12 03:59:30 B__vgg19_bn__lr3e-05 | ep 6/25 | 9.1 min | perdida 0.284 | val 0.827
+2026-10-12 04:01:01 B__vgg19_bn__lr3e-05 | ep 7/25 | 10.6 min | perdida 0.207 | val 0.845
+2026-10-12 04:02:32 B__vgg19_bn__lr3e-05 | ep 8/25 | 12.1 min | perdida 0.154 | val 0.848
+2026-10-12 04:04:03 B__vgg19_bn__lr3e-05 | ep 9/25 | 13.6 min | perdida 0.132 | val 0.825
+2026-10-12 04:05:34 B__vgg19_bn__lr3e-05 | ep 10/25 | 15.2 min | perdida 0.112 | val 0.818
+2026-10-12 04:07:04 B__vgg19_bn__lr3e-05 | ep 11/25 | 16.7 min | perdida 0.091 | val 0.836
+2026-10-12 04:08:35 B__vgg19_bn__lr3e-05 | ep 12/25 | 18.2 min | perdida 0.076 | val 0.850
+2026-10-12 04:10:06 B__vgg19_bn__lr3e-05 | ep 13/25 | 19.7 min | perdida 0.058 | val 0.845
+2026-10-12 04:11:37 B__vgg19_bn__lr3e-05 | ep 14/25 | 21.2 min | perdida 0.040 | val 0.850
+2026-10-12 04:13:08 B__vgg19_bn__lr3e-05 | ep 15/25 | 22.7 min | perdida 0.035 | val 0.854
+2026-10-12 04:14:39 B__vgg19_bn__lr3e-05 | ep 16/25 | 24.3 min | perdida 0.027 | val 0.832
+2026-10-12 04:16:10 B__vgg19_bn__lr3e-05 | ep 17/25 | 25.8 min | perdida 0.025 | val 0.832
+2026-10-12 04:17:41 B__vgg19_bn__lr3e-05 | ep 18/25 | 27.3 min | perdida 0.035 | val 0.851
+2026-10-12 04:19:11 B__vgg19_bn__lr3e-05 | ep 19/25 | 28.8 min | perdida 0.028 | val 0.846
+2026-10-12 04:20:42 B__vgg19_bn__lr3e-05 | ep 20/25 | 30.3 min | perdida 0.018 | val 0.832
+2026-10-12 04:22:13 B__vgg19_bn__lr3e-05 | ep 21/25 | 31.8 min | perdida 0.017 | val 0.812
+2026-10-12 04:23:44 B__vgg19_bn__lr3e-05 | ep 22/25 | 33.3 min | perdida 0.014 | val 0.816
+2026-10-12 04:25:15 B__vgg19_bn__lr3e-05 | ep 23/25 | 34.9 min | perdida 0.021 | val 0.828
+2026-10-12 04:26:46 B__vgg19_bn__lr3e-05 | ep 24/25 | 36.4 min | perdida 0.013 | val 0.840
+2026-10-12 04:28:17 B__vgg19_bn__lr3e-05 | ep 25/25 | 37.9 min | perdida 0.017 | val 0.832
+2026-10-12 04:28:34 B__vgg19_bn__lr3e-05 terminado en 38.2 min | val 0.832 (AUC 0.930)
+2026-10-12 04:29:10 B__efficientnet_b3__lr0.0001 | ep 1/25 | 0.6 min | perdida 0.882 | val 0.809
+2026-10-12 04:29:45 B__efficientnet_b3__lr0.0001 | ep 2/25 | 1.2 min | perdida 0.498 | val 0.835
+2026-10-12 04:30:21 B__efficientnet_b3__lr0.0001 | ep 3/25 | 1.8 min | perdida 0.328 | val 0.775
+2026-10-12 04:30:56 B__efficientnet_b3__lr0.0001 | ep 4/25 | 2.4 min | perdida 0.293 | val 0.839
+2026-10-12 04:31:32 B__efficientnet_b3__lr0.0001 | ep 5/25 | 3.0 min | perdida 0.213 | val 0.844
+2026-10-12 04:32:08 B__efficientnet_b3__lr0.0001 | ep 6/25 | 3.6 min | perdida 0.175 | val 0.855
+2026-10-12 04:32:43 B__efficientnet_b3__lr0.0001 | ep 7/25 | 4.1 min | perdida 0.129 | val 0.841
+2026-10-12 04:33:19 B__efficientnet_b3__lr0.0001 | ep 8/25 | 4.7 min | perdida 0.070 | val 0.828
+2026-10-12 04:33:54 B__efficientnet_b3__lr0.0001 | ep 9/25 | 5.3 min | perdida 0.089 | val 0.798
+2026-10-12 04:34:30 B__efficientnet_b3__lr0.0001 | ep 10/25 | 5.9 min | perdida 0.064 | val 0.843
+2026-10-12 04:35:05 B__efficientnet_b3__lr0.0001 | ep 11/25 | 6.5 min | perdida 0.046 | val 0.858
+2026-10-12 04:35:41 B__efficientnet_b3__lr0.0001 | ep 12/25 | 7.1 min | perdida 0.040 | val 0.855
+2026-10-12 04:36:17 B__efficientnet_b3__lr0.0001 | ep 13/25 | 7.7 min | perdida 0.041 | val 0.845
+2026-10-12 04:36:52 B__efficientnet_b3__lr0.0001 | ep 14/25 | 8.3 min | perdida 0.027 | val 0.848
+2026-10-12 04:37:28 B__efficientnet_b3__lr0.0001 | ep 15/25 | 8.9 min | perdida 0.015 | val 0.844
+2026-10-12 04:38:03 B__efficientnet_b3__lr0.0001 | ep 16/25 | 9.5 min | perdida 0.025 | val 0.832
+2026-10-12 04:38:39 B__efficientnet_b3__lr0.0001 | ep 17/25 | 10.1 min | perdida 0.021 | val 0.850
+2026-10-12 04:39:14 B__efficientnet_b3__lr0.0001 | ep 18/25 | 10.7 min | perdida 0.016 | val 0.851
+2026-10-12 04:39:50 B__efficientnet_b3__lr0.0001 | ep 19/25 | 11.3 min | perdida 0.027 | val 0.871
+2026-10-12 04:40:25 B__efficientnet_b3__lr0.0001 | ep 20/25 | 11.8 min | perdida 0.013 | val 0.870
+2026-10-12 04:41:01 B__efficientnet_b3__lr0.0001 | ep 21/25 | 12.4 min | perdida 0.010 | val 0.866
+2026-10-12 04:41:36 B__efficientnet_b3__lr0.0001 | ep 22/25 | 13.0 min | perdida 0.008 | val 0.858
+2026-10-12 04:42:12 B__efficientnet_b3__lr0.0001 | ep 23/25 | 13.6 min | perdida 0.015 | val 0.852
+2026-10-12 04:42:47 B__efficientnet_b3__lr0.0001 | ep 24/25 | 14.2 min | perdida 0.016 | val 0.855
+2026-10-12 04:43:23 B__efficientnet_b3__lr0.0001 | ep 25/25 | 14.8 min | perdida 0.009 | val 0.860
+2026-10-12 04:43:25 B__efficientnet_b3__lr0.0001 terminado en 14.8 min | val 0.860 (AUC 0.941)
+2026-10-12 04:44:01 B__efficientnet_b3__lr3e-05 | ep 1/25 | 0.6 min | perdida 1.032 | val 0.725
+2026-10-12 04:44:36 B__efficientnet_b3__lr3e-05 | ep 2/25 | 1.2 min | perdida 0.685 | val 0.805
+2026-10-12 04:45:12 B__efficientnet_b3__lr3e-05 | ep 3/25 | 1.8 min | perdida 0.447 | val 0.778
+2026-10-12 04:45:47 B__efficientnet_b3__lr3e-05 | ep 4/25 | 2.4 min | perdida 0.405 | val 0.812
+2026-10-12 04:46:23 B__efficientnet_b3__lr3e-05 | ep 5/25 | 3.0 min | perdida 0.360 | val 0.816
+2026-10-12 04:46:59 B__efficientnet_b3__lr3e-05 | ep 6/25 | 3.6 min | perdida 0.335 | val 0.822
+2026-10-12 04:47:34 B__efficientnet_b3__lr3e-05 | ep 7/25 | 4.2 min | perdida 0.265 | val 0.845
+2026-10-12 04:48:10 B__efficientnet_b3__lr3e-05 | ep 8/25 | 4.7 min | perdida 0.214 | val 0.833
+2026-10-12 04:48:45 B__efficientnet_b3__lr3e-05 | ep 9/25 | 5.3 min | perdida 0.203 | val 0.849
+2026-10-12 04:49:21 B__efficientnet_b3__lr3e-05 | ep 10/25 | 5.9 min | perdida 0.179 | val 0.848
+2026-10-12 04:49:56 B__efficientnet_b3__lr3e-05 | ep 11/25 | 6.5 min | perdida 0.142 | val 0.846
+2026-10-12 04:50:32 B__efficientnet_b3__lr3e-05 | ep 12/25 | 7.1 min | perdida 0.124 | val 0.841
+2026-10-12 04:51:08 B__efficientnet_b3__lr3e-05 | ep 13/25 | 7.7 min | perdida 0.118 | val 0.843
+2026-10-12 04:51:43 B__efficientnet_b3__lr3e-05 | ep 14/25 | 8.3 min | perdida 0.092 | val 0.846
+2026-10-12 04:52:19 B__efficientnet_b3__lr3e-05 | ep 15/25 | 8.9 min | perdida 0.077 | val 0.844
+2026-10-12 04:52:54 B__efficientnet_b3__lr3e-05 | ep 16/25 | 9.5 min | perdida 0.069 | val 0.829
+2026-10-12 04:53:30 B__efficientnet_b3__lr3e-05 | ep 17/25 | 10.1 min | perdida 0.101 | val 0.841
+2026-10-12 04:54:05 B__efficientnet_b3__lr3e-05 | ep 18/25 | 10.7 min | perdida 0.094 | val 0.853
+2026-10-12 04:54:41 B__efficientnet_b3__lr3e-05 | ep 19/25 | 11.3 min | perdida 0.084 | val 0.860
+2026-10-12 04:55:16 B__efficientnet_b3__lr3e-05 | ep 20/25 | 11.9 min | perdida 0.072 | val 0.847
+2026-10-12 04:55:52 B__efficientnet_b3__lr3e-05 | ep 21/25 | 12.4 min | perdida 0.067 | val 0.837
+2026-10-12 04:56:27 B__efficientnet_b3__lr3e-05 | ep 22/25 | 13.0 min | perdida 0.060 | val 0.848
+2026-10-12 04:57:03 B__efficientnet_b3__lr3e-05 | ep 23/25 | 13.6 min | perdida 0.075 | val 0.835
+2026-10-12 04:57:38 B__efficientnet_b3__lr3e-05 | ep 24/25 | 14.2 min | perdida 0.064 | val 0.848
+2026-10-12 04:58:14 B__efficientnet_b3__lr3e-05 | ep 25/25 | 14.8 min | perdida 0.066 | val 0.843
+2026-10-12 04:58:16 B__efficientnet_b3__lr3e-05 terminado en 14.8 min | val 0.843 (AUC 0.929)
+2026-10-12 04:59:10 B__swin_t__lr0.0001 | ep 1/25 | 0.9 min | perdida 0.765 | val 0.763
+2026-10-12 05:00:03 B__swin_t__lr0.0001 | ep 2/25 | 1.8 min | perdida 0.592 | val 0.832
+2026-10-12 05:00:56 B__swin_t__lr0.0001 | ep 3/25 | 2.7 min | perdida 0.469 | val 0.569
+2026-10-12 05:01:49 B__swin_t__lr0.0001 | ep 4/25 | 3.5 min | perdida 0.481 | val 0.810
+2026-10-12 05:02:42 B__swin_t__lr0.0001 | ep 5/25 | 4.4 min | perdida 0.385 | val 0.793
+2026-10-12 05:03:35 B__swin_t__lr0.0001 | ep 6/25 | 5.3 min | perdida 0.402 | val 0.851
+2026-10-12 05:04:28 B__swin_t__lr0.0001 | ep 7/25 | 6.2 min | perdida 0.288 | val 0.845
+2026-10-12 05:05:21 B__swin_t__lr0.0001 | ep 8/25 | 7.1 min | perdida 0.244 | val 0.841
+2026-10-12 05:06:14 B__swin_t__lr0.0001 | ep 9/25 | 8.0 min | perdida 0.252 | val 0.797
+2026-10-12 05:07:07 B__swin_t__lr0.0001 | ep 10/25 | 8.8 min | perdida 0.193 | val 0.802
+2026-10-12 05:08:00 B__swin_t__lr0.0001 | ep 11/25 | 9.7 min | perdida 0.118 | val 0.818
+2026-10-12 05:08:53 B__swin_t__lr0.0001 | ep 12/25 | 10.6 min | perdida 0.125 | val 0.816
+2026-10-12 05:09:46 B__swin_t__lr0.0001 | ep 13/25 | 11.5 min | perdida 0.072 | val 0.819
+2026-10-12 05:10:39 B__swin_t__lr0.0001 | ep 14/25 | 12.4 min | perdida 0.064 | val 0.852
+2026-10-12 05:11:32 B__swin_t__lr0.0001 | ep 15/25 | 13.3 min | perdida 0.097 | val 0.834
+2026-10-12 05:12:25 B__swin_t__lr0.0001 | ep 16/25 | 14.2 min | perdida 0.054 | val 0.812
+2026-10-12 05:13:18 B__swin_t__lr0.0001 | ep 17/25 | 15.0 min | perdida 0.047 | val 0.818
+2026-10-12 05:14:11 B__swin_t__lr0.0001 | ep 18/25 | 15.9 min | perdida 0.019 | val 0.841
+2026-10-12 05:15:04 B__swin_t__lr0.0001 | ep 19/25 | 16.8 min | perdida 0.023 | val 0.803
+2026-10-12 05:15:57 B__swin_t__lr0.0001 | ep 20/25 | 17.7 min | perdida 0.019 | val 0.827
+2026-10-12 05:16:50 B__swin_t__lr0.0001 | ep 21/25 | 18.6 min | perdida 0.012 | val 0.827
+2026-10-12 05:17:43 B__swin_t__lr0.0001 | ep 22/25 | 19.4 min | perdida 0.007 | val 0.819
+2026-10-12 05:18:36 B__swin_t__lr0.0001 | ep 23/25 | 20.3 min | perdida 0.008 | val 0.819
+2026-10-12 05:19:29 B__swin_t__lr0.0001 | ep 24/25 | 21.2 min | perdida 0.005 | val 0.819
+2026-10-12 05:20:22 B__swin_t__lr0.0001 | ep 25/25 | 22.1 min | perdida 0.006 | val 0.819
+2026-10-12 05:20:25 B__swin_t__lr0.0001 terminado en 22.2 min | val 0.819 (AUC 0.923)
+2026-10-12 05:21:23 B__swin_t__lr3e-05 | ep 1/25 | 1.0 min | perdida 0.844 | val 0.797
+2026-10-12 05:22:21 B__swin_t__lr3e-05 | ep 2/25 | 1.9 min | perdida 0.562 | val 0.828
+2026-10-12 05:23:18 B__swin_t__lr3e-05 | ep 3/25 | 2.9 min | perdida 0.383 | val 0.771
+2026-10-12 05:24:16 B__swin_t__lr3e-05 | ep 4/25 | 3.8 min | perdida 0.407 | val 0.808
+2026-10-12 05:25:13 B__swin_t__lr3e-05 | ep 5/25 | 4.8 min | perdida 0.356 | val 0.828
+2026-10-12 05:26:10 B__swin_t__lr3e-05 | ep 6/25 | 5.7 min | perdida 0.340 | val 0.823
+2026-10-12 05:27:08 B__swin_t__lr3e-05 | ep 7/25 | 6.7 min | perdida 0.266 | val 0.835
+2026-10-12 05:28:05 B__swin_t__lr3e-05 | ep 8/25 | 7.7 min | perdida 0.209 | val 0.850
+2026-10-12 05:29:03 B__swin_t__lr3e-05 | ep 9/25 | 8.6 min | perdida 0.193 | val 0.841
+2026-10-12 05:30:00 B__swin_t__lr3e-05 | ep 10/25 | 9.6 min | perdida 0.181 | val 0.847
+2026-10-12 05:30:57 B__swin_t__lr3e-05 | ep 11/25 | 10.5 min | perdida 0.147 | val 0.842
+2026-10-12 05:31:55 B__swin_t__lr3e-05 | ep 12/25 | 11.5 min | perdida 0.097 | val 0.826
+2026-10-12 05:32:52 B__swin_t__lr3e-05 | ep 13/25 | 12.4 min | perdida 0.080 | val 0.829
+2026-10-12 05:33:49 B__swin_t__lr3e-05 | ep 14/25 | 13.4 min | perdida 0.069 | val 0.829
+2026-10-12 05:34:47 B__swin_t__lr3e-05 | ep 15/25 | 14.3 min | perdida 0.069 | val 0.848
+2026-10-12 05:35:44 B__swin_t__lr3e-05 | ep 16/25 | 15.3 min | perdida 0.077 | val 0.822
+2026-10-12 05:36:42 B__swin_t__lr3e-05 | ep 17/25 | 16.3 min | perdida 0.052 | val 0.843
+2026-10-12 05:37:39 B__swin_t__lr3e-05 | ep 18/25 | 17.2 min | perdida 0.033 | val 0.845
+2026-10-12 05:38:36 B__swin_t__lr3e-05 | ep 19/25 | 18.2 min | perdida 0.032 | val 0.833
+2026-10-12 05:39:34 B__swin_t__lr3e-05 | ep 20/25 | 19.1 min | perdida 0.038 | val 0.825
+2026-10-12 05:40:31 B__swin_t__lr3e-05 | ep 21/25 | 20.1 min | perdida 0.028 | val 0.825
+2026-10-12 05:41:28 B__swin_t__lr3e-05 | ep 22/25 | 21.0 min | perdida 0.015 | val 0.845
+2026-10-12 05:42:26 B__swin_t__lr3e-05 | ep 23/25 | 22.0 min | perdida 0.025 | val 0.845
+2026-10-12 05:43:23 B__swin_t__lr3e-05 | ep 24/25 | 23.0 min | perdida 0.020 | val 0.845
+2026-10-12 05:44:20 B__swin_t__lr3e-05 | ep 25/25 | 23.9 min | perdida 0.015 | val 0.845
+2026-10-12 05:44:28 B__swin_t__lr3e-05 terminado en 24.1 min | val 0.845 (AUC 0.936)
+2026-10-12 05:45:20 B__resnet34_oai__lr0.0001 | ep 1/25 | 0.9 min | perdida 0.889 | val 0.787
+2026-10-12 05:45:38 B__resnet34_oai__lr0.0001 | ep 2/25 | 1.1 min | perdida 0.564 | val 0.756
+2026-10-12 05:45:55 B__resnet34_oai__lr0.0001 | ep 3/25 | 1.4 min | perdida 0.390 | val 0.810
+2026-10-12 05:46:12 B__resnet34_oai__lr0.0001 | ep 4/25 | 1.7 min | perdida 0.422 | val 0.781
+2026-10-12 05:46:29 B__resnet34_oai__lr0.0001 | ep 5/25 | 2.0 min | perdida 0.348 | val 0.775
+2026-10-12 05:46:46 B__resnet34_oai__lr0.0001 | ep 6/25 | 2.3 min | perdida 0.290 | val 0.843
+2026-10-12 05:47:04 B__resnet34_oai__lr0.0001 | ep 7/25 | 2.6 min | perdida 0.196 | val 0.820
+2026-10-12 05:47:21 B__resnet34_oai__lr0.0001 | ep 8/25 | 2.9 min | perdida 0.161 | val 0.836
+2026-10-12 05:47:38 B__resnet34_oai__lr0.0001 | ep 9/25 | 3.2 min | perdida 0.133 | val 0.826
+2026-10-12 05:47:55 B__resnet34_oai__lr0.0001 | ep 10/25 | 3.4 min | perdida 0.137 | val 0.824
+2026-10-12 05:48:12 B__resnet34_oai__lr0.0001 | ep 11/25 | 3.7 min | perdida 0.140 | val 0.814
+2026-10-12 05:48:30 B__resnet34_oai__lr0.0001 | ep 12/25 | 4.0 min | perdida 0.098 | val 0.843
+2026-10-12 05:48:47 B__resnet34_oai__lr0.0001 | ep 13/25 | 4.3 min | perdida 0.068 | val 0.849
+2026-10-12 05:49:04 B__resnet34_oai__lr0.0001 | ep 14/25 | 4.6 min | perdida 0.061 | val 0.824
+2026-10-12 05:49:21 B__resnet34_oai__lr0.0001 | ep 15/25 | 4.9 min | perdida 0.045 | val 0.830
+2026-10-12 05:49:39 B__resnet34_oai__lr0.0001 | ep 16/25 | 5.2 min | perdida 0.047 | val 0.848
+2026-10-12 05:49:56 B__resnet34_oai__lr0.0001 | ep 17/25 | 5.4 min | perdida 0.027 | val 0.829
+2026-10-12 05:50:13 B__resnet34_oai__lr0.0001 | ep 18/25 | 5.7 min | perdida 0.046 | val 0.853
+2026-10-12 05:50:30 B__resnet34_oai__lr0.0001 | ep 19/25 | 6.0 min | perdida 0.027 | val 0.837
+2026-10-12 05:50:48 B__resnet34_oai__lr0.0001 | ep 20/25 | 6.3 min | perdida 0.014 | val 0.835
+2026-10-12 05:51:05 B__resnet34_oai__lr0.0001 | ep 21/25 | 6.6 min | perdida 0.011 | val 0.832
+2026-10-12 05:51:22 B__resnet34_oai__lr0.0001 | ep 22/25 | 6.9 min | perdida 0.009 | val 0.845
+2026-10-12 05:51:39 B__resnet34_oai__lr0.0001 | ep 23/25 | 7.2 min | perdida 0.029 | val 0.838
+2026-10-12 05:51:57 B__resnet34_oai__lr0.0001 | ep 24/25 | 7.5 min | perdida 0.007 | val 0.836
+2026-10-12 05:52:14 B__resnet34_oai__lr0.0001 | ep 25/25 | 7.7 min | perdida 0.011 | val 0.852
+2026-10-12 05:52:15 B__resnet34_oai__lr0.0001 terminado en 7.8 min | val 0.852 (AUC 0.919)
+2026-10-12 05:52:33 B__resnet34_oai__lr3e-05 | ep 1/25 | 0.3 min | perdida 1.069 | val 0.737
+2026-10-12 05:52:50 B__resnet34_oai__lr3e-05 | ep 2/25 | 0.6 min | perdida 0.589 | val 0.823
+2026-10-12 05:53:07 B__resnet34_oai__lr3e-05 | ep 3/25 | 0.9 min | perdida 0.367 | val 0.807
+2026-10-12 05:53:24 B__resnet34_oai__lr3e-05 | ep 4/25 | 1.2 min | perdida 0.347 | val 0.818
+2026-10-12 05:53:41 B__resnet34_oai__lr3e-05 | ep 5/25 | 1.4 min | perdida 0.261 | val 0.845
+2026-10-12 05:53:59 B__resnet34_oai__lr3e-05 | ep 6/25 | 1.7 min | perdida 0.224 | val 0.844
+2026-10-12 05:54:16 B__resnet34_oai__lr3e-05 | ep 7/25 | 2.0 min | perdida 0.168 | val 0.829
+2026-10-12 05:54:33 B__resnet34_oai__lr3e-05 | ep 8/25 | 2.3 min | perdida 0.108 | val 0.855
+2026-10-12 05:54:50 B__resnet34_oai__lr3e-05 | ep 9/25 | 2.6 min | perdida 0.112 | val 0.821
+2026-10-12 05:55:08 B__resnet34_oai__lr3e-05 | ep 10/25 | 2.9 min | perdida 0.079 | val 0.828
+2026-10-12 05:55:25 B__resnet34_oai__lr3e-05 | ep 11/25 | 3.2 min | perdida 0.070 | val 0.830
+2026-10-12 05:55:42 B__resnet34_oai__lr3e-05 | ep 12/25 | 3.4 min | perdida 0.061 | val 0.831
+2026-10-12 05:55:59 B__resnet34_oai__lr3e-05 | ep 13/25 | 3.7 min | perdida 0.097 | val 0.838
+2026-10-12 05:56:17 B__resnet34_oai__lr3e-05 | ep 14/25 | 4.0 min | perdida 0.051 | val 0.858
+2026-10-12 05:56:34 B__resnet34_oai__lr3e-05 | ep 15/25 | 4.3 min | perdida 0.035 | val 0.847
+2026-10-12 05:56:51 B__resnet34_oai__lr3e-05 | ep 16/25 | 4.6 min | perdida 0.020 | val 0.837
+2026-10-12 05:57:08 B__resnet34_oai__lr3e-05 | ep 17/25 | 4.9 min | perdida 0.030 | val 0.834
+2026-10-12 05:57:26 B__resnet34_oai__lr3e-05 | ep 18/25 | 5.2 min | perdida 0.047 | val 0.832
+2026-10-12 05:57:43 B__resnet34_oai__lr3e-05 | ep 19/25 | 5.5 min | perdida 0.042 | val 0.820
+2026-10-12 05:58:00 B__resnet34_oai__lr3e-05 | ep 20/25 | 5.7 min | perdida 0.019 | val 0.839
+2026-10-12 05:58:17 B__resnet34_oai__lr3e-05 | ep 21/25 | 6.0 min | perdida 0.023 | val 0.821
+2026-10-12 05:58:34 B__resnet34_oai__lr3e-05 | ep 22/25 | 6.3 min | perdida 0.015 | val 0.818
+2026-10-12 05:58:52 B__resnet34_oai__lr3e-05 | ep 23/25 | 6.6 min | perdida 0.035 | val 0.813
+2026-10-12 05:59:09 B__resnet34_oai__lr3e-05 | ep 24/25 | 6.9 min | perdida 0.012 | val 0.832
+2026-10-12 05:59:26 B__resnet34_oai__lr3e-05 | ep 25/25 | 7.2 min | perdida 0.020 | val 0.837
+2026-10-12 05:59:27 B__resnet34_oai__lr3e-05 terminado en 7.2 min | val 0.837 (AUC 0.921)
+2026-10-12 05:59:27 Exp. B completo
+2026-10-12 05:59:27 Protocolo guardado: {"resnet50": {"lr": 0.0001, "epocas": 15, "epoca_meseta": 15, "media_ult5": 0.8630490494069969}, "densenet121": {"lr": 0.0001, "epocas": 15, "epoca_meseta": 12, "media_ult5": 0.8339233565766732}, "vgg19_bn": {"lr": 0.0001, "epocas": 20, "epoca_meseta": 17, "media_ult5": 0.8260335339809682}, "efficientnet_b3": {"lr": 0.0001, "epocas": 20, "epoca_meseta": 20, "media_ult5": 0.8583427697320063}, "swin_t": {"lr": 3e-05, "epocas": 15, "epoca_meseta": 8, "media_ult5": 0.840874505830701}, "resnet34_oai": {"lr": 0.0001, "epocas": 15, "epoca_meseta": 13, "media_ult5": 0.8406311460754514}}
+2026-10-12 06:00:15 Inicio A12 | NVIDIA GeForce RTX 3050 | entrenamiento 986, validacion 212 | salida G:\Mi unidad\tesis_modelos\a12
+2026-10-12 06:00:15 A__sin__resnet50__s42 ya estaba hecho
+2026-10-12 06:00:15 A__suave_sin_espejo__resnet50__s42 ya estaba hecho
+2026-10-12 06:00:15 A__suave__resnet50__s42 ya estaba hecho
+2026-10-12 06:00:16 A__sin__resnet50__s43 ya estaba hecho
+2026-10-12 06:00:16 A__suave_sin_espejo__resnet50__s43 ya estaba hecho
+2026-10-12 06:00:16 A__suave__resnet50__s43 ya estaba hecho
+2026-10-12 06:00:16 A__sin__efficientnet_b3__s42 ya estaba hecho
+2026-10-12 06:00:16 A__suave_sin_espejo__efficientnet_b3__s42 ya estaba hecho
+2026-10-12 06:00:16 A__suave__efficientnet_b3__s42 ya estaba hecho
+2026-10-12 06:00:16 A__sin__efficientnet_b3__s43 ya estaba hecho
+2026-10-12 06:00:16 A__suave_sin_espejo__efficientnet_b3__s43 ya estaba hecho
+2026-10-12 06:00:16 A__suave__efficientnet_b3__s43 ya estaba hecho
+2026-10-12 06:00:16 Exp. A completo
+2026-10-12 06:00:55 Exp. A: aumento de rodilla elegido = sin
+2026-10-12 06:00:55 B__resnet50__lr0.0001 ya estaba hecho
+2026-10-12 06:00:55 B__resnet50__lr3e-05 ya estaba hecho
+2026-10-12 06:00:55 B__densenet121__lr0.0001 ya estaba hecho
+2026-10-12 06:00:55 B__densenet121__lr3e-05 ya estaba hecho
+2026-10-12 06:00:55 B__vgg19_bn__lr0.0001 ya estaba hecho
+2026-10-12 06:00:55 B__vgg19_bn__lr3e-05 ya estaba hecho
+2026-10-12 06:00:55 B__efficientnet_b3__lr0.0001 ya estaba hecho
+2026-10-12 06:00:55 B__efficientnet_b3__lr3e-05 ya estaba hecho
+2026-10-12 06:00:55 B__swin_t__lr0.0001 ya estaba hecho
+2026-10-12 06:00:55 B__swin_t__lr3e-05 ya estaba hecho
+2026-10-12 06:00:55 B__resnet34_oai__lr0.0001 ya estaba hecho
+2026-10-12 06:00:55 B__resnet34_oai__lr3e-05 ya estaba hecho
+2026-10-12 06:00:55 Exp. B completo
+2026-10-12 06:00:55 Protocolo guardado: {"resnet50": {"lr": 0.0001, "epocas": 15, "epoca_meseta": 15, "media_ult5": 0.8630490494069969}, "densenet121": {"lr": 0.0001, "epocas": 15, "epoca_meseta": 12, "media_ult5": 0.8339233565766732}, "vgg19_bn": {"lr": 0.0001, "epocas": 20, "epoca_meseta": 17, "media_ult5": 0.8260335339809682}, "efficientnet_b3": {"lr": 0.0001, "epocas": 20, "epoca_meseta": 20, "media_ult5": 0.8583427697320063}, "swin_t": {"lr": 3e-05, "epocas": 15, "epoca_meseta": 8, "media_ult5": 0.840874505830701}, "resnet34_oai": {"lr": 0.0001, "epocas": 15, "epoca_meseta": 13, "media_ult5": 0.8406311460754514}}

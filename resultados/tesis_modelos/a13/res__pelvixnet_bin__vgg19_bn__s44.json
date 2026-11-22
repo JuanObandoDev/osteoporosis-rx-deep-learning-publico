@@ -1,0 +1,194 @@
+{
+ "cfg": {
+  "nombre": "pelvixnet_bin__vgg19_bn__s44",
+  "arq": "vgg19_bn",
+  "tarea": "pelvixnet_bin",
+  "lr": 0.0001,
+  "semilla": 44,
+  "epocas": 20,
+  "aumento": "politica",
+  "pc": "TORRE"
+ },
+ "minutos": 0.9691265900929769,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.050536016623179116,
+   "perdida": 0.6874627425120428,
+   "val_exactitud": 0.5,
+   "val_auc": 0.6328125,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 2,
+   "min": 0.09107765754063925,
+   "perdida": 0.626584318967966,
+   "val_exactitud": 0.5,
+   "val_auc": 0.7734375,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 3,
+   "min": 0.13184127807617188,
+   "perdida": 0.5250006707815024,
+   "val_exactitud": 0.6875,
+   "val_auc": 0.8046875,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 4,
+   "min": 0.17631017764409382,
+   "perdida": 0.3655093667598871,
+   "val_exactitud": 0.875,
+   "val_auc": 0.875,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 5,
+   "min": 0.2321522792180379,
+   "perdida": 0.29591364241563356,
+   "val_exactitud": 0.84375,
+   "val_auc": 0.875,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 6,
+   "min": 0.29497352441151936,
+   "perdida": 0.16194240806194451,
+   "val_exactitud": 0.59375,
+   "val_auc": 0.78125,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 7,
+   "min": 0.3563458800315857,
+   "perdida": 0.1707661964285832,
+   "val_exactitud": 0.8125,
+   "val_auc": 0.796875,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 8,
+   "min": 0.41616408427556356,
+   "perdida": 0.19442507481345764,
+   "val_exactitud": 0.71875,
+   "val_auc": 0.765625,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 9,
+   "min": 0.48074305057525635,
+   "perdida": 0.11360275501815173,
+   "val_exactitud": 0.75,
+   "val_auc": 0.8359375,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 10,
+   "min": 0.5280019362767537,
+   "perdida": 0.08165341271803929,
+   "val_exactitud": 0.71875,
+   "val_auc": 0.8046875,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 11,
+   "min": 0.5707266211509705,
+   "perdida": 0.0541128941739981,
+   "val_exactitud": 0.84375,
+   "val_auc": 0.8515625,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 12,
+   "min": 0.6138507525126139,
+   "perdida": 0.03697389371406574,
+   "val_exactitud": 0.84375,
+   "val_auc": 0.84375,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 13,
+   "min": 0.6564835747083028,
+   "perdida": 0.030349074146495417,
+   "val_exactitud": 0.8125,
+   "val_auc": 0.8125,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 14,
+   "min": 0.697627051671346,
+   "perdida": 0.08086428103538659,
+   "val_exactitud": 0.65625,
+   "val_auc": 0.796875,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 15,
+   "min": 0.7401802062988281,
+   "perdida": 0.01632583485199855,
+   "val_exactitud": 0.6875,
+   "val_auc": 0.8046875,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 16,
+   "min": 0.7837843736012776,
+   "perdida": 0.05211747645472105,
+   "val_exactitud": 0.71875,
+   "val_auc": 0.8203125,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 17,
+   "min": 0.8269458452860514,
+   "perdida": 0.07668996688265067,
+   "val_exactitud": 0.6875,
+   "val_auc": 0.828125,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 18,
+   "min": 0.8696442683537801,
+   "perdida": 0.0271154404976047,
+   "val_exactitud": 0.75,
+   "val_auc": 0.828125,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 19,
+   "min": 0.9141441226005554,
+   "perdida": 0.03169802268250631,
+   "val_exactitud": 0.75,
+   "val_auc": 0.84375,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 20,
+   "min": 0.9579217354456584,
+   "perdida": 0.06494454901593809,
+   "val_exactitud": 0.8125,
+   "val_auc": 0.84375,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.8125,
+  "auc": 0.84375,
+  "exactitud_balanceada": 0.8125,
+  "sensibilidad": 0.875,
+  "especificidad": 0.75,
+  "f1": 0.875,
+  "mcc": 0.625,
+  "auc_roc": 0.84375,
+  "auc_pr": 0.9118865053075579,
+  "prevalencia": 0.6666666666666666,
+  "vp": 14,
+  "vn": 6,
+  "fp": 2,
+  "fn": 2
+ },
+ "version_corpus": "v1",
+ "torch": "2.13.0+rocm10.0.0",
+ "gpu": "AMD Radeon RX 9070 XT"
+}

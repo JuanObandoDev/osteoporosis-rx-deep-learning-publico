@@ -1,0 +1,13 @@
+{
+ "clave": "resnet34_oai",
+ "dim": 512,
+ "parametros_M": 21.288263,
+ "gflops": 14.652997632,
+ "img_s": 345.5074818206411,
+ "vram_inf_gb": 0.674927104,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 0.992702464,
+ "ent_s_por_img": 0.011301398277282715,
+ "ent_min_epoca_kl": 1.0883246541023255,
+ "ent_min_epoca_osteo": 0.18571964502334595
+}

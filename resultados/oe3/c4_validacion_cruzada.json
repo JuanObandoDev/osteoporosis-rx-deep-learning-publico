@@ -1,0 +1,435 @@
+{
+ "arquitecturas": {
+  "rodilla": "swin_t",
+  "cadera": "efficientnet_b3",
+  "mandibula": "efficientnet_b3"
+ },
+ "regiones": {
+  "rodilla": {
+   "n": 1034,
+   "hallazgos": 603,
+   "normales": 431,
+   "pliegues": 5,
+   "youden": {
+    "umbral": 0.6160411238670349,
+    "metricas": {
+     "sensibilidad": {
+      "valor": 0.9220563847429519,
+      "ic_inf": 0.8996443342924101,
+      "ic_sup": 0.9431447628458498,
+      "metodo": "remuestreo"
+     },
+     "especificidad": {
+      "valor": 0.8213457076566125,
+      "ic_inf": 0.7853842971407556,
+      "ic_sup": 0.8581628018168779,
+      "metodo": "remuestreo"
+     },
+     "exactitud": {
+      "valor": 0.8800773694390716,
+      "ic_inf": 0.8607350096711799,
+      "ic_sup": 0.8994197292069632,
+      "metodo": "remuestreo"
+     },
+     "exactitud_balanceada": {
+      "valor": 0.8717010461997823,
+      "ic_inf": 0.8510306305536569,
+      "ic_sup": 0.892244290687105,
+      "metodo": "remuestreo"
+     },
+     "f1_macro": {
+      "valor": 0.8753189569330346,
+      "ic_inf": 0.85491894142265,
+      "ic_sup": 0.8954543371636635,
+      "metodo": "remuestreo"
+     },
+     "mcc": {
+      "valor": 0.7522237286345261,
+      "ic_inf": 0.7119245894041741,
+      "ic_sup": 0.7920089898176813,
+      "metodo": "remuestreo"
+     },
+     "auc_roc": {
+      "valor": 0.9250576198666375,
+      "ic_inf": 0.9059894489191029,
+      "ic_sup": 0.9405121405950122,
+      "metodo": "delong"
+     },
+     "auc_pr": {
+      "valor": 0.9326270015647911,
+      "ic_inf": 0.9114484203170106,
+      "ic_sup": 0.9509340675179693,
+      "metodo": "remuestreo"
+     }
+    },
+    "no_inferioridad": {
+     "sensibilidad": {
+      "referencia": 0.7677,
+      "limite": 0.7177,
+      "veredicto": "no inferior",
+      "p_unilateral": 0.0
+     },
+     "especificidad": {
+      "referencia": 0.6624,
+      "limite": 0.6123999999999999,
+      "veredicto": "no inferior",
+      "p_unilateral": 0.0
+     }
+    },
+    "region": "no inferior"
+   },
+   "0_5": {
+    "umbral": 0.5,
+    "metricas": {
+     "sensibilidad": {
+      "valor": 0.9353233830845771,
+      "ic_inf": 0.9138491803370534,
+      "ic_sup": 0.9537504600662495,
+      "metodo": "remuestreo"
+     },
+     "especificidad": {
+      "valor": 0.8004640371229699,
+      "ic_inf": 0.7615543927534957,
+      "ic_sup": 0.8392179635607271,
+      "metodo": "remuestreo"
+     },
+     "exactitud": {
+      "valor": 0.879110251450677,
+      "ic_inf": 0.8597678916827853,
+      "ic_sup": 0.8984526112185687,
+      "metodo": "remuestreo"
+     },
+     "exactitud_balanceada": {
+      "valor": 0.8678937101037735,
+      "ic_inf": 0.8473217719003954,
+      "ic_sup": 0.8885070966573309,
+      "metodo": "remuestreo"
+     },
+     "f1_macro": {
+      "valor": 0.8734325961251279,
+      "ic_inf": 0.853214540725809,
+      "ic_sup": 0.8935101999757347,
+      "metodo": "remuestreo"
+     },
+     "mcc": {
+      "valor": 0.7508053507707755,
+      "ic_inf": 0.7105076220080876,
+      "ic_sup": 0.7901507787034528,
+      "metodo": "remuestreo"
+     },
+     "auc_roc": {
+      "valor": 0.9250576198666375,
+      "ic_inf": 0.9059894489191029,
+      "ic_sup": 0.9405121405950122,
+      "metodo": "delong"
+     },
+     "auc_pr": {
+      "valor": 0.9326270015647911,
+      "ic_inf": 0.9114484203170106,
+      "ic_sup": 0.9509340675179693,
+      "metodo": "remuestreo"
+     }
+    },
+    "no_inferioridad": {
+     "sensibilidad": {
+      "referencia": 0.7677,
+      "limite": 0.7177,
+      "veredicto": "no inferior",
+      "p_unilateral": 0.0
+     },
+     "especificidad": {
+      "referencia": 0.6624,
+      "limite": 0.6123999999999999,
+      "veredicto": "no inferior",
+      "p_unilateral": 0.0
+     }
+    },
+    "region": "no inferior"
+   }
+  },
+  "cadera": {
+   "n": 321,
+   "hallazgos": 93,
+   "normales": 228,
+   "pliegues": 5,
+   "youden": {
+    "umbral": 0.10185714811086655,
+    "metricas": {
+     "sensibilidad": {
+      "valor": 0.9139784946236559,
+      "ic_inf": 0.8543638754045307,
+      "ic_sup": 0.9662921348314607,
+      "metodo": "remuestreo"
+     },
+     "especificidad": {
+      "valor": 0.9122807017543859,
+      "ic_inf": 0.8722262429200756,
+      "ic_sup": 0.9484126984126984,
+      "metodo": "remuestreo"
+     },
+     "exactitud": {
+      "valor": 0.9127725856697819,
+      "ic_inf": 0.879996996996997,
+      "ic_sup": 0.9424920127795527,
+      "metodo": "remuestreo"
+     },
+     "exactitud_balanceada": {
+      "valor": 0.9131295981890208,
+      "ic_inf": 0.8796041983833551,
+      "ic_sup": 0.9453715277777778,
+      "metodo": "remuestreo"
+     },
+     "f1_macro": {
+      "valor": 0.8977613977613977,
+      "ic_inf": 0.8604722728276237,
+      "ic_sup": 0.9313095507605708,
+      "metodo": "remuestreo"
+     },
+     "mcc": {
+      "valor": 0.7989207093620668,
+      "ic_inf": 0.7298922668724034,
+      "ic_sup": 0.8647997487228413,
+      "metodo": "remuestreo"
+     },
+     "auc_roc": {
+      "valor": 0.9502216562912658,
+      "ic_inf": 0.9219491825087285,
+      "ic_sup": 0.9686017241139175,
+      "metodo": "delong"
+     },
+     "auc_pr": {
+      "valor": 0.8514631077832415,
+      "ic_inf": 0.7721658260752101,
+      "ic_sup": 0.9215974331879216,
+      "metodo": "remuestreo"
+     }
+    },
+    "no_inferioridad": {
+     "sensibilidad": {
+      "referencia": 0.993,
+      "limite": 0.943,
+      "veredicto": "no concluyente",
+      "p_unilateral": 0.845
+     },
+     "especificidad": {
+      "referencia": 0.877,
+      "limite": 0.827,
+      "veredicto": "no inferior",
+      "p_unilateral": 0.0
+     }
+    },
+    "region": "no concluyente"
+   },
+   "0_5": {
+    "umbral": 0.5,
+    "metricas": {
+     "sensibilidad": {
+      "valor": 0.8172043010752689,
+      "ic_inf": 0.7319182207807251,
+      "ic_sup": 0.8947368421052632,
+      "metodo": "remuestreo"
+     },
+     "especificidad": {
+      "valor": 0.9342105263157895,
+      "ic_inf": 0.8976744186046511,
+      "ic_sup": 0.9646033334375683,
+      "metodo": "remuestreo"
+     },
+     "exactitud": {
+      "valor": 0.9003115264797508,
+      "ic_inf": 0.8646101694915254,
+      "ic_sup": 0.9320416988859295,
+      "metodo": "remuestreo"
+     },
+     "exactitud_balanceada": {
+      "valor": 0.8757074136955292,
+      "ic_inf": 0.8295734162917493,
+      "ic_sup": 0.917488461113354,
+      "metodo": "remuestreo"
+     },
+     "f1_macro": {
+      "valor": 0.8781089804442757,
+      "ic_inf": 0.8350124143618189,
+      "ic_sup": 0.9154716070159932,
+      "metodo": "remuestreo"
+     },
+     "mcc": {
+      "valor": 0.7563173167733905,
+      "ic_inf": 0.673338904294656,
+      "ic_sup": 0.8319128242380057,
+      "metodo": "remuestreo"
+     },
+     "auc_roc": {
+      "valor": 0.9502216562912658,
+      "ic_inf": 0.9219491825087285,
+      "ic_sup": 0.9686017241139175,
+      "metodo": "delong"
+     },
+     "auc_pr": {
+      "valor": 0.8514631077832415,
+      "ic_inf": 0.7721658260752101,
+      "ic_sup": 0.9215974331879216,
+      "metodo": "remuestreo"
+     }
+    },
+    "no_inferioridad": {
+     "sensibilidad": {
+      "referencia": 0.993,
+      "limite": 0.943,
+      "veredicto": "inferior",
+      "p_unilateral": 1.0
+     },
+     "especificidad": {
+      "referencia": 0.877,
+      "limite": 0.827,
+      "veredicto": "no inferior",
+      "p_unilateral": 0.0
+     }
+    },
+    "region": "inferior"
+   }
+  },
+  "mandibula": {
+   "n": 663,
+   "hallazgos": 611,
+   "normales": 52,
+   "pliegues": 5,
+   "youden": {
+    "umbral": 0.9967648983001709,
+    "metricas": {
+     "sensibilidad": {
+      "valor": 0.7446808510638298,
+      "ic_inf": 0.7091488413547238,
+      "ic_sup": 0.7790512122711528,
+      "metodo": "remuestreo"
+     },
+     "especificidad": {
+      "valor": 0.75,
+      "ic_inf": 0.6249410377358491,
+      "ic_sup": 0.8648778586278586,
+      "metodo": "remuestreo"
+     },
+     "exactitud": {
+      "valor": 0.7450980392156863,
+      "ic_inf": 0.7104072398190046,
+      "ic_sup": 0.776809954751131,
+      "metodo": "remuestreo"
+     },
+     "exactitud_balanceada": {
+      "valor": 0.7473404255319149,
+      "ic_inf": 0.6805549854041234,
+      "ic_sup": 0.8055972710319967,
+      "metodo": "remuestreo"
+     },
+     "f1_macro": {
+      "valor": 0.579581483830057,
+      "ic_inf": 0.5354627984212501,
+      "ic_sup": 0.6210644424534055,
+      "metodo": "remuestreo"
+     },
+     "mcc": {
+      "valor": 0.29188188614744986,
+      "ic_inf": 0.2087331132921727,
+      "ic_sup": 0.3680078429728054,
+      "metodo": "remuestreo"
+     },
+     "auc_roc": {
+      "valor": 0.7796644844517184,
+      "ic_inf": 0.7084342810651062,
+      "ic_sup": 0.8374849365533624,
+      "metodo": "delong"
+     },
+     "auc_pr": {
+      "valor": 0.9746498726500573,
+      "ic_inf": 0.9624955677939554,
+      "ic_sup": 0.985161439754843,
+      "metodo": "remuestreo"
+     }
+    },
+    "no_inferioridad": {
+     "sensibilidad": {
+      "referencia": 0.92,
+      "limite": 0.87,
+      "veredicto": "inferior",
+      "p_unilateral": 1.0
+     },
+     "especificidad": {
+      "referencia": 0.63,
+      "limite": 0.58,
+      "veredicto": "no inferior",
+      "p_unilateral": 0.0075
+     }
+    },
+    "region": "inferior"
+   },
+   "0_5": {
+    "umbral": 0.5,
+    "metricas": {
+     "sensibilidad": {
+      "valor": 0.9885433715220949,
+      "ic_inf": 0.9800986760549413,
+      "ic_sup": 0.9966998058949222,
+      "metodo": "remuestreo"
+     },
+     "especificidad": {
+      "valor": 0.1346153846153846,
+      "ic_inf": 0.047619047619047616,
+      "ic_sup": 0.23532085561497312,
+      "metodo": "remuestreo"
+     },
+     "exactitud": {
+      "valor": 0.9215686274509803,
+      "ic_inf": 0.9019607843137255,
+      "ic_sup": 0.9411764705882353,
+      "metodo": "remuestreo"
+     },
+     "exactitud_balanceada": {
+      "valor": 0.5615793780687398,
+      "ic_inf": 0.5181734529560617,
+      "ic_sup": 0.6113887810559007,
+      "metodo": "remuestreo"
+     },
+     "f1_macro": {
+      "valor": 0.5854256854256854,
+      "ic_inf": 0.5194507230972071,
+      "ic_sup": 0.6560132821417454,
+      "metodo": "remuestreo"
+     },
+     "mcc": {
+      "valor": 0.23030385348777435,
+      "ic_inf": 0.07649732655227053,
+      "ic_sup": 0.37465630954045603,
+      "metodo": "remuestreo"
+     },
+     "auc_roc": {
+      "valor": 0.7796644844517184,
+      "ic_inf": 0.7084342810651062,
+      "ic_sup": 0.8374849365533624,
+      "metodo": "delong"
+     },
+     "auc_pr": {
+      "valor": 0.9746498726500573,
+      "ic_inf": 0.9624955677939554,
+      "ic_sup": 0.985161439754843,
+      "metodo": "remuestreo"
+     }
+    },
+    "no_inferioridad": {
+     "sensibilidad": {
+      "referencia": 0.92,
+      "limite": 0.87,
+      "veredicto": "no inferior",
+      "p_unilateral": 0.0
+     },
+     "especificidad": {
+      "referencia": 0.63,
+      "limite": 0.58,
+      "veredicto": "inferior",
+      "p_unilateral": 1.0
+     }
+    },
+    "region": "inferior"
+   }
+  }
+ }
+}

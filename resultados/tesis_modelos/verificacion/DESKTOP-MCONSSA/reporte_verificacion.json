@@ -1,0 +1,83 @@
+{
+ "pc": "DESKTOP-MCONSSA",
+ "fecha": "2026-10-13 10:55",
+ "raiz_drive": "G:\\Mi unidad",
+ "python": "3.12.10",
+ "so": "Windows-11-10.0.26300-SP0",
+ "torch": "2.11.0+cu128",
+ "cuda": "12.8",
+ "hip": null,
+ "gpu_disponible": true,
+ "gpu": "NVIDIA GeForce RTX 3050",
+ "vram_gb": 6.4,
+ "fp16_error_relativo": 0.0004449652333278209,
+ "corpus": "v1 verificado (SHA-256) en 4 s",
+ "velocidad": {
+  "resnet50": {
+   "s_por_img": 0.027199363708496092,
+   "vram_gb": 2.320838144,
+   "veces_3050": 1.0000233936172451
+  },
+  "densenet121": {
+   "s_por_img": 0.03052281141281128,
+   "vram_gb": 3.076757504,
+   "veces_3050": 1.0418437400773852
+  },
+  "vgg19_bn": {
+   "s_por_img": 0.07373081147670746,
+   "vram_gb": 4.595053568,
+   "veces_3050": 0.9805941173296395
+  },
+  "efficientnet_b3": {
+   "s_por_img": 0.031302207708358766,
+   "vram_gb": 3.88821248,
+   "veces_3050": 0.9711775055368428
+  },
+  "swin_t": {
+   "s_por_img": 0.049179890751838685,
+   "vram_gb": 3.709154816,
+   "veces_3050": 1.0004088916801948
+  },
+  "resnet34_oai": {
+   "s_por_img": 0.01409943401813507,
+   "vram_gb": 0.99353344,
+   "veces_3050": 1.0071326254469208
+  }
+ },
+ "entrenamiento_corto": {
+  "minutos": 1.6858919421831766,
+  "val_exactitud": 0.8096082404593042,
+  "pasos_omitidos": 0
+ },
+ "estimacion_a13_horas": {
+  "esta_pc": 14.1,
+  "rtx3050": 14.0,
+  "por_tarea": [
+   {
+    "tarea": "osteoporosis",
+    "horas_esta_pc": 3.8,
+    "horas_rtx3050": 3.8
+   },
+   {
+    "tarea": "kl",
+    "horas_esta_pc": 7.2,
+    "horas_rtx3050": 7.2
+   },
+   {
+    "tarea": "fracatlas",
+    "horas_esta_pc": 0.9,
+    "horas_rtx3050": 0.9
+   },
+   {
+    "tarea": "pelvixnet",
+    "horas_esta_pc": 0.4,
+    "horas_rtx3050": 0.4
+   },
+   {
+    "tarea": "dental",
+    "horas_esta_pc": 1.8,
+    "horas_rtx3050": 1.8
+   }
+  ]
+ }
+}

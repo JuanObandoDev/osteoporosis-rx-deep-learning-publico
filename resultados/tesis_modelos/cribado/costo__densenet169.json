@@ -1,0 +1,13 @@
+{
+ "clave": "densenet169",
+ "dim": 1664,
+ "parametros_M": 12.48448,
+ "gflops": 17.544773632,
+ "img_s": 102.91150864065698,
+ "vram_inf_gb": 1.369629184,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 3.60956928,
+ "ent_s_por_img": 0.030442863702774048,
+ "ent_min_epoca_kl": 2.931647774577141,
+ "ent_min_epoca_osteo": 0.5002777268489201
+}

@@ -1,0 +1,13 @@
+{
+ "clave": "densenet121_xrv",
+ "dim": 1024,
+ "parametros_M": 6.966034,
+ "gflops": 14.390657024,
+ "img_s": 127.42160955813453,
+ "vram_inf_gb": 1.112280064,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 2.91616512,
+ "ent_s_por_img": 0.02435910701751709,
+ "ent_min_epoca_kl": 2.3457820057868957,
+ "ent_min_epoca_osteo": 0.4003013253211975
+}

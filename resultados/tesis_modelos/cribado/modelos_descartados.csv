@@ -1,0 +1,10 @@
+modelo,familia,razon_descarte
+RNN / LSTM,Secuencial,"Procesan secuencias (texto, series de tiempo); cada caso es una radiografia estatica, sin dimension temporal."
+CNN-LSTM,Secuencial,"Solo aporta con secuencias de imagenes (video, cortes, seguimiento); no es el caso."
+CNN propia desde cero,CNN,No se crean arquitecturas; solo se reutilizan modelos publicados y validados.
+DenseNet169-MURA (Stanford),DenseNet,"No hay pesos oficiales publicados, solo replicas de terceros sin respaldo."
+"PelviXNet (Cheng et al., 2021)",CNN,No se encontraron pesos ni codigo publicos.
+XRay-DINO / RayDINO (Meta),Autosupervisado,"Pesos por solicitud, licencia no comercial FAIR y ViT-L de 300 M parametros: no viable en la T4."
+DINOv2 ViT-L / ViT-g,Autosupervisado,300 M y 1 100 M parametros: no viables en la T4 a 518.
+MedSAM (encoder),Fundacional medico,"Preentrenado para segmentacion, entrada fija de 1024 y unas 20 veces el costo de una ResNet50: inviable de ajustar en la T4."
+ViT con pesos SWAG (torchvision),Transformer,Licencia CC BY-NC y muy pesados; ya esta ViT-B/16 con ImageNet estandar.

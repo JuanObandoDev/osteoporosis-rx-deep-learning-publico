@@ -1,0 +1,13 @@
+{
+ "clave": "dinov2_vitb14",
+ "dim": 768,
+ "parametros_M": 86.58048,
+ "gflops": 151.573718016,
+ "img_s": 39.00755459696409,
+ "vram_inf_gb": 1.132690432,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 5.760375296,
+ "ent_s_por_img": 0.09211960434913635,
+ "ent_min_epoca_kl": 8.871117898821831,
+ "ent_min_epoca_osteo": 1.5138321648041406
+}

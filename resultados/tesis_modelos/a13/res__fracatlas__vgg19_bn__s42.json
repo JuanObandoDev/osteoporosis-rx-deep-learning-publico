@@ -1,0 +1,194 @@
+{
+ "cfg": {
+  "nombre": "fracatlas__vgg19_bn__s42",
+  "arq": "vgg19_bn",
+  "tarea": "fracatlas",
+  "lr": 0.0001,
+  "semilla": 42,
+  "epocas": 20,
+  "aumento": "politica",
+  "pc": "TORRE"
+ },
+ "minutos": 2.3173197746276855,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.27324255704879763,
+   "perdida": 0.6245633512735367,
+   "val_exactitud": 0.5333333333333333,
+   "val_auc": 0.7020833333333334,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 2,
+   "min": 0.38209938605626426,
+   "perdida": 0.40284729057124685,
+   "val_exactitud": 0.6791666666666667,
+   "val_auc": 0.8458333333333333,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 3,
+   "min": 0.5079432725906372,
+   "perdida": 0.31353424143578323,
+   "val_exactitud": 0.7958333333333334,
+   "val_auc": 0.8958333333333333,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 4,
+   "min": 0.6322804649670919,
+   "perdida": 0.3031170418752091,
+   "val_exactitud": 0.5708333333333333,
+   "val_auc": 0.7833333333333333,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 5,
+   "min": 0.7294226447741191,
+   "perdida": 0.15055010807035224,
+   "val_exactitud": 0.8291666666666666,
+   "val_auc": 0.8645833333333334,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 6,
+   "min": 0.8218781669934591,
+   "perdida": 0.14181274687871337,
+   "val_exactitud": 0.825,
+   "val_auc": 0.9270833333333335,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 7,
+   "min": 0.9187137921651204,
+   "perdida": 0.10300789879901069,
+   "val_exactitud": 0.7833333333333333,
+   "val_auc": 0.9416666666666667,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 8,
+   "min": 1.0156261364618937,
+   "perdida": 0.14791424572467804,
+   "val_exactitud": 0.8625,
+   "val_auc": 0.9520833333333333,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 9,
+   "min": 1.1065812508265178,
+   "perdida": 0.08310570335015655,
+   "val_exactitud": 0.85,
+   "val_auc": 0.9416666666666667,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 10,
+   "min": 1.2001498341560364,
+   "perdida": 0.050214416646797745,
+   "val_exactitud": 0.85,
+   "val_auc": 0.9437500000000001,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 11,
+   "min": 1.2962023576100667,
+   "perdida": 0.036534947609262805,
+   "val_exactitud": 0.8666666666666667,
+   "val_auc": 0.94375,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 12,
+   "min": 1.4229039152463276,
+   "perdida": 0.027867735346912274,
+   "val_exactitud": 0.8625,
+   "val_auc": 0.9166666666666667,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 13,
+   "min": 1.5381584962209065,
+   "perdida": 0.02943473994465811,
+   "val_exactitud": 0.8375,
+   "val_auc": 0.9166666666666667,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 14,
+   "min": 1.6603209217389425,
+   "perdida": 0.018548413936514407,
+   "val_exactitud": 0.8375,
+   "val_auc": 0.9229166666666667,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 15,
+   "min": 1.7531856934229533,
+   "perdida": 0.013908905039508162,
+   "val_exactitud": 0.85,
+   "val_auc": 0.91875,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 16,
+   "min": 1.8435973366101583,
+   "perdida": 0.012767925933336042,
+   "val_exactitud": 0.8625,
+   "val_auc": 0.9083333333333333,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 17,
+   "min": 1.9395509084065756,
+   "perdida": 0.03565659515360104,
+   "val_exactitud": 0.8375,
+   "val_auc": 0.925,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 18,
+   "min": 2.032373837629954,
+   "perdida": 0.01902201575908943,
+   "val_exactitud": 0.8375,
+   "val_auc": 0.9291666666666667,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 19,
+   "min": 2.12859503030777,
+   "perdida": 0.061224103302395506,
+   "val_exactitud": 0.85,
+   "val_auc": 0.9229166666666666,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 20,
+   "min": 2.243755114078522,
+   "perdida": 0.02082037044289921,
+   "val_exactitud": 0.85,
+   "val_auc": 0.9291666666666667,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.85,
+  "auc": 0.9291666666666667,
+  "exactitud_balanceada": 0.85,
+  "sensibilidad": 0.75,
+  "especificidad": 0.95,
+  "f1": 0.782608695652174,
+  "mcc": 0.7221549421918754,
+  "auc_roc": 0.9291666666666667,
+  "auc_pr": 0.8742063492063493,
+  "prevalencia": 0.23076923076923078,
+  "vp": 9,
+  "vn": 38,
+  "fp": 2,
+  "fn": 3
+ },
+ "version_corpus": "v1",
+ "torch": "2.13.0+rocm10.0.0",
+ "gpu": "AMD Radeon RX 9070 XT"
+}

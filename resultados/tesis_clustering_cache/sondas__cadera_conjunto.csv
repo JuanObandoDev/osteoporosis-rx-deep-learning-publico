@@ -1,0 +1,13 @@
+dataset,grupos_cv,Sonda,Objetivo,Modelo,Armonizacion,n,n_clases,Azar,Exactitud_balanceada,IC95_inf,IC95_sup
+cadera_conjunto,grupo_dup_confirmado,huella,dataset_origen,DenseNet121-XRay,clahe,622,3,0.3333333333333333,0.9810709504685408,0.9696145570631521,0.9906272530370294
+cadera_conjunto,grupo_dup_confirmado,huella,dataset_origen,DenseNet121-XRay,histeq,622,3,0.3333333333333333,0.9792656339644292,0.9659050390666245,0.990365907580447
+cadera_conjunto,grupo_dup_confirmado,huella,dataset_origen,DenseNet121-XRay,identity,622,3,0.3333333333333333,0.9756224899598394,0.960098202457047,0.9849809233496503
+cadera_conjunto,grupo_dup_confirmado,huella,dataset_origen,DenseNet121-XRay,nyul,622,3,0.3333333333333333,1.0,1.0,1.0
+cadera_conjunto,grupo_dup_confirmado,huella,dataset_origen,DenseNet121-XRay,zscore_global,622,3,0.3333333333333333,0.9903212851405622,0.9801340697048255,0.9968531385895255
+cadera_conjunto,grupo_dup_confirmado,huella,dataset_origen,ResNet34-OAI-Knee-nativo512,clahe,622,3,0.3333333333333333,0.9947657295850066,0.9885902786940521,0.9990109534762581
+cadera_conjunto,grupo_dup_confirmado,huella,dataset_origen,ResNet34-OAI-Knee-nativo512,histeq,622,3,0.3333333333333333,0.987095046854083,0.9775458485661768,0.9960924274081218
+cadera_conjunto,grupo_dup_confirmado,huella,dataset_origen,ResNet34-OAI-Knee-nativo512,identity,622,3,0.3333333333333333,0.9893172690763051,0.9804837315659839,0.9970941173064675
+cadera_conjunto,grupo_dup_confirmado,huella,dataset_origen,ResNet34-OAI-Knee-nativo512,nyul,622,3,0.3333333333333333,0.9935475234270416,0.9849836659576393,0.9990167881311817
+cadera_conjunto,grupo_dup_confirmado,huella,dataset_origen,ResNet34-OAI-Knee-nativo512,zscore_global,622,3,0.3333333333333333,0.9883132530120481,0.9788440336305848,0.996708648806057
+cadera_conjunto,grupo_dup_confirmado,atajo,dataset_origen,estadisticas de adquisicion,-,622,3,0.3333333333333333,0.9879518072289156,0.9810695508487307,0.9936789637739004
+cadera_conjunto,grupo_dup_confirmado,atajo,dataset_origen (solo intensidad),"brillo, contraste y percentiles",-,622,3,0.3333333333333333,0.9222757697456493,0.8999159606244959,0.9394534346035227

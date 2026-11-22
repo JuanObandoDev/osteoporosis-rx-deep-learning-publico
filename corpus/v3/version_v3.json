@@ -1,0 +1,180 @@
+{
+  "version": "v3",
+  "fecha": "2026-10-29",
+  "semilla": 42,
+  "base": "v2",
+  "provisional": false,
+  "notebooks": {
+    "fuentesNuevasA1A6.ipynb": "A1-A6 de MRKR y FracAtlas original",
+    "corpusV3.ipynb": "este notebook"
+  },
+  "cambios": {
+    "etiquetas": "etiqueta_capa1 (valida/anomalia), etiqueta_capa2 (region u otra), etiqueta_capa3 y hallazgo_capa3",
+    "anomalia": "pediatrica, dudosa o con material metalico (revision de la poblacion); las placas sin la region evaluada son 'otra' region",
+    "fuentes_nuevas": "Emory MRKR (rodilla, adultos, artroplastia/osteosintesis/metal y validas) y FracAtlas original (mano, hombro, pierna)",
+    "entrada_capas_1_2": "ruta_capas12: G0+I0 en todas las regiones (mandibula generada desde los originales de Cluj)",
+    "particiones": "las del v2; fuentes nuevas 70/15/15 por grupo; FracAtlas reparticionado 70/15/15 por grupo (menos de 5 fracturas en la capa 3)",
+    "pesos": "peso_capa1 (clase-region-fuente), peso_capa2 (region-fuente), peso_capa3 (region-clase-fuente), media 1 en entrenamiento"
+  },
+  "conteos": {
+    "imagenes": 16156,
+    "con_etiquetas_pipeline": 4776,
+    "por_particion": {
+      "entrenamiento": 11486,
+      "prueba": 2435,
+      "validacion": 1971,
+      "prueba_externa": 264
+    },
+    "capa1": {
+      "cadera | anomalia": {
+        "entrenamiento": 76,
+        "validacion": 18,
+        "prueba": 13,
+        "prueba_externa": 0
+      },
+      "cadera | valida": {
+        "entrenamiento": 265,
+        "validacion": 56,
+        "prueba": 54,
+        "prueba_externa": 0
+      },
+      "mandibula | anomalia": {
+        "entrenamiento": 43,
+        "validacion": 8,
+        "prueba": 4,
+        "prueba_externa": 0
+      },
+      "mandibula | valida": {
+        "entrenamiento": 545,
+        "validacion": 118,
+        "prueba": 123,
+        "prueba_externa": 112
+      },
+      "otra | anomalia": {
+        "entrenamiento": 32,
+        "validacion": 7,
+        "prueba": 7,
+        "prueba_externa": 0
+      },
+      "otra | valida": {
+        "entrenamiento": 1049,
+        "validacion": 220,
+        "prueba": 225,
+        "prueba_externa": 0
+      },
+      "rodilla | anomalia": {
+        "entrenamiento": 105,
+        "validacion": 21,
+        "prueba": 23,
+        "prueba_externa": 2
+      },
+      "rodilla | valida": {
+        "entrenamiento": 1046,
+        "validacion": 229,
+        "prueba": 225,
+        "prueba_externa": 150
+      }
+    },
+    "capa2": {
+      "cadera | fracatlas_cadera": {
+        "entrenamiento": 174,
+        "validacion": 37,
+        "prueba": 30,
+        "prueba_externa": 0
+      },
+      "cadera | pelvixnet_cadera": {
+        "entrenamiento": 91,
+        "validacion": 19,
+        "prueba": 24,
+        "prueba_externa": 0
+      },
+      "mandibula | cluj_mandibula": {
+        "entrenamiento": 545,
+        "validacion": 118,
+        "prueba": 123,
+        "prueba_externa": 112
+      },
+      "otra | fracatlas_hombro": {
+        "entrenamiento": 71,
+        "validacion": 15,
+        "prueba": 15,
+        "prueba_externa": 0
+      },
+      "otra | fracatlas_mano": {
+        "entrenamiento": 839,
+        "validacion": 180,
+        "prueba": 180,
+        "prueba_externa": 0
+      },
+      "otra | zenodo_rodilla": {
+        "entrenamiento": 139,
+        "validacion": 25,
+        "prueba": 30,
+        "prueba_externa": 0
+      },
+      "rodilla | mendeley_rodilla": {
+        "entrenamiento": 0,
+        "validacion": 0,
+        "prueba": 0,
+        "prueba_externa": 150
+      },
+      "rodilla | mrkr_rodilla": {
+        "entrenamiento": 199,
+        "validacion": 42,
+        "prueba": 43,
+        "prueba_externa": 0
+      },
+      "rodilla | zenodo_rodilla": {
+        "entrenamiento": 847,
+        "validacion": 187,
+        "prueba": 182,
+        "prueba_externa": 0
+      }
+    },
+    "capa3": {
+      "cadera | fractura": {
+        "entrenamiento": 77,
+        "validacion": 16,
+        "prueba": 20,
+        "prueba_externa": 0
+      },
+      "cadera | normal": {
+        "entrenamiento": 188,
+        "validacion": 40,
+        "prueba": 34,
+        "prueba_externa": 0
+      },
+      "mandibula | lesion": {
+        "entrenamiento": 502,
+        "validacion": 109,
+        "prueba": 113,
+        "prueba_externa": 107
+      },
+      "mandibula | normal": {
+        "entrenamiento": 43,
+        "validacion": 9,
+        "prueba": 10,
+        "prueba_externa": 5
+      },
+      "rodilla | normal": {
+        "entrenamiento": 350,
+        "validacion": 81,
+        "prueba": 75,
+        "prueba_externa": 27
+      },
+      "rodilla | osteopenia": {
+        "entrenamiento": 157,
+        "validacion": 34,
+        "prueba": 34,
+        "prueba_externa": 85
+      },
+      "rodilla | osteoporosis": {
+        "entrenamiento": 340,
+        "validacion": 72,
+        "prueba": 73,
+        "prueba_externa": 38
+      }
+    }
+  },
+  "checksums_sha256": "700b5d00216e6c2d834230f3909e88ad6a7428a2eff92958c676558e997a3158"
+}

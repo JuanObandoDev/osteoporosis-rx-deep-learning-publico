@@ -1,0 +1,32 @@
+[
+ {
+  "posicion": "Capa 1",
+  "arquitectura": "EfficientNet-B3",
+  "semilla": 44,
+  "umbral": 0.5
+ },
+ {
+  "posicion": "Capa 2",
+  "arquitectura": "ResNet34-OAI",
+  "semilla": 44,
+  "umbral": null
+ },
+ {
+  "posicion": "Rodilla",
+  "arquitectura": "Swin-T",
+  "semilla": 44,
+  "umbral": 0.6160411238670349
+ },
+ {
+  "posicion": "Cadera",
+  "arquitectura": "EfficientNet-B3",
+  "semilla": 43,
+  "umbral": 0.10185714811086655
+ },
+ {
+  "posicion": "Mandíbula",
+  "arquitectura": "EfficientNet-B3",
+  "semilla": 43,
+  "umbral": 0.9967648983001709
+ }
+]

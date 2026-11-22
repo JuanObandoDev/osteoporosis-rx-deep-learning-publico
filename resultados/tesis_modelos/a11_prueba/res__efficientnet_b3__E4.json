@@ -1,0 +1,62 @@
+{
+ "backbone": "efficientnet_b3",
+ "estrategia": "E4",
+ "minutos": 0.1700878421465556,
+ "historias": {
+  "osteoporosis+kl": [
+   {
+    "epoca": 1,
+    "min": 0.0179450790087382,
+    "perdida_osteoporosis": 0.7828831374645233,
+    "val_osteoporosis": 0.24455077086656032,
+    "auc_osteoporosis": 0.4729837279243459,
+    "perdida_kl": 1.5299569368362427,
+    "val_kl": 0.22532467532467532,
+    "auc_kl": 0.5151746819855552
+   }
+  ],
+  "fracatlas+pelvixnet": [
+   {
+    "epoca": 1,
+    "min": 0.02191817363103231,
+    "perdida_fracatlas": 0.6945616900920868,
+    "val_fracatlas": 0.5208333333333333,
+    "auc_fracatlas": 0.4375,
+    "perdida_pelvixnet": 1.0486778020858765,
+    "val_pelvixnet": 0.375,
+    "auc_pelvixnet": 0.3776041666666667
+   }
+  ],
+  "dental": [
+   {
+    "epoca": 1,
+    "min": 0.011715034643809,
+    "perdida_dental": 0.8168146014213562,
+    "val_dental": 0.4484942015411395,
+    "auc_dental": 0.4452837281783822
+   }
+  ]
+ },
+ "final": {
+  "osteoporosis": {
+   "exactitud": 0.24455077086656032,
+   "auc": 0.4729837279243459
+  },
+  "kl": {
+   "exactitud": 0.22532467532467532,
+   "auc": 0.5151746819855552
+  },
+  "fracatlas": {
+   "exactitud": 0.5208333333333333,
+   "auc": 0.4375
+  },
+  "pelvixnet": {
+   "exactitud": 0.375,
+   "auc": 0.3776041666666667
+  },
+  "dental": {
+   "exactitud": 0.4484942015411395,
+   "auc": 0.4452837281783822
+  }
+ }
+}

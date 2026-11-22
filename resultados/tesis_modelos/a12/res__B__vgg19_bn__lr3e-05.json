@@ -1,0 +1,221 @@
+{
+ "cfg": {
+  "nombre": "B__vgg19_bn__lr3e-05",
+  "arq": "vgg19_bn",
+  "tarea": "osteoporosis",
+  "epocas": 25,
+  "lr": 3e-05,
+  "semilla": 42,
+  "aumento": "sin"
+ },
+ "minutos": 38.18453354040782,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 1.5221991976102194,
+   "perdida": 0.9622432752963035,
+   "val_exactitud": 0.7192572064286707,
+   "val_auc": 0.8160051073285931,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 2,
+   "min": 3.0381733536720277,
+   "perdida": 0.6496555480745531,
+   "val_exactitud": 0.8257345491388044,
+   "val_auc": 0.8951239604835948,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 3,
+   "min": 4.554460004965464,
+   "perdida": 0.43877651518391025,
+   "val_exactitud": 0.8484464707868963,
+   "val_auc": 0.9061248463076798,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 4,
+   "min": 6.070861947536469,
+   "perdida": 0.41231480631376466,
+   "val_exactitud": 0.8501350894967916,
+   "val_auc": 0.9235425160376617,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 5,
+   "min": 7.586810048421224,
+   "perdida": 0.3172636688236267,
+   "val_exactitud": 0.7999831138129011,
+   "val_auc": 0.9228268355641314,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 6,
+   "min": 9.102098039786021,
+   "perdida": 0.2838110572868778,
+   "val_exactitud": 0.8269712140175219,
+   "val_auc": 0.9122841106568039,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 7,
+   "min": 10.61816346247991,
+   "perdida": 0.20694210930096527,
+   "val_exactitud": 0.845133798200131,
+   "val_auc": 0.9218532249276706,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 8,
+   "min": 12.133605213960012,
+   "perdida": 0.15447702622341533,
+   "val_exactitud": 0.8478455211871982,
+   "val_auc": 0.9189295411350725,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 9,
+   "min": 13.648668440183004,
+   "perdida": 0.1318487836228263,
+   "val_exactitud": 0.8251236664878716,
+   "val_auc": 0.9131536414033564,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 10,
+   "min": 15.163587288061779,
+   "perdida": 0.11158866100313683,
+   "val_exactitud": 0.8179569700220514,
+   "val_auc": 0.9244116900235623,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 11,
+   "min": 16.67884023586909,
+   "perdida": 0.09073839988183952,
+   "val_exactitud": 0.8357520313089776,
+   "val_auc": 0.913432473546337,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 12,
+   "min": 18.194190820058186,
+   "perdida": 0.07640657737295353,
+   "val_exactitud": 0.8499463615233328,
+   "val_auc": 0.9217568353760163,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 13,
+   "min": 19.709125940004984,
+   "perdida": 0.05792670086732194,
+   "val_exactitud": 0.8453125931223554,
+   "val_auc": 0.9223411131745674,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 14,
+   "min": 21.223822045326234,
+   "perdida": 0.04037058975682744,
+   "val_exactitud": 0.8501251564455569,
+   "val_auc": 0.9262643990886753,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 15,
+   "min": 22.738733021418252,
+   "perdida": 0.035301506402902305,
+   "val_exactitud": 0.8540934104138108,
+   "val_auc": 0.9257339580914575,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 16,
+   "min": 24.25312415758769,
+   "perdida": 0.02660648229216496,
+   "val_exactitud": 0.8319625722629477,
+   "val_auc": 0.9247114337526257,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 17,
+   "min": 25.767287902037303,
+   "perdida": 0.02484390500842804,
+   "val_exactitud": 0.8315404175854738,
+   "val_auc": 0.928282962479503,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 18,
+   "min": 27.281409339110056,
+   "perdida": 0.03499847506510935,
+   "val_exactitud": 0.8513816874267438,
+   "val_auc": 0.9285082643348641,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 19,
+   "min": 28.795358594258627,
+   "perdida": 0.02768060032864131,
+   "val_exactitud": 0.8461569024773029,
+   "val_auc": 0.9275281789222595,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 20,
+   "min": 30.309113589922585,
+   "perdida": 0.018480687280140455,
+   "val_exactitud": 0.8323847269404215,
+   "val_auc": 0.9321602313090095,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 21,
+   "min": 31.82315493027369,
+   "perdida": 0.01685312835146643,
+   "val_exactitud": 0.811699147744204,
+   "val_auc": 0.9324027891896259,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 22,
+   "min": 33.33711271683375,
+   "perdida": 0.01416587588873001,
+   "val_exactitud": 0.815667401712458,
+   "val_auc": 0.9303687174728986,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 23,
+   "min": 34.851316440105435,
+   "perdida": 0.020598756549354162,
+   "val_exactitud": 0.8275721636172199,
+   "val_auc": 0.9332291005789376,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 24,
+   "min": 36.36532737414042,
+   "perdida": 0.013372826551447713,
+   "val_exactitud": 0.8403212348769294,
+   "val_auc": 0.9313646329691506,
+   "pasos_omitidos": 0
+  },
+  {
+   "epoca": 25,
+   "min": 37.87981495857239,
+   "perdida": 0.017247732152276103,
+   "val_exactitud": 0.8319625722629477,
+   "val_auc": 0.9301286165641193,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.8319625722629477,
+  "auc": 0.9301286165641193
+ },
+ "version_corpus": "v1",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

@@ -1,0 +1,29 @@
+{
+ "cfg": {
+  "nombre": "B__resnet34_oai__lr3e-05",
+  "arq": "resnet34_oai",
+  "tarea": "osteoporosis",
+  "epocas": 1,
+  "lr": 3e-05,
+  "semilla": 42,
+  "aumento": "sin"
+ },
+ "minutos": 0.024805967013041177,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.013715330759684246,
+   "perdida": 1.4706145823001862,
+   "val_exactitud": 0.5677966101694916,
+   "val_auc": NaN,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.5677966101694916,
+  "auc": NaN
+ },
+ "version_corpus": "v1",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

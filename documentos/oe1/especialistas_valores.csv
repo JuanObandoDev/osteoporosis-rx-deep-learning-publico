@@ -1,0 +1,25 @@
+﻿Región y tarea;Estudio y lectores;Muestra (prevalencia);Sens.;Espec.;Exact.;Exact. bal.;F1;MCC;AUC-ROC
+Rodilla — baja masa ósea;Sin estudios con especialistas en radiografía de rodilla;—;—;—;—;—;—;—;—
+Referencia cercana: osteopenia en radiografía de columna;9 lectores sin criterios ni entrenamiento específico, frente a DXA [C1];100 pacientes;—;—;—;—;—;—;— (kappa con DXA 0,347–0,555)
+Referencia cercana: osteopenia en radiografía de columna;4 radiólogos musculoesqueléticos frente a DXA, radiografía convencional [C25];128 (0,64†);0,86;0,36;0,68;0,610*;0,775*;0,255*;—
+Referencia cercana: osteopenia en radiografía de columna;Los mismos lectores, radiografía digital [C25];158 (0,68†);0,72;0,47;0,64;0,595*;0,731*;0,187*;—
+Cadera — fractura en radiografía AP de pelvis;2 radiólogos y 4 ortopedistas [C18];100 (0,50);0,993 (0,982–1,000);0,877 (0,815–0,938);0,935*;0,935*;0,939*;0,876*;—
+Cadera — fractura en radiografía AP de pelvis;15 médicos de primer contacto [C18];100 (0,50);0,956 (0,936–0,976);0,822 (0,762–0,883);0,889*;0,889*;0,896*;0,785*;—
+Cadera — fractura en radiografía AP de pelvis;5 ortopedistas, fractura intertrocantérea [C19];3 346 (0,53);0,883 (0,833–0,928);0,968 (0,951–0,984);0,922 (0,892–0,949);0,925*;0,924*;0,850*;—
+Cadera — fractura en radiografía AP de pelvis;Clínicos, metaanálisis de fracturas (todas las regiones), prueba interna [C20];Agrupado;0,91 (0,85–0,95);0,92 (0,89–0,92);—;0,915*;—;—;—
+Cadera — fractura en radiografía AP de pelvis;Clínicos, mismo metaanálisis, prueba externa [C20];Agrupado;0,94 (0,90–0,96);0,94 (0,91–0,95);—;0,940*;—;—;—
+Mandíbula — baja masa ósea (cortical mandibular) en panorámica;27 odontólogos generales sin entrenamiento, frente a DXA lumbar / de cuello femoral [C26];100 mujeres posmenopáusicas;0,77 / 0,75;0,40 / 0,39;—;0,585* / 0,570*;—;—;—
+Mandíbula — pérdida ósea periodontal en panorámica;6 odontólogos [C21];"2 001 segmentos; 1 635 por pliegue (0,45)";0,92 (DE 0,02);0,63 (DE 0,14);0,76 (DE 0,06);0,775*;0,78 (DE 0,04);0,563*;0,77 (DE 0,06)
+Mandíbula — lesión periapical en panorámica;24 cirujanos maxilofaciales [C22];102 panorámicas;0,51 (DE 0,14);—;—;—;0,587*;—;—
+Mandíbula — lesión periapical en panorámica;Observadores frente a tomografía de haz cónico [C23][C27];1 508 dientes (0,64†);0,28;1,00;0,54;0,640*;0,437*;0,351*;0,84
+
+Fuente;Lectores;Estándar de referencia;Cifras tal como las publica el estudio;Ubicación
+[C1] Jergas 1994;9 lectores, decisión binaria sin criterios ni entrenamiento;DXA PA lumbar (DMO < 0,83 g/cm²);"Kappa lector–DXA 0,347 a 0,555; kappa entre pares de lectores 0,458 a 0,691; acuerdo completo de los 9 en 43 de 100 pacientes";Resumen
+[C25] Wagner 2005;4 radiólogos musculoesqueléticos con experiencia, ciegos a la DXA y a la edad;"DXA (T < −1, OMS); se excluyen fracturas vertebrales previas";"Sens./espec. 86 %/36 % (convencional) y 72 %/47 % (digital); exactitud 68 % y 64 %; acuerdo entre observadores 73 % y 35 %";Resumen
+[C18] Cheng 2019;21 lectores: 6 expertos (2 radiólogos, 4 ortopedistas) y 15 médicos de primer contacto;"Diagnóstico confirmado; 100 radiografías AP de pelvis de 2017";"Expertos: sens. 99,3 % (IC95 98,2–100), espec. 87,7 % (81,5–93,8). Primer contacto: sens. 95,6 % (93,6–97,6; rango 84–100), espec. 82,2 % (76,2–88,3; rango 46–94)";Resultados, párrafo de la Fig. 2
+[C19] Urakawa 2019;5 ortopedistas;"Diagnóstico de fractura intertrocantérea; excluye seudoartrosis y objetos artificiales";"Exactitud 92,2 % (IC95 89,2–94,9), sens. 88,3 % (83,3–92,8), espec. 96,8 % (95,1–98,4); 1 773 con fractura y 1 573 sin fractura";Resumen
+[C20] Kuo 2022;Clínicos de 42 estudios (37 en radiografía, 5 en TC);El de cada estudio;Prueba interna: sens. 91 % (IC95 85–95), espec. 92 % (89–92). Prueba externa: sens. 94 % (90–96), espec. 94 % (91–95);Resumen
+[C26] Nakamoto 2003;27 odontólogos generales sin entrenamiento previo;DXA lumbar y de cuello femoral (normal frente a osteopenia u osteoporosis);"Sens. 77 % y espec. 40 % (DXA lumbar); 75 % y 39 % (cuello femoral)";Resumen
+[C21] Krois 2019;6 odontólogos con experiencia;Pérdida ósea medida en la panorámica (umbral 20 %);"Exactitud 0,76 ± 0,06; AUC 0,77 ± 0,06; F1 0,78 ± 0,04; sens. 0,92 ± 0,02; espec. 0,63 ± 0,14; VPP 0,68 ± 0,07; VPN 0,90 ± 0,02; prevalencia 0,45";Tabla 2 (caso base)
+[C22] Endres 2020;24 cirujanos maxilofaciales (13 residentes y 11 especialistas);Examen clínico y radiográfico del cirujano tratante (102 pacientes);"VPP 0,69 ± 0,13; sensibilidad (TPR) 0,51 ± 0,14";"Resumen; sección 3.1 y Tabla 2"
+[C23] Estrela 2008;Observadores del estudio;Tomografía de haz cónico (CBCT);"Panorámica: sens. 0,28 y AUC 0,84 (resumen); exactitud 54 %, espec. 100 %, VPP 99 %, VPN 44 % (reportadas en el original)";"Resumen; Tabla 4 de [C27]"

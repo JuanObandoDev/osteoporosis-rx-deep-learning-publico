@@ -1,0 +1,261 @@
+{
+ "destinos": {
+  "anomalia": {
+   "anomalia": 42,
+   "cadera": 0,
+   "mandibula": 0,
+   "otra": 1,
+   "rodilla": 0
+  },
+  "no_radiografia": {
+   "anomalia": 2,
+   "cadera": 0,
+   "mandibula": 0,
+   "otra": 0,
+   "rodilla": 2
+  },
+  "region_no_disponible": {
+   "anomalia": 0,
+   "cadera": 0,
+   "mandibula": 0,
+   "otra": 222,
+   "rodilla": 10
+  },
+  "resultado:cadera": {
+   "anomalia": 3,
+   "cadera": 54,
+   "mandibula": 0,
+   "otra": 0,
+   "rodilla": 0
+  },
+  "resultado:mandibula": {
+   "anomalia": 0,
+   "cadera": 0,
+   "mandibula": 123,
+   "otra": 0,
+   "rodilla": 0
+  },
+  "resultado:rodilla": {
+   "anomalia": 0,
+   "cadera": 0,
+   "mandibula": 0,
+   "otra": 2,
+   "rodilla": 213
+  }
+ },
+ "anomalias_detenidas": {
+  "valor": 0.9361702127659575,
+  "ic_inf": 0.851063829787234,
+  "ic_sup": 1.0,
+  "metodo": "remuestreo",
+  "k": 44,
+  "n": 47
+ },
+ "anomalias_que_llegan": [
+  {
+   "clave": "fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0002178.jpg",
+   "tipo_anomalia": "dudoso",
+   "region_pipeline": "cadera",
+   "destino": "resultado:cadera:?"
+  },
+  {
+   "clave": "fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0002244.jpg",
+   "tipo_anomalia": "dudoso",
+   "region_pipeline": "cadera",
+   "destino": "resultado:cadera:?"
+  },
+  {
+   "clave": "fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0003341.jpg",
+   "tipo_anomalia": "metal",
+   "region_pipeline": "cadera",
+   "destino": "resultado:cadera:?"
+  }
+ ],
+ "otra_region_rechazada": {
+  "valor": 0.9866666666666667,
+  "ic_inf": 0.9688888888888889,
+  "ic_sup": 1.0,
+  "metodo": "remuestreo",
+  "k": 222,
+  "n": 225
+ },
+ "regiones": {
+  "rodilla": {
+   "sensibilidad": {
+    "valor": 0.897196261682243,
+    "ic_inf": 0.8317757009345794,
+    "ic_sup": 0.9532710280373832,
+    "metodo": "remuestreo",
+    "k": 96,
+    "n": 107
+   },
+   "especificidad": {
+    "valor": 0.7066666666666667,
+    "ic_inf": 0.6,
+    "ic_sup": 0.8133333333333334,
+    "metodo": "remuestreo",
+    "k": 53,
+    "n": 75
+   },
+   "exactitud_balanceada": 0.8019314641744548,
+   "tp": 96,
+   "fn": 11,
+   "tn": 53,
+   "fp": 22,
+   "sin_resultado": {
+    "valor": 0.05333333333333334,
+    "ic_inf": 0.02666666666666667,
+    "ic_sup": 0.08444444444444445,
+    "metodo": "remuestreo",
+    "k": 12,
+    "n": 225
+   },
+   "sin_resultado_detalle": {
+    "region_no_disponible": 10,
+    "no_radiografia": 2
+   }
+  },
+  "cadera": {
+   "sensibilidad": {
+    "valor": 1.0,
+    "ic_inf": 1.0,
+    "ic_sup": 1.0,
+    "metodo": "remuestreo",
+    "k": 20,
+    "n": 20
+   },
+   "especificidad": {
+    "valor": 0.7941176470588235,
+    "ic_inf": 0.6363636363636364,
+    "ic_sup": 0.9210526315789473,
+    "metodo": "remuestreo",
+    "k": 27,
+    "n": 34
+   },
+   "exactitud_balanceada": 0.8970588235294117,
+   "tp": 20,
+   "fn": 0,
+   "tn": 27,
+   "fp": 7,
+   "sin_resultado": {
+    "valor": 0.0,
+    "ic_inf": 0.0,
+    "ic_sup": 0.0,
+    "metodo": "remuestreo",
+    "k": 0,
+    "n": 54
+   },
+   "sin_resultado_detalle": {}
+  },
+  "mandibula": {
+   "sensibilidad": {
+    "valor": 0.7964601769911505,
+    "ic_inf": 0.7256637168141593,
+    "ic_sup": 0.8672566371681416,
+    "metodo": "remuestreo",
+    "k": 90,
+    "n": 113
+   },
+   "especificidad": {
+    "valor": 0.5,
+    "ic_inf": 0.2,
+    "ic_sup": 0.8,
+    "metodo": "remuestreo",
+    "k": 5,
+    "n": 10
+   },
+   "exactitud_balanceada": 0.6482300884955752,
+   "tp": 90,
+   "fn": 23,
+   "tn": 5,
+   "fp": 5,
+   "sin_resultado": {
+    "valor": 0.0,
+    "ic_inf": 0.0,
+    "ic_sup": 0.0,
+    "metodo": "remuestreo",
+    "k": 0,
+    "n": 123
+   },
+   "sin_resultado_detalle": {}
+  }
+ },
+ "capa3_sola": {
+  "rodilla": {
+   "sensibilidad": {
+    "valor": 0.9345794392523364,
+    "ic_inf": 0.8878480831584971,
+    "ic_sup": 0.9803921568627451,
+    "metodo": "remuestreo"
+   },
+   "especificidad": {
+    "valor": 0.7866666666666666,
+    "ic_inf": 0.692283950617284,
+    "ic_sup": 0.8732438937421999,
+    "metodo": "remuestreo"
+   },
+   "exactitud_balanceada": {
+    "valor": 0.8606230529595016,
+    "ic_inf": 0.8080915118751918,
+    "ic_sup": 0.9108960663566671,
+    "metodo": "remuestreo"
+   }
+  },
+  "cadera": {
+   "sensibilidad": {
+    "valor": 1.0,
+    "ic_inf": 1.0,
+    "ic_sup": 1.0,
+    "metodo": "remuestreo"
+   },
+   "especificidad": {
+    "valor": 0.7941176470588235,
+    "ic_inf": 0.6332894736842105,
+    "ic_sup": 0.9230769230769231,
+    "metodo": "remuestreo"
+   },
+   "exactitud_balanceada": {
+    "valor": 0.8970588235294117,
+    "ic_inf": 0.8166447368421053,
+    "ic_sup": 0.9615384615384616,
+    "metodo": "remuestreo"
+   }
+  },
+  "mandibula": {
+   "sensibilidad": {
+    "valor": 0.7964601769911505,
+    "ic_inf": 0.7217391304347827,
+    "ic_sup": 0.8695652173913043,
+    "metodo": "remuestreo"
+   },
+   "especificidad": {
+    "valor": 0.5,
+    "ic_inf": 0.16666666666666666,
+    "ic_sup": 0.8571428571428571,
+    "metodo": "remuestreo"
+   },
+   "exactitud_balanceada": {
+    "valor": 0.6482300884955752,
+    "ic_inf": 0.4805109423582875,
+    "ic_sup": 0.8251594883060399,
+    "metodo": "remuestreo"
+   }
+  }
+ },
+ "tiempos": {
+  "gpu": {
+   "equipo": "NVIDIA GeForce RTX 3050",
+   "n": 100,
+   "mediana_ms": 64.33069999911822,
+   "p95_ms": 91.62723999997978,
+   "media_ms": 65.89597099999082
+  },
+  "cpu": {
+   "equipo": "CPU, 8 hilos",
+   "n": 100,
+   "mediana_ms": 525.7497500006139,
+   "p95_ms": 653.4329049998632,
+   "media_ms": 511.2298769998961
+  }
+ }
+}

@@ -1,0 +1,564 @@
+{
+ "backbone": "resnet50",
+ "estrategia": "E1",
+ "minutos": 27.166720390319824,
+ "historias": {
+  "osteoporosis": [
+   {
+    "epoca": 1,
+    "min": 0.45974548657735187,
+    "perdida_osteoporosis": 0.8069133198549671,
+    "val_osteoporosis": 0.6257275960029401,
+    "auc_osteoporosis": 0.8549269226992506
+   },
+   {
+    "epoca": 2,
+    "min": 0.9515472014745077,
+    "perdida_osteoporosis": 0.47598628952137884,
+    "val_osteoporosis": 0.8213441404930766,
+    "auc_osteoporosis": 0.9167710319887422
+   },
+   {
+    "epoca": 3,
+    "min": 1.4405530015627543,
+    "perdida_osteoporosis": 0.35989760084738653,
+    "val_osteoporosis": 0.832638019746906,
+    "auc_osteoporosis": 0.928964696860391
+   },
+   {
+    "epoca": 4,
+    "min": 1.929832140604655,
+    "perdida_osteoporosis": 0.2677749724337651,
+    "val_osteoporosis": 0.8311381290104695,
+    "auc_osteoporosis": 0.9144568358960071
+   },
+   {
+    "epoca": 5,
+    "min": 2.418946321805318,
+    "perdida_osteoporosis": 0.19332005658126886,
+    "val_osteoporosis": 0.7910682003297772,
+    "auc_osteoporosis": 0.9276569240883928
+   },
+   {
+    "epoca": 6,
+    "min": 2.9087404370307923,
+    "perdida_osteoporosis": 0.17945904835247464,
+    "val_osteoporosis": 0.8244680851063829,
+    "auc_osteoporosis": 0.9050278986717343
+   },
+   {
+    "epoca": 7,
+    "min": 3.399249827861786,
+    "perdida_osteoporosis": 0.10292668469182606,
+    "val_osteoporosis": 0.8029729622345392,
+    "auc_osteoporosis": 0.9298515387856027
+   },
+   {
+    "epoca": 8,
+    "min": 3.889918851852417,
+    "perdida_osteoporosis": 0.07973635662816494,
+    "val_osteoporosis": 0.8540934104138108,
+    "auc_osteoporosis": 0.9482562947528318
+   },
+   {
+    "epoca": 9,
+    "min": 4.379156506061554,
+    "perdida_osteoporosis": 0.043328978737624695,
+    "val_osteoporosis": 0.8532491010588633,
+    "auc_osteoporosis": 0.9409268439683279
+   },
+   {
+    "epoca": 10,
+    "min": 4.868873552481333,
+    "perdida_osteoporosis": 0.027099411208896088,
+    "val_osteoporosis": 0.8576494427558257,
+    "auc_osteoporosis": 0.9399864660879375
+   },
+   {
+    "epoca": 11,
+    "min": 5.358591139316559,
+    "perdida_osteoporosis": 0.015908977808829796,
+    "val_osteoporosis": 0.8536712557363372,
+    "auc_osteoporosis": 0.94108003736608
+   },
+   {
+    "epoca": 12,
+    "min": 5.848643986384074,
+    "perdida_osteoporosis": 0.02830655367236637,
+    "val_osteoporosis": 0.8532491010588633,
+    "auc_osteoporosis": 0.9399524720833613
+   },
+   {
+    "epoca": 13,
+    "min": 6.338822786013285,
+    "perdida_osteoporosis": 0.012819367068004794,
+    "val_osteoporosis": 0.8505473111230307,
+    "auc_osteoporosis": 0.9423724642797424
+   },
+   {
+    "epoca": 14,
+    "min": 6.8278293251991276,
+    "perdida_osteoporosis": 0.010129005513473174,
+    "val_osteoporosis": 0.8540934104138108,
+    "auc_osteoporosis": 0.9409094796313634
+   },
+   {
+    "epoca": 15,
+    "min": 7.317115449905396,
+    "perdida_osteoporosis": 0.010264895892525543,
+    "val_osteoporosis": 0.8501251564455569,
+    "auc_osteoporosis": 0.9422961607274161
+   }
+  ],
+  "kl": [
+   {
+    "epoca": 1,
+    "min": 0.6953933676083882,
+    "perdida_kl": 1.49326313778441,
+    "val_kl": 0.38899967616028364,
+    "auc_kl": 0.7968073720294807
+   },
+   {
+    "epoca": 2,
+    "min": 1.5114886562029521,
+    "perdida_kl": 1.0153864717229883,
+    "val_kl": 0.5208759563548281,
+    "auc_kl": 0.7996013637920015
+   },
+   {
+    "epoca": 3,
+    "min": 2.3279124458630878,
+    "perdida_kl": 0.8086159796790874,
+    "val_kl": 0.6123588214239524,
+    "auc_kl": 0.8444544100038615
+   },
+   {
+    "epoca": 4,
+    "min": 3.143371343612671,
+    "perdida_kl": 0.7186133100631389,
+    "val_kl": 0.6312990333935896,
+    "auc_kl": 0.872530407104913
+   },
+   {
+    "epoca": 5,
+    "min": 3.9593764821688335,
+    "perdida_kl": 0.6702233476049089,
+    "val_kl": 0.6530149678115353,
+    "auc_kl": 0.8784832761121134
+   },
+   {
+    "epoca": 6,
+    "min": 4.775986166795095,
+    "perdida_kl": 0.6393682602792978,
+    "val_kl": 0.6716603903922872,
+    "auc_kl": 0.883751261510586
+   },
+   {
+    "epoca": 7,
+    "min": 5.592178547382355,
+    "perdida_kl": 0.5358982347744576,
+    "val_kl": 0.686656951475175,
+    "auc_kl": 0.8874762669249039
+   },
+   {
+    "epoca": 8,
+    "min": 6.407973663012187,
+    "perdida_kl": 0.5090882805512941,
+    "val_kl": 0.6452356460301563,
+    "auc_kl": 0.8790609771948178
+   },
+   {
+    "epoca": 9,
+    "min": 7.2241659681002295,
+    "perdida_kl": 0.42419481606401027,
+    "val_kl": 0.6778786894417224,
+    "auc_kl": 0.8925359407071083
+   },
+   {
+    "epoca": 10,
+    "min": 8.041023925940197,
+    "perdida_kl": 0.40244810235627154,
+    "val_kl": 0.6755446623093683,
+    "auc_kl": 0.8924643330714904
+   },
+   {
+    "epoca": 11,
+    "min": 8.857028663158417,
+    "perdida_kl": 0.3347630309178791,
+    "val_kl": 0.6876347368727109,
+    "auc_kl": 0.8944136798222688
+   },
+   {
+    "epoca": 12,
+    "min": 9.673478849728902,
+    "perdida_kl": 0.3289648343789134,
+    "val_kl": 0.6943758666221512,
+    "auc_kl": 0.8938009663500971
+   },
+   {
+    "epoca": 13,
+    "min": 10.49019270737966,
+    "perdida_kl": 0.29145334060601097,
+    "val_kl": 0.6912279039549551,
+    "auc_kl": 0.8933901485408284
+   },
+   {
+    "epoca": 14,
+    "min": 11.306019242604574,
+    "perdida_kl": 0.25823727458160606,
+    "val_kl": 0.6934654057972323,
+    "auc_kl": 0.8926158356888345
+   },
+   {
+    "epoca": 15,
+    "min": 12.121380877494811,
+    "perdida_kl": 0.2521734977378807,
+    "val_kl": 0.6901405093407205,
+    "auc_kl": 0.8924640050827032
+   }
+  ],
+  "fracatlas": [
+   {
+    "epoca": 1,
+    "min": 0.12828548351923624,
+    "perdida_fracatlas": 0.6476832628250122,
+    "val_fracatlas": 0.5208333333333334,
+    "auc_fracatlas": 0.5979166666666667
+   },
+   {
+    "epoca": 2,
+    "min": 0.26595089832941693,
+    "perdida_fracatlas": 0.43891085418207304,
+    "val_fracatlas": 0.7416666666666667,
+    "auc_fracatlas": 0.8333333333333334
+   },
+   {
+    "epoca": 3,
+    "min": 0.4034547209739685,
+    "perdida_fracatlas": 0.2825505837265934,
+    "val_fracatlas": 0.6666666666666666,
+    "auc_fracatlas": 0.85625
+   },
+   {
+    "epoca": 4,
+    "min": 0.5410443186759949,
+    "perdida_fracatlas": 0.14874914877249726,
+    "val_fracatlas": 0.8125,
+    "auc_fracatlas": 0.89375
+   },
+   {
+    "epoca": 5,
+    "min": 0.6784048716227213,
+    "perdida_fracatlas": 0.1195862446911633,
+    "val_fracatlas": 0.7666666666666666,
+    "auc_fracatlas": 0.8854166666666667
+   },
+   {
+    "epoca": 6,
+    "min": 0.8162086288134257,
+    "perdida_fracatlas": 0.1320906549891723,
+    "val_fracatlas": 0.7958333333333334,
+    "auc_fracatlas": 0.8979166666666667
+   },
+   {
+    "epoca": 7,
+    "min": 0.953484074274699,
+    "perdida_fracatlas": 0.09734938556461462,
+    "val_fracatlas": 0.6958333333333333,
+    "auc_fracatlas": 0.9104166666666667
+   },
+   {
+    "epoca": 8,
+    "min": 1.0911446571350099,
+    "perdida_fracatlas": 0.0697377302816936,
+    "val_fracatlas": 0.6416666666666666,
+    "auc_fracatlas": 0.9395833333333334
+   },
+   {
+    "epoca": 9,
+    "min": 1.2290360569953918,
+    "perdida_fracatlas": 0.02497209975678873,
+    "val_fracatlas": 0.8083333333333333,
+    "auc_fracatlas": 0.9500000000000001
+   },
+   {
+    "epoca": 10,
+    "min": 1.366980751355489,
+    "perdida_fracatlas": 0.031158964259832698,
+    "val_fracatlas": 0.8375,
+    "auc_fracatlas": 0.9375
+   },
+   {
+    "epoca": 11,
+    "min": 1.5042619665463766,
+    "perdida_fracatlas": 0.03612647309741338,
+    "val_fracatlas": 0.7375,
+    "auc_fracatlas": 0.925
+   },
+   {
+    "epoca": 12,
+    "min": 1.6418362617492677,
+    "perdida_fracatlas": 0.012300164885735805,
+    "val_fracatlas": 0.8083333333333333,
+    "auc_fracatlas": 0.9291666666666667
+   },
+   {
+    "epoca": 13,
+    "min": 1.7794910311698913,
+    "perdida_fracatlas": 0.016086161370497263,
+    "val_fracatlas": 0.8083333333333333,
+    "auc_fracatlas": 0.93125
+   },
+   {
+    "epoca": 14,
+    "min": 1.917214830716451,
+    "perdida_fracatlas": 0.026114351471603316,
+    "val_fracatlas": 0.8083333333333333,
+    "auc_fracatlas": 0.9437500000000001
+   },
+   {
+    "epoca": 15,
+    "min": 2.054907131195068,
+    "perdida_fracatlas": 0.0162640064414258,
+    "val_fracatlas": 0.8083333333333333,
+    "auc_fracatlas": 0.9416666666666667
+   }
+  ],
+  "pelvixnet": [
+   {
+    "epoca": 1,
+    "min": 0.0595290223757426,
+    "perdida_pelvixnet": 1.1145404164607708,
+    "val_pelvixnet": 0.375,
+    "auc_pelvixnet": 0.6380208333333334
+   },
+   {
+    "epoca": 2,
+    "min": 0.12338946660359701,
+    "perdida_pelvixnet": 1.0807002691122203,
+    "val_pelvixnet": 0.375,
+    "auc_pelvixnet": 0.7135416666666666
+   },
+   {
+    "epoca": 3,
+    "min": 0.18689544598261515,
+    "perdida_pelvixnet": 0.9830975211583651,
+    "val_pelvixnet": 0.5,
+    "auc_pelvixnet": 0.7942708333333334
+   },
+   {
+    "epoca": 4,
+    "min": 0.2499210198720296,
+    "perdida_pelvixnet": 0.8339407168901883,
+    "val_pelvixnet": 0.625,
+    "auc_pelvixnet": 0.8385416666666666
+   },
+   {
+    "epoca": 5,
+    "min": 0.31340853770573934,
+    "perdida_pelvixnet": 0.6985383767348069,
+    "val_pelvixnet": 0.4583333333333333,
+    "auc_pelvixnet": 0.8984375
+   },
+   {
+    "epoca": 6,
+    "min": 0.3767480214436849,
+    "perdida_pelvixnet": 0.6994344225296607,
+    "val_pelvixnet": 0.4166666666666667,
+    "auc_pelvixnet": 0.8984375
+   },
+   {
+    "epoca": 7,
+    "min": 0.44029879570007324,
+    "perdida_pelvixnet": 0.5554398458737594,
+    "val_pelvixnet": 0.625,
+    "auc_pelvixnet": 0.890625
+   },
+   {
+    "epoca": 8,
+    "min": 0.5035502632459005,
+    "perdida_pelvixnet": 0.4125528564819923,
+    "val_pelvixnet": 0.7083333333333334,
+    "auc_pelvixnet": 0.9375
+   },
+   {
+    "epoca": 9,
+    "min": 0.5669645269711813,
+    "perdida_pelvixnet": 0.3619688657613901,
+    "val_pelvixnet": 0.75,
+    "auc_pelvixnet": 0.9401041666666666
+   },
+   {
+    "epoca": 10,
+    "min": 0.6308189113934835,
+    "perdida_pelvixnet": 0.30035328979675585,
+    "val_pelvixnet": 0.7083333333333334,
+    "auc_pelvixnet": 0.9140625
+   },
+   {
+    "epoca": 11,
+    "min": 0.6946638147036235,
+    "perdida_pelvixnet": 0.21288784192158625,
+    "val_pelvixnet": 0.7083333333333334,
+    "auc_pelvixnet": 0.9192708333333334
+   },
+   {
+    "epoca": 12,
+    "min": 0.7583221912384033,
+    "perdida_pelvixnet": 0.19016371165903714,
+    "val_pelvixnet": 0.6666666666666666,
+    "auc_pelvixnet": 0.9036458333333334
+   },
+   {
+    "epoca": 13,
+    "min": 0.821760336558024,
+    "perdida_pelvixnet": 0.22406037610310775,
+    "val_pelvixnet": 0.6666666666666666,
+    "auc_pelvixnet": 0.9140625
+   },
+   {
+    "epoca": 14,
+    "min": 0.8855030576388041,
+    "perdida_pelvixnet": 0.16513241225710282,
+    "val_pelvixnet": 0.625,
+    "auc_pelvixnet": 0.8958333333333334
+   },
+   {
+    "epoca": 15,
+    "min": 0.9487930814425151,
+    "perdida_pelvixnet": 0.14775887647500405,
+    "val_pelvixnet": 0.6666666666666666,
+    "auc_pelvixnet": 0.9036458333333334
+   }
+  ],
+  "dental": [
+   {
+    "epoca": 1,
+    "min": 0.27546602487564087,
+    "perdida_dental": 0.7214562286933263,
+    "val_dental": 0.5049631932532876,
+    "auc_dental": 0.5899229745294015
+   },
+   {
+    "epoca": 2,
+    "min": 0.5669756213823954,
+    "perdida_dental": 0.6964588597416878,
+    "val_dental": 0.6022235382214746,
+    "auc_dental": 0.633007980292768
+   },
+   {
+    "epoca": 3,
+    "min": 0.8571443557739258,
+    "perdida_dental": 0.6651915520429611,
+    "val_dental": 0.5991938788740085,
+    "auc_dental": 0.6313564161205669
+   },
+   {
+    "epoca": 4,
+    "min": 1.1477927764256795,
+    "perdida_dental": 0.5998671486973762,
+    "val_dental": 0.6466617325284778,
+    "auc_dental": 0.7362003425034085
+   },
+   {
+    "epoca": 5,
+    "min": 1.4379665970802307,
+    "perdida_dental": 0.5332571024696032,
+    "val_dental": 0.6640382439232675,
+    "auc_dental": 0.7025158698743604
+   },
+   {
+    "epoca": 6,
+    "min": 1.727915875116984,
+    "perdida_dental": 0.4774367908636729,
+    "val_dental": 0.6137410205098885,
+    "auc_dental": 0.6673889727280057
+   },
+   {
+    "epoca": 7,
+    "min": 2.0189565420150757,
+    "perdida_dental": 0.4592155198256175,
+    "val_dental": 0.6672142746862676,
+    "auc_dental": 0.723824511442436
+   },
+   {
+    "epoca": 8,
+    "min": 2.3092140833536785,
+    "perdida_dental": 0.3525671864549319,
+    "val_dental": 0.6878813328312149,
+    "auc_dental": 0.7374654587419918
+   },
+   {
+    "epoca": 9,
+    "min": 2.600119884808858,
+    "perdida_dental": 0.3230511580904325,
+    "val_dental": 0.6811741049830673,
+    "auc_dental": 0.7667055968795355
+   },
+   {
+    "epoca": 10,
+    "min": 2.8897603352864585,
+    "perdida_dental": 0.3069033349553744,
+    "val_dental": 0.7106466630198941,
+    "auc_dental": 0.7679168407588219
+   },
+   {
+    "epoca": 11,
+    "min": 3.180454874038696,
+    "perdida_dental": 0.28738699381550153,
+    "val_dental": 0.6924443283066515,
+    "auc_dental": 0.7526899803550746
+   },
+   {
+    "epoca": 12,
+    "min": 3.470048356056213,
+    "perdida_dental": 0.24846252823869389,
+    "val_dental": 0.6840698279053232,
+    "auc_dental": 0.7624634704263242
+   },
+   {
+    "epoca": 13,
+    "min": 3.760461163520813,
+    "perdida_dental": 0.27297395629187426,
+    "val_dental": 0.6680905034103737,
+    "auc_dental": 0.7598375880539796
+   },
+   {
+    "epoca": 14,
+    "min": 4.050960433483124,
+    "perdida_dental": 0.25293024207154907,
+    "val_dental": 0.7018800921955403,
+    "auc_dental": 0.7589248423549722
+   },
+   {
+    "epoca": 15,
+    "min": 4.340597931543986,
+    "perdida_dental": 0.27062744200229644,
+    "val_dental": 0.699985384276363,
+    "auc_dental": 0.7576897673212533
+   }
+  ]
+ },
+ "final": {
+  "osteoporosis": {
+   "exactitud": 0.8501251564455569,
+   "auc": 0.9422961607274161
+  },
+  "kl": {
+   "exactitud": 0.6901405093407205,
+   "auc": 0.8924640050827032
+  },
+  "fracatlas": {
+   "exactitud": 0.8083333333333333,
+   "auc": 0.9416666666666667
+  },
+  "pelvixnet": {
+   "exactitud": 0.6666666666666666,
+   "auc": 0.9036458333333334
+  },
+  "dental": {
+   "exactitud": 0.699985384276363,
+   "auc": 0.7576897673212533
+  }
+ }
+}

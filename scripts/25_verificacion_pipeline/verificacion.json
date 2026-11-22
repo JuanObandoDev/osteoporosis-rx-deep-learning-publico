@@ -1,0 +1,61 @@
+{
+ "A_capa1": {
+  "n": 677,
+  "dif_max": 0.3135926127433777,
+  "decisiones_iguales": 0.9985228951255539
+ },
+ "A_capa2": {
+  "n": 623,
+  "dif_max": 0.0014559030532836914,
+  "decisiones_iguales": 0.9983948635634029
+ },
+ "A_rodilla": {
+  "n": 187,
+  "dif_max": 0.0012103021144866943,
+  "decisiones_iguales": 1.0
+ },
+ "A_cadera": {
+  "n": 56,
+  "dif_max": 0.08535367250442505,
+  "decisiones_iguales": 1.0
+ },
+ "A_mandibula": {
+  "n": 118,
+  "dif_max": 0.11739575862884521,
+  "decisiones_iguales": 0.9915254237288136
+ },
+ "B_cluj_mandibula": {
+  "n": 126,
+  "capas12_identicas": 126,
+  "capas12_dif_max": 0,
+  "capa3_identicas": 118,
+  "capa3_dif_max": 0
+ },
+ "B_fracatlas_cadera": {
+  "n": 50,
+  "capas12_identicas": 50,
+  "capas12_dif_max": 0
+ },
+ "B_fracatlas_mano": {
+  "n": 183,
+  "capas12_identicas": 183,
+  "capas12_dif_max": 0
+ },
+ "B_fracatlas_hombro": {
+  "n": 15,
+  "capas12_identicas": 15,
+  "capas12_dif_max": 0
+ },
+ "B_fracatlas_pierna": {
+  "n": 7,
+  "capas12_identicas": 7,
+  "capas12_dif_max": 0
+ },
+ "pipeline_mandibula": {
+  "destinos": {
+   "mandibula": 118
+  },
+  "dif_max_capa3": 0.11754083633422852,
+  "ms_mediana": 139.22405242919922
+ }
+}

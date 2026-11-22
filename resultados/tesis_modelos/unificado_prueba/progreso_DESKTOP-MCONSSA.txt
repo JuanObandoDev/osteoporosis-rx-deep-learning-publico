@@ -1,0 +1,55 @@
+2026-10-15 14:26:56 Inicio modelo unificado | DESKTOP-MCONSSA | NVIDIA GeForce RTX 3050 | ROCm False | partes ['cv', 'final'] | modelos ['resnet50', 'swin_t']
+2026-10-15 14:27:42 Inicio modelo unificado | DESKTOP-MCONSSA | NVIDIA GeForce RTX 3050 | ROCm False | partes ['cv', 'final'] | modelos ['resnet50', 'swin_t']
+2026-10-15 14:28:52 cv__resnet50__p0 | ep 1/1 | 0.7 min | perdida 1.607 | val perdida 1.601 | val 0.077
+2026-10-15 14:28:56 cv__resnet50__p0 terminado en 0.8 min | val 0.077 (AUC 0.525)
+2026-10-15 14:29:06 cv__swin_t__p0 | ep 1/1 | 0.2 min | perdida 1.469 | val perdida 1.543 | val 0.404
+2026-10-15 14:29:13 cv__swin_t__p0 terminado en 0.3 min | val 0.404 (AUC 0.668)
+2026-10-15 14:29:28 cv__resnet50__p1 | ep 1/1 | 0.2 min | perdida 1.621 | val perdida 1.620 | val 0.220
+2026-10-15 14:29:33 cv__resnet50__p1 terminado en 0.3 min | val 0.220 (AUC 0.426)
+2026-10-15 14:29:53 cv__swin_t__p1 | ep 1/1 | 0.3 min | perdida 1.514 | val perdida 1.427 | val 0.621
+2026-10-15 14:30:01 cv__swin_t__p1 terminado en 0.5 min | val 0.621 (AUC 0.824)
+2026-10-15 14:30:06 cv__resnet50__p2 | ep 1/1 | 0.1 min | perdida 1.609 | val perdida 1.644 | val 0.200
+2026-10-15 14:30:11 cv__resnet50__p2 terminado en 0.2 min | val 0.200 (AUC 0.554)
+2026-10-15 14:30:30 cv__swin_t__p2 | ep 1/1 | 0.3 min | perdida 1.601 | val perdida 1.620 | val 0.252
+2026-10-15 14:30:48 cv__swin_t__p2 terminado en 0.6 min | val 0.252 (AUC 0.633)
+2026-10-15 14:30:54 cv__resnet50__p3 | ep 1/1 | 0.1 min | perdida 1.577 | val perdida 1.614 | val 0.208
+2026-10-15 14:30:58 cv__resnet50__p3 terminado en 0.2 min | val 0.208 (AUC 0.494)
+2026-10-15 14:31:18 cv__swin_t__p3 | ep 1/1 | 0.3 min | perdida 1.541 | val perdida 1.562 | val 0.312
+2026-10-15 14:31:35 cv__swin_t__p3 terminado en 0.6 min | val 0.312 (AUC 0.742)
+2026-10-15 14:31:41 cv__resnet50__p4 | ep 1/1 | 0.1 min | perdida 1.610 | val perdida 1.605 | val 0.201
+2026-10-15 14:31:45 cv__resnet50__p4 terminado en 0.2 min | val 0.201 (AUC 0.498)
+2026-10-15 14:32:05 cv__swin_t__p4 | ep 1/1 | 0.3 min | perdida 1.679 | val perdida 1.513 | val 0.305
+2026-10-15 14:32:22 cv__swin_t__p4 terminado en 0.6 min | val 0.305 (AUC 0.627)
+2026-10-15 14:32:22 Validacion cruzada completa
+2026-10-15 14:32:38 final__resnet50__s42 | ep 1/1 | 0.3 min | perdida 1.622 | val perdida 1.626 | val 0.115
+2026-10-15 14:32:58 final__resnet50__s42 terminado en 0.6 min | val 0.115 (AUC 0.466)
+2026-10-15 14:33:03 final__resnet50__s43 | ep 1/1 | 0.1 min | perdida 1.632 | val perdida 1.635 | val 0.211
+2026-10-15 14:33:12 final__resnet50__s43 terminado en 0.2 min | val 0.211 (AUC 0.536)
+2026-10-15 14:33:17 final__resnet50__s44 | ep 1/1 | 0.1 min | perdida 1.603 | val perdida 1.636 | val 0.057
+2026-10-15 14:33:27 final__resnet50__s44 terminado en 0.2 min | val 0.057 (AUC 0.475)
+2026-10-15 14:33:45 final__swin_t__s42 | ep 1/1 | 0.3 min | perdida 1.724 | val perdida 1.510 | val 0.255
+2026-10-15 14:34:05 final__swin_t__s42 terminado en 0.6 min | val 0.255 (AUC 0.590)
+2026-10-15 14:34:23 final__swin_t__s43 | ep 1/1 | 0.3 min | perdida 1.587 | val perdida 1.425 | val 0.384
+2026-10-15 14:35:06 final__swin_t__s43 terminado en 1.0 min | val 0.384 (AUC 0.811)
+2026-10-15 14:35:24 final__swin_t__s44 | ep 1/1 | 0.3 min | perdida 1.588 | val perdida 1.483 | val 0.313
+2026-10-15 14:36:07 final__swin_t__s44 terminado en 1.0 min | val 0.313 (AUC 0.742)
+2026-10-15 14:36:07 Modelos finales completos
+2026-10-15 14:36:41 Inicio modelo unificado | DESKTOP-MCONSSA | NVIDIA GeForce RTX 3050 | ROCm False | partes ['cv', 'final'] | modelos ['resnet50', 'swin_t']
+2026-10-15 14:36:43 cv__resnet50__p0 ya estaba hecho
+2026-10-15 14:36:43 cv__swin_t__p0 ya estaba hecho
+2026-10-15 14:36:43 cv__resnet50__p1 ya estaba hecho
+2026-10-15 14:36:43 cv__swin_t__p1 ya estaba hecho
+2026-10-15 14:36:43 cv__resnet50__p2 ya estaba hecho
+2026-10-15 14:36:43 cv__swin_t__p2 ya estaba hecho
+2026-10-15 14:36:43 cv__resnet50__p3 ya estaba hecho
+2026-10-15 14:36:43 cv__swin_t__p3 ya estaba hecho
+2026-10-15 14:36:43 cv__resnet50__p4 ya estaba hecho
+2026-10-15 14:36:43 cv__swin_t__p4 ya estaba hecho
+2026-10-15 14:36:43 Validacion cruzada completa
+2026-10-15 14:36:43 final__resnet50__s42 ya estaba hecho
+2026-10-15 14:36:43 final__resnet50__s43 ya estaba hecho
+2026-10-15 14:36:43 final__resnet50__s44 ya estaba hecho
+2026-10-15 14:36:43 final__swin_t__s42 ya estaba hecho
+2026-10-15 14:36:43 final__swin_t__s43 ya estaba hecho
+2026-10-15 14:36:43 final__swin_t__s44 ya estaba hecho
+2026-10-15 14:36:43 Modelos finales completos

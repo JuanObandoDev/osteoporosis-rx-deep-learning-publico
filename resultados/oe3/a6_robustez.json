@@ -1,0 +1,558 @@
+{
+ "perturbaciones": {
+  "base_0": {
+   "capa0_rechazadas_reales": 4.0,
+   "capa1_sens": 0.9361702127659575,
+   "capa1_esp": 0.9984051036682615,
+   "capa2_exactitud": 0.9792663476874003,
+   "rodilla_sens": 0.9345794392523364,
+   "rodilla_esp": 0.7866666666666666,
+   "rodilla_auc": 0.9066666666666666,
+   "cadera_sens": 1.0,
+   "cadera_esp": 0.7941176470588235,
+   "cadera_auc": 0.9676470588235293,
+   "mandibula_sens": 0.7964601769911505,
+   "mandibula_esp": 0.5,
+   "mandibula_auc": 0.7150442477876107,
+   "rodilla_pap_sens": 0.897196261682243,
+   "rodilla_pap_esp": 0.7066666666666667,
+   "cadera_pap_sens": 1.0,
+   "cadera_pap_esp": 0.7941176470588235,
+   "mandibula_pap_sens": 0.7964601769911505,
+   "mandibula_pap_esp": 0.5
+  },
+  "contraste_-0.2": {
+   "capa0_rechazadas_reales": 3.0,
+   "capa1_sens": 0.9361702127659575,
+   "capa1_esp": 0.9968102073365231,
+   "capa2_exactitud": 0.9792663476874003,
+   "rodilla_sens": 0.9439252336448598,
+   "rodilla_esp": 0.7466666666666667,
+   "rodilla_auc": 0.9085358255451713,
+   "cadera_sens": 0.95,
+   "cadera_esp": 0.8235294117647058,
+   "cadera_auc": 0.9661764705882354,
+   "mandibula_sens": 0.831858407079646,
+   "mandibula_esp": 0.5,
+   "mandibula_auc": 0.7123893805309734,
+   "rodilla_pap_sens": 0.9065420560747663,
+   "rodilla_pap_esp": 0.6933333333333334,
+   "cadera_pap_sens": 0.95,
+   "cadera_pap_esp": 0.8235294117647058,
+   "mandibula_pap_sens": 0.831858407079646,
+   "mandibula_pap_esp": 0.5
+  },
+  "contraste_0.2": {
+   "capa0_rechazadas_reales": 6.0,
+   "capa1_sens": 0.9361702127659575,
+   "capa1_esp": 1.0,
+   "capa2_exactitud": 0.9728867623604466,
+   "rodilla_sens": 0.8878504672897196,
+   "rodilla_esp": 0.8,
+   "rodilla_auc": 0.9009345794392525,
+   "cadera_sens": 1.0,
+   "cadera_esp": 0.7941176470588235,
+   "cadera_auc": 0.961764705882353,
+   "mandibula_sens": 0.7699115044247787,
+   "mandibula_esp": 0.5,
+   "mandibula_auc": 0.7075221238938053,
+   "rodilla_pap_sens": 0.8411214953271028,
+   "rodilla_pap_esp": 0.68,
+   "cadera_pap_sens": 1.0,
+   "cadera_pap_esp": 0.7941176470588235,
+   "mandibula_pap_sens": 0.7699115044247787,
+   "mandibula_pap_esp": 0.5
+  },
+  "brillo_-0.2": {
+   "capa0_rechazadas_reales": 3.0,
+   "capa1_sens": 0.9361702127659575,
+   "capa1_esp": 0.9968102073365231,
+   "capa2_exactitud": 0.9792663476874003,
+   "rodilla_sens": 0.9719626168224299,
+   "rodilla_esp": 0.6933333333333334,
+   "rodilla_auc": 0.9069158878504673,
+   "cadera_sens": 0.95,
+   "cadera_esp": 0.8235294117647058,
+   "cadera_auc": 0.9647058823529412,
+   "mandibula_sens": 0.831858407079646,
+   "mandibula_esp": 0.6,
+   "mandibula_auc": 0.7017699115044247,
+   "rodilla_pap_sens": 0.9345794392523364,
+   "rodilla_pap_esp": 0.6533333333333333,
+   "cadera_pap_sens": 0.95,
+   "cadera_pap_esp": 0.8235294117647058,
+   "mandibula_pap_sens": 0.831858407079646,
+   "mandibula_pap_esp": 0.6
+  },
+  "brillo_0.2": {
+   "capa0_rechazadas_reales": 4.0,
+   "capa1_sens": 0.9361702127659575,
+   "capa1_esp": 0.9984051036682615,
+   "capa2_exactitud": 0.9808612440191388,
+   "rodilla_sens": 0.7757009345794392,
+   "rodilla_esp": 0.84,
+   "rodilla_auc": 0.8963239875389408,
+   "cadera_sens": 1.0,
+   "cadera_esp": 0.8235294117647058,
+   "cadera_auc": 0.9647058823529411,
+   "mandibula_sens": 0.8141592920353983,
+   "mandibula_esp": 0.5,
+   "mandibula_auc": 0.727433628318584,
+   "rodilla_pap_sens": 0.7570093457943925,
+   "rodilla_pap_esp": 0.7466666666666667,
+   "cadera_pap_sens": 1.0,
+   "cadera_pap_esp": 0.8235294117647058,
+   "mandibula_pap_sens": 0.8141592920353983,
+   "mandibula_pap_esp": 0.5
+  },
+  "ruido_5": {
+   "capa0_rechazadas_reales": 63.0,
+   "capa1_sens": 0.9361702127659575,
+   "capa1_esp": 0.9984051036682615,
+   "capa2_exactitud": 0.9824561403508771,
+   "rodilla_sens": 0.9532710280373832,
+   "rodilla_esp": 0.68,
+   "rodilla_auc": 0.9034890965732087,
+   "cadera_sens": 1.0,
+   "cadera_esp": 0.08823529411764706,
+   "cadera_auc": 0.9514705882352941,
+   "mandibula_sens": 0.34513274336283184,
+   "mandibula_esp": 0.7,
+   "mandibula_auc": 0.584070796460177,
+   "rodilla_pap_sens": 0.8878504672897196,
+   "rodilla_pap_esp": 0.6266666666666667,
+   "cadera_pap_sens": 1.0,
+   "cadera_pap_esp": 0.08823529411764706,
+   "mandibula_pap_sens": 0.34513274336283184,
+   "mandibula_pap_esp": 0.7
+  },
+  "ruido_10": {
+   "capa0_rechazadas_reales": 242.0,
+   "capa1_sens": 0.6170212765957447,
+   "capa1_esp": 0.9457735247208932,
+   "capa2_exactitud": 0.9473684210526315,
+   "rodilla_sens": 0.9719626168224299,
+   "rodilla_esp": 0.56,
+   "rodilla_auc": 0.8876635514018691,
+   "cadera_sens": 1.0,
+   "cadera_esp": 0.17647058823529413,
+   "cadera_auc": 0.4308823529411765,
+   "mandibula_sens": 0.336283185840708,
+   "mandibula_esp": 0.6,
+   "mandibula_auc": 0.4,
+   "rodilla_pap_sens": 0.719626168224299,
+   "rodilla_pap_esp": 0.49333333333333335,
+   "cadera_pap_sens": 0.9,
+   "cadera_pap_esp": 0.11764705882352941,
+   "mandibula_pap_sens": 0.336283185840708,
+   "mandibula_pap_esp": 0.6
+  },
+  "rotacion_-5": {
+   "capa0_rechazadas_reales": 1.0,
+   "capa1_sens": 0.9361702127659575,
+   "capa1_esp": 0.9968102073365231,
+   "capa2_exactitud": 0.9808612440191388,
+   "rodilla_sens": 0.822429906542056,
+   "rodilla_esp": 0.8533333333333334,
+   "rodilla_auc": 0.9031775700934579,
+   "cadera_sens": 1.0,
+   "cadera_esp": 0.7941176470588235,
+   "cadera_auc": 0.9676470588235294,
+   "mandibula_sens": 0.7964601769911505,
+   "mandibula_esp": 0.6,
+   "mandibula_auc": 0.7300884955752212,
+   "rodilla_pap_sens": 0.822429906542056,
+   "rodilla_pap_esp": 0.76,
+   "cadera_pap_sens": 1.0,
+   "cadera_pap_esp": 0.7941176470588235,
+   "mandibula_pap_sens": 0.7964601769911505,
+   "mandibula_pap_esp": 0.6
+  },
+  "rotacion_5": {
+   "capa0_rechazadas_reales": 5.0,
+   "capa1_sens": 0.9361702127659575,
+   "capa1_esp": 0.9952153110047847,
+   "capa2_exactitud": 0.9776714513556619,
+   "rodilla_sens": 0.822429906542056,
+   "rodilla_esp": 0.84,
+   "rodilla_auc": 0.9048598130841121,
+   "cadera_sens": 1.0,
+   "cadera_esp": 0.7647058823529411,
+   "cadera_auc": 0.975,
+   "mandibula_sens": 0.8053097345132744,
+   "mandibula_esp": 0.5,
+   "mandibula_auc": 0.7243362831858406,
+   "rodilla_pap_sens": 0.8130841121495327,
+   "rodilla_pap_esp": 0.7333333333333333,
+   "cadera_pap_sens": 1.0,
+   "cadera_pap_esp": 0.7647058823529411,
+   "mandibula_pap_sens": 0.8053097345132744,
+   "mandibula_pap_esp": 0.5
+  }
+ },
+ "cambio": {
+  "base_0": {
+   "capa0_rechazadas_reales": 0.0,
+   "capa1_sens": 0.0,
+   "capa1_esp": 0.0,
+   "capa2_exactitud": 0.0,
+   "rodilla_sens": 0.0,
+   "rodilla_esp": 0.0,
+   "rodilla_auc": 0.0,
+   "cadera_sens": 0.0,
+   "cadera_esp": 0.0,
+   "cadera_auc": 0.0,
+   "mandibula_sens": 0.0,
+   "mandibula_esp": 0.0,
+   "mandibula_auc": 0.0,
+   "rodilla_pap_sens": 0.0,
+   "rodilla_pap_esp": 0.0,
+   "cadera_pap_sens": 0.0,
+   "cadera_pap_esp": 0.0,
+   "mandibula_pap_sens": 0.0,
+   "mandibula_pap_esp": 0.0
+  },
+  "contraste_-0.2": {
+   "capa0_rechazadas_reales": -1.0,
+   "capa1_sens": 0.0,
+   "capa1_esp": -0.0015948963317383713,
+   "capa2_exactitud": 0.0,
+   "rodilla_sens": 0.009345794392523366,
+   "rodilla_esp": -0.039999999999999925,
+   "rodilla_auc": 0.0018691588785046953,
+   "cadera_sens": -0.050000000000000044,
+   "cadera_esp": 0.02941176470588236,
+   "cadera_auc": -0.0014705882352938904,
+   "mandibula_sens": 0.03539823008849552,
+   "mandibula_esp": 0.0,
+   "mandibula_auc": -0.0026548672566372167,
+   "rodilla_pap_sens": 0.009345794392523366,
+   "rodilla_pap_esp": -0.013333333333333308,
+   "cadera_pap_sens": -0.050000000000000044,
+   "cadera_pap_esp": 0.02941176470588236,
+   "mandibula_pap_sens": 0.03539823008849552,
+   "mandibula_pap_esp": 0.0
+  },
+  "contraste_0.2": {
+   "capa0_rechazadas_reales": 2.0,
+   "capa1_sens": 0.0,
+   "capa1_esp": 0.0015948963317384823,
+   "capa2_exactitud": -0.006379585326953707,
+   "rodilla_sens": -0.04672897196261683,
+   "rodilla_esp": 0.01333333333333342,
+   "rodilla_auc": -0.00573208722741414,
+   "cadera_sens": 0.0,
+   "cadera_esp": 0.0,
+   "cadera_auc": -0.005882352941176339,
+   "mandibula_sens": -0.026548672566371723,
+   "mandibula_esp": 0.0,
+   "mandibula_auc": -0.007522123893805355,
+   "rodilla_pap_sens": -0.05607476635514019,
+   "rodilla_pap_esp": -0.026666666666666616,
+   "cadera_pap_sens": 0.0,
+   "cadera_pap_esp": 0.0,
+   "mandibula_pap_sens": -0.026548672566371723,
+   "mandibula_pap_esp": 0.0
+  },
+  "brillo_-0.2": {
+   "capa0_rechazadas_reales": -1.0,
+   "capa1_sens": 0.0,
+   "capa1_esp": -0.0015948963317383713,
+   "capa2_exactitud": 0.0,
+   "rodilla_sens": 0.03738317757009346,
+   "rodilla_esp": -0.09333333333333327,
+   "rodilla_auc": 0.00024922118380066305,
+   "cadera_sens": -0.050000000000000044,
+   "cadera_esp": 0.02941176470588236,
+   "cadera_auc": -0.002941176470588114,
+   "mandibula_sens": 0.03539823008849552,
+   "mandibula_esp": 0.09999999999999998,
+   "mandibula_auc": -0.013274336283185972,
+   "rodilla_pap_sens": 0.03738317757009346,
+   "rodilla_pap_esp": -0.053333333333333344,
+   "cadera_pap_sens": -0.050000000000000044,
+   "cadera_pap_esp": 0.02941176470588236,
+   "mandibula_pap_sens": 0.03539823008849552,
+   "mandibula_pap_esp": 0.09999999999999998
+  },
+  "brillo_0.2": {
+   "capa0_rechazadas_reales": 0.0,
+   "capa1_sens": 0.0,
+   "capa1_esp": 0.0,
+   "capa2_exactitud": 0.0015948963317384823,
+   "rodilla_sens": -0.15887850467289721,
+   "rodilla_esp": 0.053333333333333344,
+   "rodilla_auc": -0.010342679127725796,
+   "cadera_sens": 0.0,
+   "cadera_esp": 0.02941176470588236,
+   "cadera_auc": -0.002941176470588225,
+   "mandibula_sens": 0.017699115044247815,
+   "mandibula_esp": 0.0,
+   "mandibula_auc": 0.012389380530973382,
+   "rodilla_pap_sens": -0.14018691588785048,
+   "rodilla_pap_esp": 0.040000000000000036,
+   "cadera_pap_sens": 0.0,
+   "cadera_pap_esp": 0.02941176470588236,
+   "mandibula_pap_sens": 0.017699115044247815,
+   "mandibula_pap_esp": 0.0
+  },
+  "ruido_5": {
+   "capa0_rechazadas_reales": 59.0,
+   "capa1_sens": 0.0,
+   "capa1_esp": 0.0,
+   "capa2_exactitud": 0.0031897926634768536,
+   "rodilla_sens": 0.01869158878504673,
+   "rodilla_esp": -0.10666666666666658,
+   "rodilla_auc": -0.003177570093457871,
+   "cadera_sens": 0.0,
+   "cadera_esp": -0.7058823529411764,
+   "cadera_auc": -0.016176470588235237,
+   "mandibula_sens": -0.4513274336283186,
+   "mandibula_esp": 0.19999999999999996,
+   "mandibula_auc": -0.13097345132743365,
+   "rodilla_pap_sens": -0.009345794392523366,
+   "rodilla_pap_esp": -0.07999999999999996,
+   "cadera_pap_sens": 0.0,
+   "cadera_pap_esp": -0.7058823529411764,
+   "mandibula_pap_sens": -0.4513274336283186,
+   "mandibula_pap_esp": 0.19999999999999996
+  },
+  "ruido_10": {
+   "capa0_rechazadas_reales": 238.0,
+   "capa1_sens": -0.3191489361702128,
+   "capa1_esp": -0.05263157894736836,
+   "capa2_exactitud": -0.03189792663476876,
+   "rodilla_sens": 0.03738317757009346,
+   "rodilla_esp": -0.22666666666666657,
+   "rodilla_auc": -0.019003115264797477,
+   "cadera_sens": 0.0,
+   "cadera_esp": -0.6176470588235293,
+   "cadera_auc": -0.5367647058823528,
+   "mandibula_sens": -0.46017699115044247,
+   "mandibula_esp": 0.09999999999999998,
+   "mandibula_auc": -0.31504424778761064,
+   "rodilla_pap_sens": -0.17757009345794394,
+   "rodilla_pap_esp": -0.21333333333333332,
+   "cadera_pap_sens": -0.09999999999999998,
+   "cadera_pap_esp": -0.676470588235294,
+   "mandibula_pap_sens": -0.46017699115044247,
+   "mandibula_pap_esp": 0.09999999999999998
+  },
+  "rotacion_-5": {
+   "capa0_rechazadas_reales": -3.0,
+   "capa1_sens": 0.0,
+   "capa1_esp": -0.0015948963317383713,
+   "capa2_exactitud": 0.0015948963317384823,
+   "rodilla_sens": -0.11214953271028039,
+   "rodilla_esp": 0.06666666666666676,
+   "rodilla_auc": -0.0034890965732087276,
+   "cadera_sens": 0.0,
+   "cadera_esp": 0.0,
+   "cadera_auc": 1.1102230246251565e-16,
+   "mandibula_sens": 0.0,
+   "mandibula_esp": 0.09999999999999998,
+   "mandibula_auc": 0.015044247787610487,
+   "rodilla_pap_sens": -0.07476635514018692,
+   "rodilla_pap_esp": 0.053333333333333344,
+   "cadera_pap_sens": 0.0,
+   "cadera_pap_esp": 0.0,
+   "mandibula_pap_sens": 0.0,
+   "mandibula_pap_esp": 0.09999999999999998
+  },
+  "rotacion_5": {
+   "capa0_rechazadas_reales": 1.0,
+   "capa1_sens": 0.0,
+   "capa1_esp": -0.0031897926634768536,
+   "capa2_exactitud": -0.0015948963317383713,
+   "rodilla_sens": -0.11214953271028039,
+   "rodilla_esp": 0.053333333333333344,
+   "rodilla_auc": -0.0018068535825545018,
+   "cadera_sens": 0.0,
+   "cadera_esp": -0.02941176470588236,
+   "cadera_auc": 0.007352941176470673,
+   "mandibula_sens": 0.008849557522123908,
+   "mandibula_esp": 0.0,
+   "mandibula_auc": 0.00929203539822998,
+   "rodilla_pap_sens": -0.08411214953271029,
+   "rodilla_pap_esp": 0.026666666666666616,
+   "cadera_pap_sens": 0.0,
+   "cadera_pap_esp": -0.02941176470588236,
+   "mandibula_pap_sens": 0.008849557522123908,
+   "mandibula_pap_esp": 0.0
+  }
+ },
+ "control": {
+  "max_dif_p1": 0.00016915332183842224
+ },
+ "semillas": {
+  "42": {
+   "capa1_sens": 0.9361702127659575,
+   "capa1_esp": 0.9968102073365231,
+   "capa2_exactitud": 0.9840510366826156,
+   "rodilla_sens": 0.9345794392523364,
+   "rodilla_esp": 0.7466666666666667,
+   "rodilla_auc": 0.9269781931464174,
+   "cadera_sens": 0.95,
+   "cadera_esp": 0.8235294117647058,
+   "cadera_auc": 0.9573529411764706,
+   "mandibula_sens": 0.6902654867256637,
+   "mandibula_esp": 0.5,
+   "mandibula_auc": 0.7132743362831859
+  },
+  "43": {
+   "capa1_sens": 0.9361702127659575,
+   "capa1_esp": 1.0,
+   "capa2_exactitud": 0.9824561403508771,
+   "rodilla_sens": 0.9532710280373832,
+   "rodilla_esp": 0.76,
+   "rodilla_auc": 0.8978193146417446,
+   "cadera_sens": 1.0,
+   "cadera_esp": 0.7941176470588235,
+   "cadera_auc": 0.9676470588235293,
+   "mandibula_sens": 0.7964601769911505,
+   "mandibula_esp": 0.5,
+   "mandibula_auc": 0.7150442477876107
+  },
+  "44": {
+   "capa1_sens": 0.9361702127659575,
+   "capa1_esp": 0.9984051036682615,
+   "capa2_exactitud": 0.9792663476874003,
+   "rodilla_sens": 0.9345794392523364,
+   "rodilla_esp": 0.7866666666666666,
+   "rodilla_auc": 0.9066666666666666,
+   "cadera_sens": 0.95,
+   "cadera_esp": 0.7941176470588235,
+   "cadera_auc": 0.9352941176470588,
+   "mandibula_sens": 0.8230088495575221,
+   "mandibula_esp": 0.6,
+   "mandibula_auc": 0.8026548672566372
+  }
+ },
+ "pliegues": {
+  "capa1": [
+   {
+    "sensibilidad": 0.9180327868852459,
+    "especificidad": 0.9985855728429985,
+    "auc": 0.9909105664664827
+   },
+   {
+    "sensibilidad": 0.9354838709677419,
+    "especificidad": 1.0,
+    "auc": 0.9958590711507664
+   },
+   {
+    "sensibilidad": 0.9193548387096774,
+    "especificidad": 0.9943342776203966,
+    "auc": 0.9957963995248102
+   },
+   {
+    "sensibilidad": 0.9193548387096774,
+    "especificidad": 0.9985835694050992,
+    "auc": 0.9961619300009139
+   },
+   {
+    "sensibilidad": 0.9206349206349206,
+    "especificidad": 0.9900568181818182,
+    "auc": 0.9642406204906204
+   }
+  ],
+  "capa2": [
+   {
+    "exactitud": 0.9858356940509915
+   },
+   {
+    "exactitud": 0.9787535410764873
+   },
+   {
+    "exactitud": 0.9773049645390071
+   },
+   {
+    "exactitud": 0.9801418439716312
+   },
+   {
+    "exactitud": 0.9844192634560907
+   }
+  ],
+  "rodilla": [
+   {
+    "sensibilidad": 0.9586776859504132,
+    "especificidad": 0.8023255813953488,
+    "auc": 0.947241975783202
+   },
+   {
+    "sensibilidad": 0.9586776859504132,
+    "especificidad": 0.7790697674418605,
+    "auc": 0.9260042283298098
+   },
+   {
+    "sensibilidad": 0.9090909090909091,
+    "especificidad": 0.7906976744186046,
+    "auc": 0.9011627906976745
+   },
+   {
+    "sensibilidad": 0.9166666666666666,
+    "especificidad": 0.9425287356321839,
+    "auc": 0.9706896551724138
+   },
+   {
+    "sensibilidad": 0.8666666666666667,
+    "especificidad": 0.7906976744186046,
+    "auc": 0.8959302325581396
+   }
+  ],
+  "cadera": [
+   {
+    "sensibilidad": 0.8947368421052632,
+    "especificidad": 0.9347826086956522,
+    "auc": 0.9405034324942791
+   },
+   {
+    "sensibilidad": 0.6666666666666666,
+    "especificidad": 0.9130434782608695,
+    "auc": 0.9154589371980676
+   },
+   {
+    "sensibilidad": 1.0,
+    "especificidad": 0.9777777777777777,
+    "auc": 0.9953216374269006
+   },
+   {
+    "sensibilidad": 1.0,
+    "especificidad": 0.8888888888888888,
+    "auc": 0.9543859649122807
+   },
+   {
+    "sensibilidad": 1.0,
+    "especificidad": 0.8478260869565217,
+    "auc": 0.9577294685990339
+   }
+  ],
+  "mandibula": [
+   {
+    "sensibilidad": 0.8114754098360656,
+    "especificidad": 0.7272727272727273,
+    "auc": 0.7444113263785395
+   },
+   {
+    "sensibilidad": 0.6341463414634146,
+    "especificidad": 0.8,
+    "auc": 0.7479674796747967
+   },
+   {
+    "sensibilidad": 0.8278688524590164,
+    "especificidad": 0.6,
+    "auc": 0.7942622950819672
+   },
+   {
+    "sensibilidad": 0.6885245901639344,
+    "especificidad": 0.8181818181818182,
+    "auc": 0.8062593144560357
+   },
+   {
+    "sensibilidad": 0.7622950819672131,
+    "especificidad": 0.8,
+    "auc": 0.8405737704918033
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "fecha": "2026-11-12 16:02",
+ "n": 938,
+ "por_particion": {
+  "prueba": 674,
+  "prueba_externa": 264
+ },
+ "commit_plan": "a1d10d5ec3b277bd43758915be76e781ccd64651",
+ "sha256_plan": {
+  "plan_analisis_OE3.md": "758849d8a654991b1665d922075883f0a5d1586d1347051d8f92fc9d4e3b14bd",
+  "plan_analisis_OE3.json": "05a84a4580a475e76dc75eacd311fecf2ab5b774d8a500c06129ef05a21e5f1d"
+ },
+ "commit_codigo": "a1d10d5ec3b277bd43758915be76e781ccd64651",
+ "gpu": "NVIDIA GeForce RTX 3050",
+ "torch": "2.11.0+cu128",
+ "configuracion": {
+  "capa1": {
+   "arq": "efficientnet_b3",
+   "semilla": 44,
+   "umbral": 0.5
+  },
+  "capa2": {
+   "arq": "resnet34_oai",
+   "semilla": 44,
+   "umbral": null
+  },
+  "rodilla": {
+   "arq": "swin_t",
+   "semilla": 44,
+   "umbral": 0.6160411238670349
+  },
+  "cadera": {
+   "arq": "efficientnet_b3",
+   "semilla": 43,
+   "umbral": 0.10185714811086655
+  },
+  "mandibula": {
+   "arq": "efficientnet_b3",
+   "semilla": 43,
+   "umbral": 0.9967648983001709
+  }
+ },
+ "capa0": {
+  "limite_distancia": 0.04971182718873024,
+  "desviacion_minima": 8.0
+ },
+ "color_capa0": "no aplicado (imagenes del corpus en gris)",
+ "minutos": 0.85,
+ "sha256_csv": "a261959eb42a61bc159a0319f0837d54b4020823d284eb118e29b799cdd85d5d"
+}

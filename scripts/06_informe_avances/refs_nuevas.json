@@ -1,0 +1,966 @@
+{
+ "ds_zenodo_rod": {
+  "doi": "10.5281/zenodo.20053147",
+  "tipo": "dataset",
+  "titulo": "Multi-Class Knee Osteoporosis X-ray Dataset",
+  "autores": [
+   [
+    "Sudhir Kumar",
+    "Sangula"
+   ]
+  ],
+  "editor": "Zenodo",
+  "anio": 2026,
+  "version": null
+ },
+ "ds_mend_rod": {
+  "doi": "10.17632/fxjm8fb6mw.2",
+  "tipo": "dataset",
+  "titulo": "Knee X-ray Osteoporosis Database",
+  "autores": [
+   [
+    "",
+    "Insha Majeed Wani"
+   ]
+  ],
+  "editor": "Mendeley",
+  "anio": 2021,
+  "version": null
+ },
+ "ds_chen": {
+  "doi": "10.17632/56rmx5bjcr.1",
+  "tipo": "dataset",
+  "titulo": "Knee Osteoarthritis Severity Grading Dataset",
+  "autores": [
+   [
+    "Pingjun",
+    "Chen"
+   ]
+  ],
+  "editor": "Mendeley",
+  "anio": 2018,
+  "version": null
+ },
+ "ds_fracatlas": {
+  "doi": "10.6084/m9.figshare.22363012",
+  "tipo": "dataset",
+  "titulo": "FracAtlas: A Dataset for Fracture Classification, Localization and Segmentation of Musculoskeletal Radiographs",
+  "autores": [
+   [
+    "Iftekharul",
+    "Abedeen"
+   ],
+   [
+    "Md. Ashiqur",
+    "Rahman"
+   ],
+   [
+    "Fatema",
+    "Zohra Prottyasha"
+   ],
+   [
+    "Tasnim",
+    "Ahmed"
+   ],
+   [
+    "Tareque",
+    "Mohmud Chowdhury"
+   ],
+   [
+    "Swakkhar",
+    "Shatabda"
+   ]
+  ],
+  "editor": "figshare",
+  "anio": 2026,
+  "version": null
+ },
+ "ds_mend_cad": {
+  "doi": "10.17632/zm6bxzhmfz.1",
+  "tipo": "dataset",
+  "titulo": "X-ray images of the hip joints",
+  "autores": [
+   [
+    "Daniel",
+    "Gut"
+   ]
+  ],
+  "editor": "Mendeley",
+  "anio": 2021,
+  "version": null
+ },
+ "ds_pelvix": {
+  "doi": "10.34747/f06m-m978",
+  "tipo": "dataset",
+  "titulo": "Example data for a Physician-Level Scalable Deep Learning Algorithm of Universal Trauma Finding Detection of Pelvic Radiographs",
+  "autores": [
+   [
+    "Chi-Tung",
+    "Cheng"
+   ],
+   [
+    "Yirui",
+    "Wang"
+   ],
+   [
+    "Huan-Wu",
+    "Chen"
+   ],
+   [
+    "Po-Meng",
+    "Hsiao"
+   ],
+   [
+    "Chun-Nan",
+    "Yeh"
+   ],
+   [
+    "Chi-Hsun",
+    "Hsieh"
+   ],
+   [
+    "Shun",
+    "Miao"
+   ],
+   [
+    "Jing",
+    "Xiao"
+   ],
+   [
+    "Chien-Hung",
+    "Liao"
+   ],
+   [
+    "Le",
+    "Lu"
+   ]
+  ],
+  "editor": "Figshare",
+  "anio": 2021,
+  "version": null
+ },
+ "ds_hxt": {
+  "doi": "10.17632/hxt48yk462.2",
+  "tipo": "dataset",
+  "titulo": "Panoramic Dental X-rays With Segmented Mandibles",
+  "autores": [
+   [
+    "Amir",
+    "Abdi"
+   ]
+  ],
+  "editor": "Mendeley",
+  "anio": 2020,
+  "version": null
+ },
+ "ds_73n": {
+  "doi": "10.17632/73n3kz2k4k.3",
+  "tipo": "dataset",
+  "titulo": "Panoramic Dental Xray Dataset",
+  "autores": [
+   [
+    "walid",
+    "brahmi"
+   ],
+   [
+    "Imen",
+    "Jdey"
+   ],
+   [
+    "Fadoua",
+    "Drira"
+   ]
+  ],
+  "editor": "Mendeley Data",
+  "anio": 2025,
+  "version": null
+ },
+ "ds_dentex": {
+  "doi": "10.5281/zenodo.7812323",
+  "tipo": "dataset",
+  "titulo": "DENTEX CHALLENGE 2023",
+  "autores": [
+   [
+    "Sezgin",
+    "Er"
+   ]
+  ],
+  "editor": "Zenodo",
+  "anio": 2023,
+  "version": null
+ },
+ "ds_cluj": {
+  "doi": "10.5281/zenodo.15487430",
+  "tipo": "dataset",
+  "titulo": "Dataset for Automating Dental Condition Detection on Panoramic Radiographs",
+  "autores": [
+   [
+    "Sorana",
+    "Mureșanu"
+   ],
+   [
+    "Mihaela",
+    "Hedeșiu"
+   ],
+   [
+    "Liviu-Mihai",
+    "Iacob"
+   ]
+  ],
+  "editor": "Zenodo",
+  "anio": 2025,
+  "version": null
+ },
+ "w_oai": {
+  "doi": "10.5281/zenodo.11479344",
+  "tipo": "dataset",
+  "titulo": "Prediction of Total Knee Replacement and Diagnosis of Osteoarthritis using Deep Learning on Knee Radiographs: Data from the Osteoarthritis Initiative",
+  "autores": [
+   [
+    "Cem",
+    "Deniz"
+   ]
+  ],
+  "editor": "Zenodo",
+  "anio": 2020,
+  "version": null
+ },
+ "c1": {
+  "doi": "10.1007/bf00197459",
+  "tipo": "journal-article",
+  "titulo": "Interobserver variation in the detection of osteopenia by radiography and comparison with dual X-ray absorptiometry of the lumbar spine",
+  "revista": "Skeletal Radiology",
+  "anio": 1994,
+  "vol": "23",
+  "num": "3",
+  "pag": null,
+  "art": null,
+  "autores": [
+   [
+    "Michael",
+    "Jergas"
+   ],
+   [
+    "Martin",
+    "Uffmann"
+   ],
+   [
+    "Heike",
+    "Escher"
+   ],
+   [
+    "ClausC.",
+    "Gl�er"
+   ],
+   [
+    "KatyC.",
+    "Young"
+   ],
+   [
+    "Stephan",
+    "Grampp"
+   ],
+   [
+    "Odo",
+    "K�ster"
+   ],
+   [
+    "HarryK.",
+    "Genant"
+   ]
+  ]
+ },
+ "c2": {
+  "doi": "10.1007/bf00348859",
+  "tipo": "journal-article",
+  "titulo": "Observer variation in the detection of osteopenia",
+  "revista": "Skeletal Radiology",
+  "anio": 1986,
+  "vol": "15",
+  "num": "5",
+  "pag": "347-349",
+  "art": null,
+  "autores": [
+   [
+    "David M.",
+    "Epstein"
+   ],
+   [
+    "Murray K.",
+    "Dalinka"
+   ],
+   [
+    "Frederick S.",
+    "Kaplan"
+   ],
+   [
+    "Judith M.",
+    "Aronchick"
+   ],
+   [
+    "David L.",
+    "Marinelli"
+   ],
+   [
+    "Harold L.",
+    "Kundel"
+   ]
+  ]
+ },
+ "c3": {
+  "doi": "10.7759/cureus.23131",
+  "tipo": "journal-article",
+  "titulo": "Comparison of Quantitative Computed Tomography and Dual X-Ray Absorptiometry: Osteoporosis Detection Rates in Diabetic Patients",
+  "revista": "Cureus",
+  "anio": 2022,
+  "vol": null,
+  "num": null,
+  "pag": null,
+  "art": null,
+  "autores": [
+   [
+    "Dheeraj",
+    "Dheeraj"
+   ],
+   [
+    "Udit",
+    "Chauhan"
+   ],
+   [
+    "Meenakshi",
+    "Khapre"
+   ],
+   [
+    "Ravi",
+    "Kant"
+   ]
+  ]
+ },
+ "c4": {
+  "doi": "10.3390/diagnostics14020207",
+  "tipo": "journal-article",
+  "titulo": "Diagnostic Accuracy of Deep Learning for the Prediction of Osteoporosis Using Plain X-rays: A Systematic Review and Meta-Analysis",
+  "revista": "Diagnostics",
+  "anio": 2024,
+  "vol": "14",
+  "num": "2",
+  "pag": "207",
+  "art": null,
+  "autores": [
+   [
+    "Tzu-Yun",
+    "Yen"
+   ],
+   [
+    "Chan-Shien",
+    "Ho"
+   ],
+   [
+    "Yueh-Peng",
+    "Chen"
+   ],
+   [
+    "Yu-Cheng",
+    "Pei"
+   ]
+  ]
+ },
+ "c6": {
+  "doi": "10.11138/ccmbm/2016.13.2.119",
+  "tipo": "journal-article",
+  "titulo": "Underdiagnosis of osteoporotic vertebral fractures in patients with fragility fractures: retrospective analysis of over 300 patients",
+  "revista": "Clinical Cases in Mineral and Bone Metabolism",
+  "anio": 2016,
+  "vol": null,
+  "num": null,
+  "pag": null,
+  "art": null,
+  "autores": [
+   [
+    "V",
+    "Bottai"
+   ]
+  ]
+ },
+ "c8": {
+  "doi": "10.3390/diagnostics16182914",
+  "tipo": "journal-article",
+  "titulo": "Radiographic Indices for Osteoporosis Screening Using CTI and CCR in Resource-Limited Settings: A Literature Review",
+  "revista": "Diagnostics",
+  "anio": 2026,
+  "vol": "16",
+  "num": "18",
+  "pag": "2914",
+  "art": null,
+  "autores": [
+   [
+    "Yasaman",
+    "Gomez-Mazinani"
+   ],
+   [
+    "Melissa",
+    "Ramirez-Villafaña"
+   ],
+   [
+    "Eli Efrain",
+    "Gomez-Ramirez"
+   ]
+  ]
+ },
+ "c9": {
+  "doi": "10.1016/j.eprac.2023.05.001",
+  "tipo": "journal-article",
+  "titulo": "Physician-Reported Barriers to Osteoporosis Screening: A Nationwide Survey",
+  "revista": "Endocrine Practice",
+  "anio": 2023,
+  "vol": "29",
+  "num": "8",
+  "pag": "606-611",
+  "art": null,
+  "autores": [
+   [
+    "Palak",
+    "Choksi"
+   ],
+   [
+    "Brittany L.",
+    "Gay"
+   ],
+   [
+    "Megan R.",
+    "Haymart"
+   ],
+   [
+    "Maria",
+    "Papaleontiou"
+   ]
+  ]
+ },
+ "c10": {
+  "doi": "10.1177/19714009251395719",
+  "tipo": "journal-article",
+  "titulo": "Actionable strategies to minimize diagnostic errors in radiology",
+  "revista": "The Neuroradiology Journal",
+  "anio": 2025,
+  "vol": "39",
+  "num": "4",
+  "pag": "420-427",
+  "art": null,
+  "autores": [
+   [
+    "Vladimir",
+    "Ivanovic"
+   ],
+   [
+    "Lotfi",
+    "Hacein-Bey"
+   ],
+   [
+    "Yu-Ming",
+    "Chang"
+   ],
+   [
+    "James V",
+    "Rawson"
+   ]
+  ]
+ },
+ "c11": {
+  "doi": "10.1016/j.ejrad.2023.111032",
+  "tipo": "journal-article",
+  "titulo": "Work overload and diagnostic errors in radiology",
+  "revista": "European Journal of Radiology",
+  "anio": 2023,
+  "vol": "167",
+  "num": null,
+  "pag": "111032",
+  "art": "111032",
+  "autores": [
+   [
+    "Ömer",
+    "Kasalak"
+   ],
+   [
+    "Haider",
+    "Alnahwi"
+   ],
+   [
+    "Romy",
+    "Toxopeus"
+   ],
+   [
+    "Jan P.",
+    "Pennings"
+   ],
+   [
+    "Derya",
+    "Yakar"
+   ],
+   [
+    "Thomas C.",
+    "Kwee"
+   ]
+  ]
+ },
+ "fracatlas": {
+  "doi": "10.1038/s41597-023-02432-4",
+  "tipo": "journal-article",
+  "titulo": "FracAtlas: A Dataset for Fracture Classification, Localization and Segmentation of Musculoskeletal Radiographs",
+  "revista": "Scientific Data",
+  "anio": 2023,
+  "vol": "10",
+  "num": "1",
+  "pag": null,
+  "art": "521",
+  "autores": [
+   [
+    "Iftekharul",
+    "Abedeen"
+   ],
+   [
+    "Md. Ashiqur",
+    "Rahman"
+   ],
+   [
+    "Fatema Zohra",
+    "Prottyasha"
+   ],
+   [
+    "Tasnim",
+    "Ahmed"
+   ],
+   [
+    "Tareque Mohmud",
+    "Chowdhury"
+   ],
+   [
+    "Swakkhar",
+    "Shatabda"
+   ]
+  ]
+ },
+ "pelvixnet": {
+  "doi": "10.1038/s41467-021-21311-3",
+  "tipo": "journal-article",
+  "titulo": "A scalable physician-level deep learning algorithm detects universal trauma on pelvic radiographs",
+  "revista": "Nature Communications",
+  "anio": 2021,
+  "vol": "12",
+  "num": "1",
+  "pag": null,
+  "art": "1066",
+  "autores": [
+   [
+    "Chi-Tung",
+    "Cheng"
+   ],
+   [
+    "Yirui",
+    "Wang"
+   ],
+   [
+    "Huan-Wu",
+    "Chen"
+   ],
+   [
+    "Po-Meng",
+    "Hsiao"
+   ],
+   [
+    "Chun-Nan",
+    "Yeh"
+   ],
+   [
+    "Chi-Hsun",
+    "Hsieh"
+   ],
+   [
+    "Shun",
+    "Miao"
+   ],
+   [
+    "Jing",
+    "Xiao"
+   ],
+   [
+    "Chien-Hung",
+    "Liao"
+   ],
+   [
+    "Le",
+    "Lu"
+   ]
+  ]
+ },
+ "dentex": {
+  "doi": "10.1007/978-3-031-43987-2_38",
+  "tipo": "book-chapter",
+  "titulo": "Diffusion-Based Hierarchical Multi-label Object Detection to Analyze Panoramic Dental X-Rays",
+  "revista": "Medical Image Computing and Computer Assisted Intervention – MICCAI 2023",
+  "anio": 2023,
+  "vol": null,
+  "num": null,
+  "pag": "389-399",
+  "art": null,
+  "autores": [
+   [
+    "Ibrahim Ethem",
+    "Hamamci"
+   ],
+   [
+    "Sezgin",
+    "Er"
+   ],
+   [
+    "Enis",
+    "Simsar"
+   ],
+   [
+    "Anjany",
+    "Sekuboyina"
+   ],
+   [
+    "Mustafa",
+    "Gundogar"
+   ],
+   [
+    "Bernd",
+    "Stadlinger"
+   ],
+   [
+    "Albert",
+    "Mehl"
+   ],
+   [
+    "Bjoern",
+    "Menze"
+   ]
+  ]
+ },
+ "tiulpin2018": {
+  "doi": "10.1038/s41598-018-20132-7",
+  "tipo": "journal-article",
+  "titulo": "Automatic Knee Osteoarthritis Diagnosis from Plain Radiographs: A Deep Learning-Based Approach",
+  "revista": "Scientific Reports",
+  "anio": 2018,
+  "vol": "8",
+  "num": "1",
+  "pag": null,
+  "art": "1727",
+  "autores": [
+   [
+    "Aleksei",
+    "Tiulpin"
+   ],
+   [
+    "Jérôme",
+    "Thevenot"
+   ],
+   [
+    "Esa",
+    "Rahtu"
+   ],
+   [
+    "Petri",
+    "Lehenkari"
+   ],
+   [
+    "Simo",
+    "Saarakkala"
+   ]
+  ]
+ },
+ "nyul": {
+  "doi": "10.1109/42.836373",
+  "tipo": "journal-article",
+  "titulo": "New variants of a method of MRI scale standardization",
+  "revista": "IEEE Transactions on Medical Imaging",
+  "anio": 2000,
+  "vol": "19",
+  "num": "2",
+  "pag": "143-150",
+  "art": null,
+  "autores": [
+   [
+    "L.G.",
+    "Nyul"
+   ],
+   [
+    "J.K.",
+    "Udupa"
+   ],
+   [
+    "",
+    "Xuan Zhang"
+   ]
+  ]
+ },
+ "pizer": {
+  "doi": "10.1016/s0734-189x(87)80156-1",
+  "tipo": "journal-article",
+  "titulo": "Adaptive histogram equalization and its variations",
+  "revista": "Computer Vision, Graphics, and Image Processing",
+  "anio": 1987,
+  "vol": "38",
+  "num": "1",
+  "pag": "99",
+  "art": null,
+  "autores": []
+ },
+ "hxt": {
+  "doi": "10.1117/1.jmi.2.4.044003",
+  "tipo": "journal-article",
+  "titulo": "Automatic segmentation of mandible in panoramic x-ray",
+  "revista": "Journal of Medical Imaging",
+  "anio": 2015,
+  "vol": "2",
+  "num": "04",
+  "pag": "1-8",
+  "art": null,
+  "autores": [
+   [
+    "Amir H.",
+    "Abdi"
+   ],
+   [
+    "Shohreh",
+    "Kasaei"
+   ],
+   [
+    "Mojdeh",
+    "Mehdizadeh"
+   ]
+  ]
+ },
+ "radimagenet": {
+  "doi": "10.1148/ryai.210315",
+  "tipo": "journal-article",
+  "titulo": "RadImageNet: An Open Radiologic Deep Learning Research Dataset for Effective Transfer Learning",
+  "revista": "Radiology: Artificial Intelligence",
+  "anio": 2022,
+  "vol": "4",
+  "num": "5",
+  "pag": null,
+  "art": "e210315",
+  "autores": [
+   [
+    "Xueyan",
+    "Mei"
+   ],
+   [
+    "Zelong",
+    "Liu"
+   ],
+   [
+    "Philip M.",
+    "Robson"
+   ],
+   [
+    "Brett",
+    "Marinelli"
+   ],
+   [
+    "Mingqian",
+    "Huang"
+   ],
+   [
+    "Amish",
+    "Doshi"
+   ],
+   [
+    "Adam",
+    "Jacobi"
+   ],
+   [
+    "Chendi",
+    "Cao"
+   ],
+   [
+    "Katherine E.",
+    "Link"
+   ],
+   [
+    "Thomas",
+    "Yang"
+   ],
+   [
+    "Ying",
+    "Wang"
+   ],
+   [
+    "Hayit",
+    "Greenspan"
+   ],
+   [
+    "Timothy",
+    "Deyer"
+   ],
+   [
+    "Zahi A.",
+    "Fayad"
+   ],
+   [
+    "Yang",
+    "Yang"
+   ]
+  ]
+ },
+ "kl": {
+  "doi": "10.1136/ard.16.4.494",
+  "tipo": "journal-article",
+  "titulo": "Radiological Assessment of Osteo-Arthrosis",
+  "revista": "Annals of the Rheumatic Diseases",
+  "anio": 1957,
+  "vol": "16",
+  "num": "4",
+  "pag": "494-502",
+  "art": null,
+  "autores": [
+   [
+    "J.H.",
+    "Kellgren"
+   ],
+   [
+    "J.S.",
+    "Lawrence"
+   ]
+  ]
+ },
+ "numpy": {
+  "doi": "10.1038/s41586-020-2649-2",
+  "tipo": "journal-article",
+  "titulo": "Array programming with NumPy",
+  "revista": "Nature",
+  "anio": 2020,
+  "vol": "585",
+  "num": "7825",
+  "pag": "357-362",
+  "art": null,
+  "autores": [
+   [
+    "Charles R.",
+    "Harris"
+   ],
+   [
+    "K. Jarrod",
+    "Millman"
+   ],
+   [
+    "Stéfan J.",
+    "van der Walt"
+   ],
+   [
+    "Ralf",
+    "Gommers"
+   ],
+   [
+    "Pauli",
+    "Virtanen"
+   ],
+   [
+    "David",
+    "Cournapeau"
+   ],
+   [
+    "Eric",
+    "Wieser"
+   ],
+   [
+    "Julian",
+    "Taylor"
+   ],
+   [
+    "Sebastian",
+    "Berg"
+   ],
+   [
+    "Nathaniel J.",
+    "Smith"
+   ],
+   [
+    "Robert",
+    "Kern"
+   ],
+   [
+    "Matti",
+    "Picus"
+   ],
+   [
+    "Stephan",
+    "Hoyer"
+   ],
+   [
+    "Marten H.",
+    "van Kerkwijk"
+   ],
+   [
+    "Matthew",
+    "Brett"
+   ],
+   [
+    "Allan",
+    "Haldane"
+   ],
+   [
+    "Jaime Fernández",
+    "del Río"
+   ],
+   [
+    "Mark",
+    "Wiebe"
+   ],
+   [
+    "Pearu",
+    "Peterson"
+   ],
+   [
+    "Pierre",
+    "Gérard-Marchant"
+   ],
+   [
+    "Kevin",
+    "Sheppard"
+   ],
+   [
+    "Tyler",
+    "Reddy"
+   ],
+   [
+    "Warren",
+    "Weckesser"
+   ],
+   [
+    "Hameer",
+    "Abbasi"
+   ],
+   [
+    "Christoph",
+    "Gohlke"
+   ],
+   [
+    "Travis E.",
+    "Oliphant"
+   ]
+  ]
+ },
+ "c5": {
+  "tipo": "journal-article",
+  "titulo": "Underdiagnosis and under-treatment of osteoporosis following fragility fracture.",
+  "revista": "Hawaii medical journal",
+  "anio": 2007,
+  "vol": "66",
+  "num": "7",
+  "pag": "185-7",
+  "autores": [
+   [
+    "M",
+    "Aboyoussef"
+   ],
+   [
+    "KR",
+    "Vierkoetter"
+   ]
+  ],
+  "pmid": "17879856"
+ }
+}

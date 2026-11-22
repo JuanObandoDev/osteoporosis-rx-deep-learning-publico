@@ -1,0 +1,13 @@
+{
+ "clave": "regnet_y_3_2gf",
+ "dim": 1512,
+ "parametros_M": 17.923338,
+ "gflops": 16.576647552,
+ "img_s": 120.17758027937255,
+ "vram_inf_gb": 1.274859008,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 2.490277376,
+ "ent_s_por_img": 0.029374152421951294,
+ "ent_min_epoca_kl": 2.82873087823391,
+ "ent_min_epoca_osteo": 0.48271523813406625
+}

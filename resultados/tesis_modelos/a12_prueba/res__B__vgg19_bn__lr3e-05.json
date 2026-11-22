@@ -1,0 +1,29 @@
+{
+ "cfg": {
+  "nombre": "B__vgg19_bn__lr3e-05",
+  "arq": "vgg19_bn",
+  "tarea": "osteoporosis",
+  "epocas": 1,
+  "lr": 3e-05,
+  "semilla": 42,
+  "aumento": "sin"
+ },
+ "minutos": 0.4316757241884867,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.23048300743103028,
+   "perdida": 1.0865361392498016,
+   "val_exactitud": 0.32881355932203393,
+   "val_auc": NaN,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.32881355932203393,
+  "auc": NaN
+ },
+ "version_corpus": "v1",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

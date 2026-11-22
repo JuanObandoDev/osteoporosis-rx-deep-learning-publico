@@ -1,0 +1,29 @@
+{
+ "cfg": {
+  "nombre": "B__swin_t__lr0.0001",
+  "arq": "swin_t",
+  "tarea": "osteoporosis",
+  "epocas": 1,
+  "lr": 0.0001,
+  "semilla": 42,
+  "aumento": "sin"
+ },
+ "minutos": 0.07429368495941162,
+ "historia": [
+  {
+   "epoca": 1,
+   "min": 0.05004462003707886,
+   "perdida": 0.5464944206178188,
+   "val_exactitud": 0.5,
+   "val_auc": NaN,
+   "pasos_omitidos": 0
+  }
+ ],
+ "final": {
+  "exactitud": 0.5,
+  "auc": NaN
+ },
+ "version_corpus": "v1",
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 3050"
+}

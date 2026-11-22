@@ -1,0 +1,13 @@
+{
+ "clave": "vit_b_16",
+ "dim": 768,
+ "parametros_M": 85.798656,
+ "gflops": 11.270356992,
+ "img_s": 348.9490807929478,
+ "vram_inf_gb": 0.751911936,
+ "ent_cabe_t4": true,
+ "ent_vram_gb": 2.16542208,
+ "ent_s_por_img": 0.014938980340957642,
+ "ent_min_epoca_kl": 1.438623806834221,
+ "ent_min_epoca_osteo": 0.24549724360307057
+}

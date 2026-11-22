@@ -1,0 +1,675 @@
+clave,etiqueta_capa1,etiqueta_capa2,hallazgo_capa3,destino_final
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N16_aug_4.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N18_aug_3.jpeg,valida,rodilla,0.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 102.jpg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 108.jpg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 111.png,valida,rodilla,0.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 114_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 129_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 16.png,valida,rodilla,0.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 161_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 171_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 174_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 178_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 184_aug_0.jpeg,valida,rodilla,0.0,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 19_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 20_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 218.jpg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 225_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 229_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 230_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 232_aug_0.jpeg,valida,rodilla,0.0,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 233_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 240_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 241_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 254_aug_0.jpeg,valida,rodilla,0.0,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 256_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 262_aug_0.jpeg,valida,rodilla,0.0,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 263_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 266_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 269_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 27_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 297_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 304_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 315_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 322_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 327_aug_0.jpeg,valida,rodilla,0.0,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 328_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 339.png,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 340.png,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 343_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 344.png,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 345.png,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 349.png,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 351.jpg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 358_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 359.png,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 361_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 365.jpg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 368.png,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 369.png,valida,rodilla,0.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 375_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 384.png,valida,rodilla,0.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 387.JPEG,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 390_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 396_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 463_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 475_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 485_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 496_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 498_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 519_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 58_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 5_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 98_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/OP51_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/OP63_aug_0.jpeg,valida,rodilla,1.0,no_radiografia
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/OP91_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 100_aug_2.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 105_aug_2.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 113_aug_2.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 116_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 117_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 138_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 174_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 179_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 184_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 186_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 188_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 191_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 198_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 212_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 212_aug_2.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 219_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 220_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 248_aug_2.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 4_aug_2.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 93_aug_2.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/OS38_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/OS38_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/OS48_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 101_aug_0.jpeg,valida,otra,,resultado:rodilla:?
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 104_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 105_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 113_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 114.JPEG,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 125_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 149_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 14_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 150_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 161_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 164_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 169_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 178_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 196_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 199_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 202_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 207_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 210_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 217_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 226_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 242_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 243_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 247_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 251_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 261_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 280_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 28_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 299_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 321_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 333_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 345_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 348.png,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 370_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 382_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 385_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 431_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 441_aug_0.jpeg,valida,rodilla,1.0,no_radiografia
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 457_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 467_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 477_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 483_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 484_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 490_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 491_aug_0.jpeg,valida,rodilla,1.0,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 498_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 509_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 523_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 541_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 710.jpg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 718.jpg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 726_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 727_aug_0.jpeg,valida,rodilla,0.0,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 732_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 735_aug_0.jpeg,valida,rodilla,0.0,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 744.jpg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 744_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 753.jpg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 755.jpg,valida,rodilla,0.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 760.jpg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 763_aug_0.jpeg,valida,rodilla,0.0,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 770.jpg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 777_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 779.jpg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 338_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 339_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 340_aug_2.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 341_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 344_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 345_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 348_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 349_aug_2.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 362_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 363_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/OS14_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/OS16_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/OS16_aug_3.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 719.jpg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 720.jpg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 724.jpg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 733_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 735.jpg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 735_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 742.jpg,valida,rodilla,1.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 744_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 759.jpg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 762_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 768.jpg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 774_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 775_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 776_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 780_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 783_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 578_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 579_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 580_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 581_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 586_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 587_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 594_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 599_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 603_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 607_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 638_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 649_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 664_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 677_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 692_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 696_aug_0.jpeg,valida,rodilla,0.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteopenia/Osteopenia 318_aug_2.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/OS19_aug_1.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/OS19_aug_2.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 567_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 568_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 570_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:0
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 594_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 609_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 632_aug_0.jpeg,valida,rodilla,1.0,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 654_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 676_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 686_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 689_aug_0.jpeg,valida,otra,,region_no_disponible
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 697_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 711_aug_0.jpeg,valida,rodilla,1.0,resultado:rodilla:1
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000098.jpg,valida,cadera,0.0,resultado:cadera:1
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000172.jpg,anomalia,,,anomalia
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000323.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000372.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000428.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000462.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000546.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000672.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000680.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000717.jpg,anomalia,,,anomalia
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000894.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001068.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001169.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001244.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001442.jpg,anomalia,,,anomalia
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001499.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001504.jpg,anomalia,,,anomalia
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001559.jpg,anomalia,,,anomalia
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001623.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001729.jpg,anomalia,,,anomalia
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001803.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001861.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001862.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001864.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001885.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001925.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001988.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0002071.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0002178.jpg,anomalia,,,resultado:cadera:?
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0002244.jpg,anomalia,,,resultado:cadera:?
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0002339.jpg,valida,cadera,1.0,resultado:cadera:1
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0002341.jpg,valida,cadera,1.0,resultado:cadera:1
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0002462.jpg,anomalia,,,anomalia
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0002556.jpg,anomalia,,,anomalia
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0002817.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003128.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0003341.jpg,anomalia,,,resultado:cadera:?
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0003342.jpg,valida,cadera,1.0,resultado:cadera:1
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003363.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003427.jpg,valida,cadera,0.0,resultado:cadera:0
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003627.jpg,anomalia,,,anomalia
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0003820.jpg,anomalia,,,anomalia
+fracatlas_cadera::ds_fracatlas/FracAtlas/images/Fractured/IMG0004333.jpg,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/hipfx12.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/hipfx17.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/hipfx288.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/hipfx333.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/hipfx373.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/hipfx463.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/hipfx471.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/hipfx491.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal115.png,valida,cadera,0.0,resultado:cadera:0
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal122.png,valida,cadera,0.0,resultado:cadera:0
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal176.png,valida,cadera,0.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal323.png,valida,cadera,0.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal538.png,valida,cadera,0.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal568.png,valida,cadera,0.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal748.png,valida,cadera,0.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal789.png,valida,cadera,0.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/pelvicfx1172.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/pelvicfx1601.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/pelvicfx2250.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/pelvicfx2656.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/pelvicfx3335.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/pelvicfx444.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/pelvicfx70.png,valida,cadera,1.0,resultado:cadera:1
+pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/pelvicfx809.png,valida,cadera,1.0,resultado:cadera:1
+cluj_mandibula::train/images/1004.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1012.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1061.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1079.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/111.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1113.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1116.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1134.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1135.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1152.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1153.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1158.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1162.jpg,valida,mandibula,0.0,resultado:mandibula:1
+cluj_mandibula::train/images/1169.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1185.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1196.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1225.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1245.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/13.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1309.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/132.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1322.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/1336.jpg,valida,mandibula,0.0,resultado:mandibula:0
+cluj_mandibula::train/images/1339.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1357.jpg,valida,mandibula,0.0,resultado:mandibula:1
+cluj_mandibula::train/images/138.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/14.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/142.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/1421.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/1439.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1441.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1443.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1444.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1449.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1465.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1477.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1482.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1483.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/1486.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1492.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1493.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1503.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/1507.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1508.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1515.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/1519.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/181.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/184.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/191.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/208.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/21.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/216.jpg,valida,mandibula,0.0,resultado:mandibula:0
+cluj_mandibula::train/images/218.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/22.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/236.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/243.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/247.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/251.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/254.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/267.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/269.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/272.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/282.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/283.jpg,valida,mandibula,0.0,resultado:mandibula:1
+cluj_mandibula::train/images/299.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/324.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/33.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/332.jpg,anomalia,,,anomalia
+cluj_mandibula::train/images/341.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/38.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/382.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/39.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/399.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/43.jpg,anomalia,,,anomalia
+cluj_mandibula::train/images/433.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/44.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/449.jpg,valida,mandibula,0.0,resultado:mandibula:1
+cluj_mandibula::train/images/47.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/522.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/53.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/536.jpg,valida,mandibula,0.0,resultado:mandibula:0
+cluj_mandibula::train/images/57.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/579.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/591.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/602.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/623.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/632.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/637.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/642.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/665.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/678.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/68.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/69.jpg,anomalia,,,anomalia
+cluj_mandibula::train/images/728.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/744.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/757.jpg,valida,mandibula,0.0,resultado:mandibula:1
+cluj_mandibula::train/images/786.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/8.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/803.jpg,anomalia,,,anomalia
+cluj_mandibula::train/images/804.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/809.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/821.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/851.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::train/images/859.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/911.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/914.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/924.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/934.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/942.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::train/images/969.jpg,valida,mandibula,0.0,resultado:mandibula:0
+cluj_mandibula::train/images/986.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::valid/images/490.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::valid/images/500.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::valid/images/530.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::valid/images/60.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::valid/images/610.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::valid/images/670.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::valid/images/80.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::valid/images/860.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::test/images/v15.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::test/images/v16.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::test/images/v19.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::test/images/v34.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::test/images/v38.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::test/images/v58.jpg,valida,mandibula,1.0,resultado:mandibula:0
+cluj_mandibula::test/images/v82.jpg,valida,mandibula,1.0,resultado:mandibula:1
+cluj_mandibula::test/images/v9.jpg,valida,mandibula,0.0,resultado:mandibula:0
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.38053462601916610645032089198319652310.dcm,anomalia,,,no_radiografia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.87618486743131306678929335065452421016.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.10356628445941130624709941988133396992.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.86679849149354806681850590950380650045.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.94831809147185378709506072507363426725.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.12192519323231972399284873488132224799.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.95015915836819201552228351014097689427.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.64112143163635210226432452507768432994.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.13177760017881760454317031499547327588.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.15869159177750467738815591498707766925.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.86648560583262530721976548335161278194.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.62131473092425070293985513010742939569.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.84941108570143530293005444404541925877.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.31423398368585564682802088109751628248.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.34725236150633007411178080360723012303.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.10253866255735315660389165900125919636.dcm,anomalia,,,no_radiografia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.99526764806333880080376409638316069082.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.65079198718281549100469741304957515274.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.10492751113925619373683329870065755898.dcm,anomalia,,,anomalia
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.11447172403777323633471528700507225359.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.76940434781366922169087311902931511312.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.60712323919386927649136721937578121439.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.22894536990144159423006898721567118348.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.65990460519422296696452448289271260857.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.67253834798833408664594959303924754239.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.33375125372956935388527974898276315056.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.95757012742202278201551684565541644507.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.19185814130272447022742832052259278306.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.69752385380878031943991372339205955970.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.71308072893788724669704731488897992127.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.30984392674019969819009413780695642974.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.37515243801150817794303354132254879823.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.87376323925110927427367599395357656496.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.11253030813391849597184615858935001745.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.13965273703475369245524624697162356480.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.11755389089761259726303250377637944495.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.10734890617688048862862088902333034573.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.30189275049997680501361435493003719171.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.48569840702429274570888991427609004469.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.37783550689702244375131127412473283316.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.73579115813342761189325923857376706650.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.96420578044050145278368967253230837577.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.10231567515123197182428088392116239711.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.12304425990692828311445146042288330260.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.62435328285013994437348704626021959047.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.81722975427683437906145996943081938644.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.11179516975241059579935405206659176534.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.10345654700735635207262956385719304704.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.22169474299565945689844718491546018642.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.99933395796910317646506788852010753485.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.30718140351950621567412229321976553041.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.64222705872336388501885175167248611359.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.91038975354254727455250636106062889276.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.68759628241245203974169343219697876778.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.24633973835640685361360054001305618517.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.85235346743374421807611363367247765985.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.45809026379204243514840407150726267009.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.38961306002797740956576719881494158411.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.83835183326090443098325666097442554748.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.54878187125660148855448208976120351117.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.28895669651893042418312923282825952838.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.78392789682825226477393369431092602454.dcm,valida,rodilla,,resultado:rodilla:sin_etiqueta
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000046.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000080.jpg,valida,otra,,anomalia
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000087.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000157.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000164.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000166.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000235.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0000351.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000360.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000371.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000384.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000407.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000420.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000478.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000484.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000495.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000543.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000611.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000645.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0000671.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000696.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000755.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000824.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000828.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000833.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000884.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001003.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001008.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001026.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001042.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001105.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001120.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001154.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001199.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001238.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001248.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001259.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001302.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001343.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001364.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001381.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001391.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001410.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001412.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001494.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001521.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001546.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001552.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001572.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001602.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001622.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001637.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001639.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001700.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001702.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001704.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001722.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001749.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001760.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001762.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001777.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001780.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001785.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001793.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001795.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001831.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001837.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001927.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001933.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001948.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001968.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001977.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001978.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002010.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002035.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002065.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002066.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002072.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002075.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002100.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002181.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002205.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002209.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002218.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002242.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002283.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002298.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002309.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002312.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002315.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002329.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002388.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002405.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002441.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002446.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002465.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002469.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002564.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002583.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002600.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002602.jpg,anomalia,,,anomalia
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002611.jpg,anomalia,,,anomalia
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002614.jpg,anomalia,,,anomalia
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002641.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002648.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002658.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002669.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002678.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002764.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002835.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002836.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002876.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002918.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002961.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002966.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0002994.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003034.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003046.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003052.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003064.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003069.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003070.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003081.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003090.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003102.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003103.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003111.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003126.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003135.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003150.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003156.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003164.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003173.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003191.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003203.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003217.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003234.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003266.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003301.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003310.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003322.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003323.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003382.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003399.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003413.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003448.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003480.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003481.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003503.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003512.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003564.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003565.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003592.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003593.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003633.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003634.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003637.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003654.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003663.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003680.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003700.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003733.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003765.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003768.jpg,valida,otra,,resultado:rodilla:?
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003785.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003799.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003810.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003859.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003891.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003914.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003931.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003942.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0003952.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003958.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003986.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0004003.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0004011.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0004043.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0004045.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Fractured/IMG0004117.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0004119.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0004122.jpg,valida,otra,,region_no_disponible
+fracatlas_mano::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0004169.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000531.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0000867.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001045.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001053.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001178.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001263.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001525.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001526.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001733.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0001952.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002621.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002622.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002627.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0003236.jpg,valida,otra,,region_no_disponible
+fracatlas_hombro::fracatlas/extraido/FracAtlas/images/Non_fractured/IMG0004022.jpg,valida,otra,,region_no_disponible
+fracatlas_pierna::fracatlas/extraido/FracAtlas/images/Fractured/IMG0000467.jpg,anomalia,,,anomalia
+fracatlas_pierna::fracatlas/extraido/FracAtlas/images/Fractured/IMG0000468.jpg,anomalia,,,anomalia
+fracatlas_pierna::fracatlas/extraido/FracAtlas/images/Fractured/IMG0001868.jpg,anomalia,,,anomalia
+fracatlas_pierna::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002346.jpg,anomalia,,,anomalia
+fracatlas_pierna::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002378.jpg,anomalia,,,anomalia
+fracatlas_pierna::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002578.jpg,anomalia,,,anomalia
+fracatlas_pierna::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002596.jpg,anomalia,,,anomalia
+fracatlas_pierna::fracatlas/extraido/FracAtlas/images/Fractured/IMG0002790.jpg,anomalia,,,anomalia

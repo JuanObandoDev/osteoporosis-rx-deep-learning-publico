@@ -1,0 +1,376 @@
+clave,dataset,particion,aspecto,tipo_placa
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N16_aug_4.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N18_aug_3.jpeg,zenodo_rodilla,prueba,1.018181818181818,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 102.jpg,zenodo_rodilla,prueba,1.0044843049327354,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 108.jpg,zenodo_rodilla,prueba,1.0135746606334841,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 111.png,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 114_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 129_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 16.png,zenodo_rodilla,prueba,1.2108108108108109,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 161_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 178_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 184_aug_0.jpeg,zenodo_rodilla,prueba,1.0135746606334841,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 20_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 218.jpg,zenodo_rodilla,prueba,1.009009009009009,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 229_aug_0.jpeg,zenodo_rodilla,prueba,1.0518867924528301,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 230_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 232_aug_0.jpeg,zenodo_rodilla,prueba,1.391304347826087,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 240_aug_0.jpeg,zenodo_rodilla,prueba,1.12,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 241_aug_0.jpeg,zenodo_rodilla,prueba,1.2173913043478262,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 254_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 256_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 262_aug_0.jpeg,zenodo_rodilla,prueba,1.7364341085271318,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 263_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 266_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 269_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 27_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 297_aug_0.jpeg,zenodo_rodilla,prueba,1.4545454545454546,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 304_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 315_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 327_aug_0.jpeg,zenodo_rodilla,prueba,1.8064516129032258,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 328_aug_0.jpeg,zenodo_rodilla,prueba,1.1789473684210525,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 339.png,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 340.png,zenodo_rodilla,prueba,1.009009009009009,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 344.png,zenodo_rodilla,prueba,1.0044843049327354,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 345.png,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 349.png,zenodo_rodilla,prueba,0.9684684684684685,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 351.jpg,zenodo_rodilla,prueba,1.0135746606334841,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 359.png,zenodo_rodilla,prueba,1.009009009009009,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 365.jpg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 368.png,zenodo_rodilla,prueba,1.0135746606334841,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 369.png,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 375_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 384.png,zenodo_rodilla,prueba,0.9910714285714286,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 387.JPEG,zenodo_rodilla,prueba,1.2307692307692308,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 396_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 475_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 485_aug_0.jpeg,zenodo_rodilla,prueba,1.4177215189873418,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 498_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 519_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 98_aug_0.jpeg,zenodo_rodilla,prueba,1.108910891089109,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/OP51_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/OP63_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/OP91_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 100_aug_2.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 105_aug_2.jpeg,zenodo_rodilla,prueba,1.1313131313131313,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 113_aug_2.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 116_aug_1.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 117_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 138_aug_1.jpeg,zenodo_rodilla,prueba,1.0328638497652582,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 174_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 179_aug_0.jpeg,zenodo_rodilla,prueba,1.0275229357798166,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 184_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 186_aug_1.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 188_aug_1.jpeg,zenodo_rodilla,prueba,0.8394495412844036,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 191_aug_1.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 198_aug_0.jpeg,zenodo_rodilla,prueba,1.2173913043478262,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 212_aug_1.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 212_aug_2.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 219_aug_1.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 220_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 248_aug_2.jpeg,zenodo_rodilla,prueba,0.96875,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 4_aug_2.jpeg,zenodo_rodilla,prueba,1.037037037037037,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 93_aug_2.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/OS38_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/OS38_aug_1.jpeg,zenodo_rodilla,prueba,0.9285714285714286,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/OS48_aug_1.jpeg,zenodo_rodilla,prueba,1.6218487394957983,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 104_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 105_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 113_aug_0.jpeg,zenodo_rodilla,prueba,1.4177215189873418,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 114.JPEG,zenodo_rodilla,prueba,1.1153846153846154,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 125_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 149_aug_0.jpeg,zenodo_rodilla,prueba,1.12,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 14_aug_0.jpeg,zenodo_rodilla,prueba,1.8666666666666667,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 150_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 161_aug_0.jpeg,zenodo_rodilla,prueba,1.037037037037037,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 164_aug_0.jpeg,zenodo_rodilla,prueba,1.037037037037037,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 169_aug_0.jpeg,zenodo_rodilla,prueba,1.9823008849557522,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 178_aug_0.jpeg,zenodo_rodilla,prueba,1.7230769230769232,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 199_aug_0.jpeg,zenodo_rodilla,prueba,1.0666666666666667,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 202_aug_0.jpeg,zenodo_rodilla,prueba,0.8660714285714286,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 207_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 210_aug_0.jpeg,zenodo_rodilla,prueba,2.174757281553398,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 217_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 226_aug_0.jpeg,zenodo_rodilla,prueba,1.1851851851851851,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 242_aug_0.jpeg,zenodo_rodilla,prueba,1.2375690607734806,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 243_aug_0.jpeg,zenodo_rodilla,prueba,1.009009009009009,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 247_aug_0.jpeg,zenodo_rodilla,prueba,1.0769230769230769,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 251_aug_0.jpeg,zenodo_rodilla,prueba,1.0275229357798166,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 261_aug_0.jpeg,zenodo_rodilla,prueba,1.041860465116279,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 280_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 28_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 299_aug_0.jpeg,zenodo_rodilla,prueba,1.051643192488263,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 321_aug_0.jpeg,zenodo_rodilla,prueba,1.041860465116279,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 333_aug_0.jpeg,zenodo_rodilla,prueba,1.8823529411764706,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 345_aug_0.jpeg,zenodo_rodilla,prueba,1.4933333333333334,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 348.png,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 370_aug_0.jpeg,zenodo_rodilla,prueba,1.8983050847457628,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 382_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 385_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 441_aug_0.jpeg,zenodo_rodilla,prueba,1.0717703349282297,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 457_aug_0.jpeg,zenodo_rodilla,prueba,1.1978609625668448,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 467_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 477_aug_0.jpeg,zenodo_rodilla,prueba,1.1313131313131313,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 484_aug_0.jpeg,zenodo_rodilla,prueba,2.604651162790698,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 491_aug_0.jpeg,zenodo_rodilla,prueba,2.0,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 523_aug_0.jpeg,zenodo_rodilla,prueba,2.0934579439252334,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 541_aug_0.jpeg,zenodo_rodilla,prueba,1.635036496350365,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 710.jpg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 718.jpg,zenodo_rodilla,prueba,1.0135746606334841,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 726_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 727_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 732_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 735_aug_0.jpeg,zenodo_rodilla,prueba,1.4834437086092715,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 744.jpg,zenodo_rodilla,prueba,1.0044843049327354,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 744_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 753.jpg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 755.jpg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 760.jpg,zenodo_rodilla,prueba,1.0135746606334841,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 763_aug_0.jpeg,zenodo_rodilla,prueba,1.75,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 770.jpg,zenodo_rodilla,prueba,1.051643192488263,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 777_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 779.jpg,zenodo_rodilla,prueba,1.018181818181818,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 338_aug_1.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 339_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 340_aug_2.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 341_aug_1.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 344_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 345_aug_1.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 348_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 349_aug_2.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 362_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteopenia/Osteopenia 363_aug_0.jpeg,zenodo_rodilla,prueba,1.009009009009009,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/OS14_aug_1.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/OS16_aug_1.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/OS16_aug_3.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 719.jpg,zenodo_rodilla,prueba,1.3575757575757577,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 720.jpg,zenodo_rodilla,prueba,1.2173913043478262,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 724.jpg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 733_aug_0.jpeg,zenodo_rodilla,prueba,0.9552238805970149,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 735.jpg,zenodo_rodilla,prueba,1.051643192488263,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 735_aug_0.jpeg,zenodo_rodilla,prueba,1.0769230769230769,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 742.jpg,zenodo_rodilla,prueba,1.2444444444444445,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 744_aug_0.jpeg,zenodo_rodilla,prueba,0.9508928571428571,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 759.jpg,zenodo_rodilla,prueba,1.160621761658031,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 762_aug_0.jpeg,zenodo_rodilla,prueba,1.2043010752688172,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 768.jpg,zenodo_rodilla,prueba,1.3099415204678362,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 774_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 776_aug_0.jpeg,zenodo_rodilla,prueba,1.6231884057971016,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 783_aug_0.jpeg,zenodo_rodilla,prueba,1.8823529411764706,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 578_aug_0.jpeg,zenodo_rodilla,prueba,0.9910714285714286,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 580_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 581_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 587_aug_0.jpeg,zenodo_rodilla,prueba,1.7777777777777777,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 594_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 599_aug_0.jpeg,zenodo_rodilla,prueba,1.0980392156862746,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 607_aug_0.jpeg,zenodo_rodilla,prueba,1.1851851851851851,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 664_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 677_aug_0.jpeg,zenodo_rodilla,prueba,1.0228310502283104,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 692_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 696_aug_0.jpeg,zenodo_rodilla,prueba,1.108910891089109,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteopenia/Osteopenia 318_aug_2.jpeg,zenodo_rodilla,prueba,1.061611374407583,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/OS19_aug_1.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/OS19_aug_2.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 567_aug_0.jpeg,zenodo_rodilla,prueba,1.051643192488263,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 568_aug_0.jpeg,zenodo_rodilla,prueba,1.0044843049327354,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 570_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 609_aug_0.jpeg,zenodo_rodilla,prueba,1.8983050847457628,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 632_aug_0.jpeg,zenodo_rodilla,prueba,1.9823008849557522,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 654_aug_0.jpeg,zenodo_rodilla,prueba,1.041860465116279,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 676_aug_0.jpeg,zenodo_rodilla,prueba,1.0,una_rodilla
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 686_aug_0.jpeg,zenodo_rodilla,prueba,2.3092783505154637,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 697_aug_0.jpeg,zenodo_rodilla,prueba,1.4545454545454546,bilateral
+zenodo_rodilla::knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Osteoporosis/Osteoporosis 711_aug_0.jpeg,zenodo_rodilla,prueba,1.6592592592592592,bilateral
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP1.JPEG,mendeley_rodilla,prueba_externa,0.9552752293577982,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP10.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP11.JPEG,mendeley_rodilla,prueba_externa,1.3856562922868743,bilateral
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP12.JPEG,mendeley_rodilla,prueba_externa,1.233782129742962,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP122.jpg,mendeley_rodilla,prueba_externa,1.2190476190476192,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP123.jpg,mendeley_rodilla,prueba_externa,1.1821428571428572,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP14.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP145.jpg,mendeley_rodilla,prueba_externa,1.194047619047619,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP15.JPEG,mendeley_rodilla,prueba_externa,1.0734536082474226,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP16.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP17.JPEG,mendeley_rodilla,prueba_externa,1.3843031123139378,bilateral
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP18.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP19.JPEG,mendeley_rodilla,prueba_externa,0.8190757128810227,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP2.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP20.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP22.JPEG,mendeley_rodilla,prueba_externa,0.8956989247311828,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP23.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP24.JPEG,mendeley_rodilla,prueba_externa,0.8397177419354839,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP26.JPEG,mendeley_rodilla,prueba_externa,0.9552752293577982,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP29.JPEG,mendeley_rodilla,prueba_externa,0.9708624708624709,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP3.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP30.JPEG,mendeley_rodilla,prueba_externa,0.8263888888888888,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP31.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP32.JPEG,mendeley_rodilla,prueba_externa,1.3694181326116373,bilateral
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP33.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP34.JPEG,mendeley_rodilla,prueba_externa,1.3761840324763193,bilateral
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP35.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP36.JPEG,mendeley_rodilla,prueba_externa,1.0638569604086845,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP37.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP38.JPEG,mendeley_rodilla,prueba_externa,1.248780487804878,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP39.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP4.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP40.JPEG,mendeley_rodilla,prueba_externa,0.8947368421052632,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP41.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP42.JPEG,mendeley_rodilla,prueba_externa,1.4008207934336525,bilateral
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP43.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP44.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP45.jpg,mendeley_rodilla,prueba_externa,0.847165991902834,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP46.jpg,mendeley_rodilla,prueba_externa,0.8420523138832998,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP47.jpg,mendeley_rodilla,prueba_externa,0.8457661290322581,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP48.jpg,mendeley_rodilla,prueba_externa,0.8457661290322581,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP49.jpg,mendeley_rodilla,prueba_externa,0.839,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP5.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP50.jpg,mendeley_rodilla,prueba_externa,0.8440643863179075,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP51.jpg,mendeley_rodilla,prueba_externa,0.8429003021148036,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP54.jpg,mendeley_rodilla,prueba_externa,0.8364905284147557,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP55.jpg,mendeley_rodilla,prueba_externa,0.8457661290322581,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP56.jpg,mendeley_rodilla,prueba_externa,0.8406813627254509,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP57.jpg,mendeley_rodilla,prueba_externa,0.8375125376128385,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP59.jpg,mendeley_rodilla,prueba_externa,0.8423694779116466,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP6.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP60.jpg,mendeley_rodilla,prueba_externa,0.84321608040201,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP61.jpg,mendeley_rodilla,prueba_externa,0.8449144008056395,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP62.jpg,mendeley_rodilla,prueba_externa,0.8440643863179075,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP63.jpg,mendeley_rodilla,prueba_externa,0.8415245737211635,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP64.jpg,mendeley_rodilla,prueba_externa,0.8449144008056395,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP65.jpg,mendeley_rodilla,prueba_externa,0.8364905284147557,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP66.jpg,mendeley_rodilla,prueba_externa,0.8415245737211635,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP67.jpg,mendeley_rodilla,prueba_externa,1.1995192307692308,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP68.jpg,mendeley_rodilla,prueba_externa,0.8396793587174348,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP69.jpg,mendeley_rodilla,prueba_externa,0.8406813627254509,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP7.JPEG,mendeley_rodilla,prueba_externa,1.2276621787025703,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP70.jpg,mendeley_rodilla,prueba_externa,0.839518555667001,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP71.jpg,mendeley_rodilla,prueba_externa,0.8440643863179075,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP74.jpg,mendeley_rodilla,prueba_externa,0.8406813627254509,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP75.jpg,mendeley_rodilla,prueba_externa,0.844758064516129,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP76.jpg,mendeley_rodilla,prueba_externa,0.8396793587174348,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP77.jpg,mendeley_rodilla,prueba_externa,0.8466195761856711,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP78.jpg,mendeley_rodilla,prueba_externa,0.8406813627254509,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP79.jpg,mendeley_rodilla,prueba_externa,0.8449144008056395,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP8.JPEG,mendeley_rodilla,prueba_externa,1.244798041615667,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP80.jpg,mendeley_rodilla,prueba_externa,0.8406813627254509,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP81.jpg,mendeley_rodilla,prueba_externa,0.844758064516129,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP83.jpg,mendeley_rodilla,prueba_externa,1.1768219832735962,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP84.jpg,mendeley_rodilla,prueba_externa,1.2181168057210965,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP85.jpg,mendeley_rodilla,prueba_externa,1.1753958587088915,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP86.jpg,mendeley_rodilla,prueba_externa,1.2114216281895505,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP87.jpg,mendeley_rodilla,prueba_externa,0.8474747474747475,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP88.jpg,mendeley_rodilla,prueba_externa,0.8364905284147557,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP89.jpg,mendeley_rodilla,prueba_externa,0.8415245737211635,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP9.JPEG,mendeley_rodilla,prueba_externa,1.0972696245733788,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP90.jpg,mendeley_rodilla,prueba_externa,0.8406813627254509,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP91.jpg,mendeley_rodilla,prueba_externa,0.8406813627254509,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP92.jpg,mendeley_rodilla,prueba_externa,0.8440643863179075,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteopenia/OP93.jpg,mendeley_rodilla,prueba_externa,0.8483316481294236,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N10.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N11.JPEG,mendeley_rodilla,prueba_externa,0.967479674796748,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N12.JPEG,mendeley_rodilla,prueba_externa,1.2386780905752754,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N13.jpg,mendeley_rodilla,prueba_externa,0.8449144008056395,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N14.jpg,mendeley_rodilla,prueba_externa,0.8449144008056395,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N16.jpg,mendeley_rodilla,prueba_externa,0.8449144008056395,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N17.jpg,mendeley_rodilla,prueba_externa,1.184652278177458,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N18.jpg,mendeley_rodilla,prueba_externa,0.8840885142255005,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N19.jpg,mendeley_rodilla,prueba_externa,1.2302070645554202,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N2.JPEG,mendeley_rodilla,prueba_externa,0.7998046875,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N20.jpg,mendeley_rodilla,prueba_externa,0.8440643863179075,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N22.jpg,mendeley_rodilla,prueba_externa,1.2190476190476192,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N26.jpg,mendeley_rodilla,prueba_externa,0.8084112149532711,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N28.jpg,mendeley_rodilla,prueba_externa,1.2190476190476192,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N29.jpg,mendeley_rodilla,prueba_externa,1.2190476190476192,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N3.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N30.jpg,mendeley_rodilla,prueba_externa,1.2178571428571427,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N31.jpg,mendeley_rodilla,prueba_externa,1.2190476190476192,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N33.jpg,mendeley_rodilla,prueba_externa,1.2119047619047618,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N34.jpg,mendeley_rodilla,prueba_externa,0.7607142857142857,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N35.jpg,mendeley_rodilla,prueba_externa,1.2190476190476192,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N4.JPEG,mendeley_rodilla,prueba_externa,0.9245283018867925,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N5.JPEG,mendeley_rodilla,prueba_externa,0.9338565022421524,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N6.JPEG,mendeley_rodilla,prueba_externa,1.3856562922868743,bilateral
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N7.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N8.JPEG,mendeley_rodilla,prueba_externa,0.8722513089005236,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/normal/N9.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS1.JPEG,mendeley_rodilla,prueba_externa,1.2533659730722153,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS10.jpg,mendeley_rodilla,prueba_externa,0.8430583501006036,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS11.jpg,mendeley_rodilla,prueba_externa,0.8440643863179075,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS12.jpg,mendeley_rodilla,prueba_externa,0.8406813627254509,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS13.jpg,mendeley_rodilla,prueba_externa,1.2043010752688172,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS14.jpg,mendeley_rodilla,prueba_externa,1.1556091676718938,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS15.jpg,mendeley_rodilla,prueba_externa,1.1990291262135921,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS16.jpg,mendeley_rodilla,prueba_externa,0.8457661290322581,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS17.jpg,mendeley_rodilla,prueba_externa,0.8440643863179075,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS18.jpg,mendeley_rodilla,prueba_externa,0.8449144008056395,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS19.jpg,mendeley_rodilla,prueba_externa,0.8449144008056395,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS2.JPEG,mendeley_rodilla,prueba_externa,1.2386780905752754,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS20.jpg,mendeley_rodilla,prueba_externa,0.8449144008056395,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS21.jpg,mendeley_rodilla,prueba_externa,0.839,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS22.jpg,mendeley_rodilla,prueba_externa,1.2021151586368977,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS23.jpg,mendeley_rodilla,prueba_externa,1.2178571428571427,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS27.jpg,mendeley_rodilla,prueba_externa,0.794047619047619,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS28.jpg,mendeley_rodilla,prueba_externa,0.8511904761904762,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS29.jpg,mendeley_rodilla,prueba_externa,1.2178571428571427,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS3.JPEG,mendeley_rodilla,prueba_externa,1.0060386473429952,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS30.jpg,mendeley_rodilla,prueba_externa,1.0654761904761905,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS31.jpg,mendeley_rodilla,prueba_externa,1.2190476190476192,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS34.jpg,mendeley_rodilla,prueba_externa,1.2190476190476192,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS35.jpg,mendeley_rodilla,prueba_externa,1.2178571428571427,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS36.jpg,mendeley_rodilla,prueba_externa,0.9333333333333333,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS38.jpg,mendeley_rodilla,prueba_externa,1.1916666666666667,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS4.JPEG,mendeley_rodilla,prueba_externa,1.2547425474254743,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS41.jpg,mendeley_rodilla,prueba_externa,0.975,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS42.jpg,mendeley_rodilla,prueba_externa,1.2178571428571427,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS43.jpg,mendeley_rodilla,prueba_externa,0.8857142857142857,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS44.jpg,mendeley_rodilla,prueba_externa,0.7976190476190477,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS45.jpg,mendeley_rodilla,prueba_externa,1.2178571428571427,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS46.jpg,mendeley_rodilla,prueba_externa,1.2190476190476192,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS47.jpg,mendeley_rodilla,prueba_externa,1.2178571428571427,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS48.jpg,mendeley_rodilla,prueba_externa,0.7654761904761904,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS5.JPEG,mendeley_rodilla,prueba_externa,1.3856562922868743,bilateral
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS6.JPEG,mendeley_rodilla,prueba_externa,1.2210526315789474,una_rodilla
+mendeley_rodilla::ds_mendeley_rodilla/Osteoporosis Knee X-ray/osteoporosis/OS7.JPEG,mendeley_rodilla,prueba_externa,1.3856562922868743,bilateral
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.11447172403777323633471528700507225359.dcm,mrkr_rodilla,prueba,1.060041407867495,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.76940434781366922169087311902931511312.dcm,mrkr_rodilla,prueba,1.1905882352941177,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.60712323919386927649136721937578121439.dcm,mrkr_rodilla,prueba,1.1314878892733564,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.22894536990144159423006898721567118348.dcm,mrkr_rodilla,prueba,1.2032902467685076,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.65990460519422296696452448289271260857.dcm,mrkr_rodilla,prueba,1.203529411764706,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.67253834798833408664594959303924754239.dcm,mrkr_rodilla,prueba,0.9387129724208376,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.33375125372956935388527974898276315056.dcm,mrkr_rodilla,prueba,1.3980848153214773,bilateral
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.95757012742202278201551684565541644507.dcm,mrkr_rodilla,prueba,1.2021151586368977,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.19185814130272447022742832052259278306.dcm,mrkr_rodilla,prueba,1.228855721393035,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.69752385380878031943991372339205955970.dcm,mrkr_rodilla,prueba,1.1935866983372923,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.71308072893788724669704731488897992127.dcm,mrkr_rodilla,prueba,1.0371155885471899,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.30984392674019969819009413780695642974.dcm,mrkr_rodilla,prueba,1.2032902467685076,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.37515243801150817794303354132254879823.dcm,mrkr_rodilla,prueba,1.238210399032648,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.87376323925110927427367599395357656496.dcm,mrkr_rodilla,prueba,1.2032902467685076,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.11253030813391849597184615858935001745.dcm,mrkr_rodilla,prueba,1.2032902467685076,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.13965273703475369245524624697162356480.dcm,mrkr_rodilla,prueba,1.2848180677540777,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.11755389089761259726303250377637944495.dcm,mrkr_rodilla,prueba,1.2743009320905458,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.10734890617688048862862088902333034573.dcm,mrkr_rodilla,prueba,1.2021151586368977,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.30189275049997680501361435493003719171.dcm,mrkr_rodilla,prueba,1.1311111111111112,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.48569840702429274570888991427609004469.dcm,mrkr_rodilla,prueba,1.2032902467685076,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.37783550689702244375131127412473283316.dcm,mrkr_rodilla,prueba,0.9375,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.73579115813342761189325923857376706650.dcm,mrkr_rodilla,prueba,1.540909090909091,bilateral
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.96420578044050145278368967253230837577.dcm,mrkr_rodilla,prueba,1.2175980975029725,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.10231567515123197182428088392116239711.dcm,mrkr_rodilla,prueba,1.3758480325644504,bilateral
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.12304425990692828311445146042288330260.dcm,mrkr_rodilla,prueba,1.2045728038507821,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.62435328285013994437348704626021959047.dcm,mrkr_rodilla,prueba,1.0010235414534288,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.81722975427683437906145996943081938644.dcm,mrkr_rodilla,prueba,0.6327739387956565,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.11179516975241059579935405206659176534.dcm,mrkr_rodilla,prueba,0.7698492462311558,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.10345654700735635207262956385719304704.dcm,mrkr_rodilla,prueba,0.6103515625,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.22169474299565945689844718491546018642.dcm,mrkr_rodilla,prueba,0.6494140625,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.99933395796910317646506788852010753485.dcm,mrkr_rodilla,prueba,0.5908203125,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.30718140351950621567412229321976553041.dcm,mrkr_rodilla,prueba,1.0281124497991967,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.64222705872336388501885175167248611359.dcm,mrkr_rodilla,prueba,0.509765625,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.91038975354254727455250636106062889276.dcm,mrkr_rodilla,prueba,0.8106508875739645,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.68759628241245203974169343219697876778.dcm,mrkr_rodilla,prueba,0.7188796680497925,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.24633973835640685361360054001305618517.dcm,mrkr_rodilla,prueba,0.7900390625,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.85235346743374421807611363367247765985.dcm,mrkr_rodilla,prueba,0.8111545988258317,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.45809026379204243514840407150726267009.dcm,mrkr_rodilla,prueba,0.5751953125,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.38961306002797740956576719881494158411.dcm,mrkr_rodilla,prueba,0.6474609375,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.83835183326090443098325666097442554748.dcm,mrkr_rodilla,prueba,0.6474609375,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.54878187125660148855448208976120351117.dcm,mrkr_rodilla,prueba,0.630859375,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.28895669651893042418312923282825952838.dcm,mrkr_rodilla,prueba,0.5712890625,una_rodilla
+mrkr_rodilla::mrkr/dicom/1.2.826.0.1.3680043.8.498.78392789682825226477393369431092602454.dcm,mrkr_rodilla,prueba,0.716796875,una_rodilla

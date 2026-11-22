@@ -1,0 +1,13 @@
+dataset,grupos_cv,Sonda,Objetivo,Modelo,Armonizacion,n,n_clases,Azar,Exactitud_balanceada,IC95_inf,IC95_sup
+mandibula_conjunto,grupo_dup_confirmado,huella,dataset_origen,DenseNet121-XRay,clahe,2980,3,0.3333333333333333,0.9945438910359687,0.98807358388859,0.9991448204314953
+mandibula_conjunto,grupo_dup_confirmado,huella,dataset_origen,DenseNet121-XRay,histeq,2980,3,0.3333333333333333,0.9916453403113312,0.9816002238418992,0.9990150443509961
+mandibula_conjunto,grupo_dup_confirmado,huella,dataset_origen,DenseNet121-XRay,identity,2980,3,0.3333333333333333,0.9904378066178384,0.9817332005946208,0.997386002281143
+mandibula_conjunto,grupo_dup_confirmado,huella,dataset_origen,DenseNet121-XRay,nyul,2980,3,0.3333333333333333,0.9997545409916544,0.9993853562143851,1.0
+mandibula_conjunto,grupo_dup_confirmado,huella,dataset_origen,DenseNet121-XRay,zscore_global,2980,3,0.3333333333333333,0.9973946750221572,0.9925609993154674,1.0
+mandibula_conjunto,grupo_dup_confirmado,huella,dataset_origen,ResNet34-OAI-Knee-nativo512,clahe,2980,3,0.3333333333333333,0.9897014295928016,0.9799824696857159,0.9986542587871566
+mandibula_conjunto,grupo_dup_confirmado,huella,dataset_origen,ResNet34-OAI-Knee-nativo512,histeq,2980,3,0.3333333333333333,0.982451335441688,0.9692712043031226,0.9935720209873156
+mandibula_conjunto,grupo_dup_confirmado,huella,dataset_origen,ResNet34-OAI-Knee-nativo512,identity,2980,3,0.3333333333333333,0.9870483378765096,0.9767956403798035,0.9964449764736418
+mandibula_conjunto,grupo_dup_confirmado,huella,dataset_origen,ResNet34-OAI-Knee-nativo512,nyul,2980,3,0.3333333333333333,0.9894082038460068,0.9781550991474526,0.9973160958026988
+mandibula_conjunto,grupo_dup_confirmado,huella,dataset_origen,ResNet34-OAI-Knee-nativo512,zscore_global,2980,3,0.3333333333333333,0.9869256083723368,0.9765491396932847,0.9963259724458132
+mandibula_conjunto,grupo_dup_confirmado,atajo,dataset_origen,estadisticas de adquisicion,-,2980,3,0.3333333333333333,0.9449291549577635,0.9227931696865977,0.9643324826895231
+mandibula_conjunto,grupo_dup_confirmado,atajo,dataset_origen (solo intensidad),"brillo, contraste y percentiles",-,2980,3,0.3333333333333333,0.8870083352922781,0.8596379267010263,0.9196571920580437

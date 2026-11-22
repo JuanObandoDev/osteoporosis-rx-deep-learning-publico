@@ -1,0 +1,53 @@
+2026-10-12 00:04:48 Inicio A12 | NVIDIA GeForce RTX 3050 | entrenamiento 32, validacion 64 | salida G:\Mi unidad\tesis_modelos\a12_prueba
+2026-10-12 00:05:18 A__sin__resnet50__s42 | ep 1/1 | 0.5 min | perdida 1.045 | val 0.500
+2026-10-12 00:05:18 A__sin__resnet50__s42 terminado en 0.5 min | val 0.500 (AUC nan)
+2026-10-12 00:05:20 A__suave_sin_espejo__resnet50__s42 | ep 1/1 | 0.0 min | perdida 1.117 | val 0.424
+2026-10-12 00:05:21 A__suave_sin_espejo__resnet50__s42 terminado en 0.0 min | val 0.424 (AUC nan)
+2026-10-12 00:05:23 A__suave__resnet50__s42 | ep 1/1 | 0.0 min | perdida 1.119 | val 0.432
+2026-10-12 00:05:24 A__suave__resnet50__s42 terminado en 0.0 min | val 0.432 (AUC nan)
+2026-10-12 00:05:25 A__sin__resnet50__s43 | ep 1/1 | 0.0 min | perdida 1.045 | val 0.500
+2026-10-12 00:05:26 A__sin__resnet50__s43 terminado en 0.0 min | val 0.500 (AUC nan)
+2026-10-12 00:05:28 A__suave_sin_espejo__resnet50__s43 | ep 1/1 | 0.0 min | perdida 1.115 | val 0.295
+2026-10-12 00:05:29 A__suave_sin_espejo__resnet50__s43 terminado en 0.0 min | val 0.295 (AUC nan)
+2026-10-12 00:05:31 A__suave__resnet50__s43 | ep 1/1 | 0.0 min | perdida 1.115 | val 0.369
+2026-10-12 00:05:31 A__suave__resnet50__s43 terminado en 0.0 min | val 0.369 (AUC nan)
+2026-10-12 00:07:08 A__sin__efficientnet_b3__s42 | ep 1/1 | 1.6 min | perdida 0.877 | val 0.353
+2026-10-12 00:07:09 A__sin__efficientnet_b3__s42 terminado en 1.6 min | val 0.353 (AUC nan)
+2026-10-12 00:07:11 A__suave_sin_espejo__efficientnet_b3__s42 | ep 1/1 | 0.0 min | perdida 0.719 | val 0.312
+2026-10-12 00:07:12 A__suave_sin_espejo__efficientnet_b3__s42 terminado en 0.1 min | val 0.312 (AUC nan)
+2026-10-12 00:07:14 A__suave__efficientnet_b3__s42 | ep 1/1 | 0.0 min | perdida 0.813 | val 0.378
+2026-10-12 00:07:15 A__suave__efficientnet_b3__s42 terminado en 0.1 min | val 0.378 (AUC nan)
+2026-10-12 00:07:17 A__sin__efficientnet_b3__s43 | ep 1/1 | 0.0 min | perdida 0.790 | val 0.271
+2026-10-12 00:07:18 A__sin__efficientnet_b3__s43 terminado en 0.0 min | val 0.271 (AUC nan)
+2026-10-12 00:07:20 A__suave_sin_espejo__efficientnet_b3__s43 | ep 1/1 | 0.0 min | perdida 0.844 | val 0.305
+2026-10-12 00:07:21 A__suave_sin_espejo__efficientnet_b3__s43 terminado en 0.1 min | val 0.305 (AUC nan)
+2026-10-12 00:07:23 A__suave__efficientnet_b3__s43 | ep 1/1 | 0.0 min | perdida 0.983 | val 0.280
+2026-10-12 00:07:24 A__suave__efficientnet_b3__s43 terminado en 0.0 min | val 0.280 (AUC nan)
+2026-10-12 00:07:24 Exp. A completo
+2026-10-12 00:07:56 Exp. A: aumento de rodilla elegido = sin
+2026-10-12 00:07:58 B__resnet50__lr0.0001 | ep 1/1 | 0.0 min | perdida 1.045 | val 0.500
+2026-10-12 00:07:58 B__resnet50__lr0.0001 terminado en 0.0 min | val 0.500 (AUC nan)
+2026-10-12 00:08:00 B__resnet50__lr3e-05 | ep 1/1 | 0.0 min | perdida 1.095 | val 0.458
+2026-10-12 00:08:01 B__resnet50__lr3e-05 terminado en 0.0 min | val 0.458 (AUC nan)
+2026-10-12 00:09:04 B__densenet121__lr0.0001 | ep 1/1 | 1.1 min | perdida 0.885 | val 0.500
+2026-10-12 00:09:05 B__densenet121__lr0.0001 terminado en 1.1 min | val 0.500 (AUC nan)
+2026-10-12 00:09:07 B__densenet121__lr3e-05 | ep 1/1 | 0.0 min | perdida 1.108 | val 0.546
+2026-10-12 00:09:08 B__densenet121__lr3e-05 terminado en 0.0 min | val 0.546 (AUC nan)
+2026-10-12 00:09:45 B__vgg19_bn__lr0.0001 | ep 1/1 | 0.6 min | perdida 0.938 | val 0.500
+2026-10-12 00:09:47 B__vgg19_bn__lr0.0001 terminado en 0.7 min | val 0.500 (AUC nan)
+2026-10-12 00:10:02 B__vgg19_bn__lr3e-05 | ep 1/1 | 0.2 min | perdida 1.087 | val 0.329
+2026-10-12 00:10:13 B__vgg19_bn__lr3e-05 terminado en 0.4 min | val 0.329 (AUC nan)
+2026-10-12 00:10:15 B__efficientnet_b3__lr0.0001 | ep 1/1 | 0.0 min | perdida 0.877 | val 0.353
+2026-10-12 00:10:16 B__efficientnet_b3__lr0.0001 terminado en 0.0 min | val 0.353 (AUC nan)
+2026-10-12 00:10:18 B__efficientnet_b3__lr3e-05 | ep 1/1 | 0.0 min | perdida 0.997 | val 0.459
+2026-10-12 00:10:19 B__efficientnet_b3__lr3e-05 terminado en 0.0 min | val 0.459 (AUC nan)
+2026-10-12 00:10:22 B__swin_t__lr0.0001 | ep 1/1 | 0.1 min | perdida 0.546 | val 0.500
+2026-10-12 00:10:23 B__swin_t__lr0.0001 terminado en 0.1 min | val 0.500 (AUC nan)
+2026-10-12 00:10:28 B__swin_t__lr3e-05 | ep 1/1 | 0.1 min | perdida 0.731 | val 0.500
+2026-10-12 00:10:31 B__swin_t__lr3e-05 terminado en 0.1 min | val 0.500 (AUC nan)
+2026-10-12 00:10:50 B__resnet34_oai__lr0.0001 | ep 1/1 | 0.3 min | perdida 1.186 | val 0.492
+2026-10-12 00:10:50 B__resnet34_oai__lr0.0001 terminado en 0.3 min | val 0.492 (AUC nan)
+2026-10-12 00:10:51 B__resnet34_oai__lr3e-05 | ep 1/1 | 0.0 min | perdida 1.471 | val 0.568
+2026-10-12 00:10:51 B__resnet34_oai__lr3e-05 terminado en 0.0 min | val 0.568 (AUC nan)
+2026-10-12 00:10:51 Exp. B completo
+2026-10-12 00:10:51 Protocolo guardado: {"resnet50": {"lr": 0.0001, "epocas": 15, "epoca_meseta": 1, "media_ult5": 0.5}, "densenet121": {"lr": 3e-05, "epocas": 15, "epoca_meseta": 1, "media_ult5": 0.5457627118644068}, "vgg19_bn": {"lr": 0.0001, "epocas": 15, "epoca_meseta": 1, "media_ult5": 0.5}, "efficientnet_b3": {"lr": 3e-05, "epocas": 15, "epoca_meseta": 1, "media_ult5": 0.4593220338983051}, "swin_t": {"lr": 0.0001, "epocas": 15, "epoca_meseta": 1, "media_ult5": 0.5}, "resnet34_oai": {"lr": 3e-05, "epocas": 15, "epoca_meseta": 1, "media_ult5": 0.5677966101694916}}
