@@ -1,0 +1,65 @@
+[
+ {
+  "region": "rodilla",
+  "caso": "Mejor",
+  "ruta_armonizada": "rodilla/zenodo_rodilla/18597307bc893013.png",
+  "enriquecimiento": 4.7959539141799725,
+  "activacion": 0.2030940414478755
+ },
+ {
+  "region": "rodilla",
+  "caso": "Mediano",
+  "ruta_armonizada": "rodilla/zenodo_rodilla/32820c4739bf3d13.png",
+  "enriquecimiento": 2.318311825171995,
+  "activacion": 0.323386034054048
+ },
+ {
+  "region": "rodilla",
+  "caso": "Peor",
+  "ruta_armonizada": "rodilla/zenodo_rodilla/ab3a303584276849.png",
+  "enriquecimiento": 0.0006847092239337,
+  "activacion": 3.96678122859237e-05
+ },
+ {
+  "region": "cadera",
+  "caso": "Mejor",
+  "ruta_armonizada": "cadera/fracatlas_cadera/854dc83f63ccd187.png",
+  "enriquecimiento": 3.43999954158184,
+  "activacion": 0.0691703413920395
+ },
+ {
+  "region": "cadera",
+  "caso": "Mediano",
+  "ruta_armonizada": "cadera/pelvixnet_cadera/2eca8d1a79229e9a.png",
+  "enriquecimiento": 1.5801128451429944,
+  "activacion": 0.041312431897604
+ },
+ {
+  "region": "cadera",
+  "caso": "Peor",
+  "ruta_armonizada": "cadera/pelvixnet_cadera/1ba53d41068a48ad.png",
+  "enriquecimiento": 0.3501636071593236,
+  "activacion": 0.0109195442197229
+ },
+ {
+  "region": "mandibula",
+  "caso": "Mejor",
+  "ruta_armonizada": "mandibula/cluj_mandibula/d05f846355944b55.png",
+  "enriquecimiento": 9.864197993029617,
+  "activacion": 0.0214911003809404
+ },
+ {
+  "region": "mandibula",
+  "caso": "Mediano",
+  "ruta_armonizada": "mandibula/cluj_mandibula/c72fa272089ba0ad.png",
+  "enriquecimiento": 2.396159713332453,
+  "activacion": 0.014942739329058
+ },
+ {
+  "region": "mandibula",
+  "caso": "Peor",
+  "ruta_armonizada": "mandibula/cluj_mandibula/57b3a4cea96bdfdd.png",
+  "enriquecimiento": 0.0,
+  "activacion": 0.0
+ }
+]

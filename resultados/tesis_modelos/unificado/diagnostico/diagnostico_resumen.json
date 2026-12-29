@@ -524,5 +524,126 @@
    "normales_con_p_mayor_0.99": 0.46153846153846156
   }
  ],
- "representaciones": null
+ "representaciones": [
+  {
+   "modelo": "resnet50",
+   "estado": "preentrenado",
+   "dim": 2048,
+   "hallazgo_rodilla": 0.7897583844212045,
+   "hallazgo_cadera": 0.7842261904761905,
+   "hallazgo_mandibula": 0.49145299145299143,
+   "fuente_cadera": 0.9903846153846154,
+   "fuente_normales": 1.0
+  },
+  {
+   "modelo": "resnet50",
+   "estado": "ajustado",
+   "dim": 2048,
+   "hallazgo_rodilla": 0.8460151460512081,
+   "hallazgo_cadera": 0.7916666666666667,
+   "hallazgo_mandibula": 0.49145299145299143,
+   "fuente_cadera": 0.9903846153846154,
+   "fuente_normales": 0.9625
+  },
+  {
+   "modelo": "densenet121",
+   "estado": "preentrenado",
+   "dim": 1024,
+   "hallazgo_rodilla": 0.7759646592138478,
+   "hallazgo_cadera": 0.8125,
+   "hallazgo_mandibula": 0.48717948717948717,
+   "fuente_cadera": 1.0,
+   "fuente_normales": 1.0
+  },
+  {
+   "modelo": "densenet121",
+   "estado": "ajustado",
+   "dim": 1024,
+   "hallazgo_rodilla": 0.8406959971150378,
+   "hallazgo_cadera": 0.9047619047619048,
+   "hallazgo_mandibula": 0.47863247863247865,
+   "fuente_cadera": 0.9503205128205128,
+   "fuente_normales": 0.95625
+  },
+  {
+   "modelo": "vgg19_bn",
+   "estado": "preentrenado",
+   "dim": 512,
+   "hallazgo_rodilla": 0.7706455102776776,
+   "hallazgo_cadera": 0.7485119047619048,
+   "hallazgo_mandibula": 0.49145299145299143,
+   "fuente_cadera": 0.9903846153846154,
+   "fuente_normales": 0.99375
+  },
+  {
+   "modelo": "vgg19_bn",
+   "estado": "ajustado",
+   "dim": 512,
+   "hallazgo_rodilla": 0.8014785430941218,
+   "hallazgo_cadera": 0.8020833333333333,
+   "hallazgo_mandibula": 0.5341880341880342,
+   "fuente_cadera": 0.9503205128205128,
+   "fuente_normales": 0.925
+  },
+  {
+   "modelo": "efficientnet_b3",
+   "estado": "preentrenado",
+   "dim": 1536,
+   "hallazgo_rodilla": 0.7493689145329967,
+   "hallazgo_cadera": 0.8095238095238095,
+   "hallazgo_mandibula": 0.49145299145299143,
+   "fuente_cadera": 0.969551282051282,
+   "fuente_normales": 0.95625
+  },
+  {
+   "modelo": "efficientnet_b3",
+   "estado": "ajustado",
+   "dim": 1536,
+   "hallazgo_rodilla": 0.8194194013703571,
+   "hallazgo_cadera": 0.8794642857142857,
+   "hallazgo_mandibula": 0.5,
+   "fuente_cadera": 0.9503205128205128,
+   "fuente_normales": 0.96875
+  },
+  {
+   "modelo": "swin_t",
+   "estado": "preentrenado",
+   "dim": 768,
+   "hallazgo_rodilla": 0.7526144969347277,
+   "hallazgo_cadera": 0.7842261904761905,
+   "hallazgo_mandibula": 0.47435897435897434,
+   "fuente_cadera": 0.9807692307692308,
+   "fuente_normales": 0.99375
+  },
+  {
+   "modelo": "swin_t",
+   "estado": "ajustado",
+   "dim": 768,
+   "hallazgo_rodilla": 0.8162639740353408,
+   "hallazgo_cadera": 0.9330357142857143,
+   "hallazgo_mandibula": 0.47863247863247865,
+   "fuente_cadera": 0.969551282051282,
+   "fuente_normales": 0.9625
+  },
+  {
+   "modelo": "resnet34_oai",
+   "estado": "preentrenado",
+   "dim": 512,
+   "hallazgo_rodilla": 0.7142985935809593,
+   "hallazgo_cadera": 0.6994047619047619,
+   "hallazgo_mandibula": 0.5085470085470085,
+   "fuente_cadera": 0.9599358974358975,
+   "fuente_normales": 0.953590425531915
+  },
+  {
+   "modelo": "resnet34_oai",
+   "estado": "ajustado",
+   "dim": 512,
+   "hallazgo_rodilla": 0.8768481788676523,
+   "hallazgo_cadera": 0.8973214285714286,
+   "hallazgo_mandibula": 0.4700854700854701,
+   "fuente_cadera": 0.8381410256410255,
+   "fuente_normales": 0.875
+  }
+ ]
 }

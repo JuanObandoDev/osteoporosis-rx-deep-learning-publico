@@ -18,7 +18,7 @@ class Bitacora:
         carpeta = os.path.dirname(ARCHIVO)
         assert not any(f.startswith("~$") for f in os.listdir(carpeta)), "Word tiene abierta una bitacora: cierrala"
         os.makedirs(RESPALDOS, exist_ok=True)
-        shutil.copy(ARCHIVO, os.path.join(RESPALDOS, "Bitacora_OE3_antes_%s_%s.docx" % (etiqueta, time.strftime("%Y%m%d_%H%M"))))
+        shutil.copy(ARCHIVO, os.path.join(RESPALDOS, "%s_antes_%s_%s.docx" % (os.path.basename(ARCHIVO)[:-5], etiqueta, time.strftime("%Y%m%d_%H%M"))))
         self.d = docx.Document(ARCHIVO)
         self.num = sum(1 for p in self.d.paragraphs if re.match(r"Figura \d+\. ", p.text))
         self.estilo_tabla = self.d.tables[0].style
@@ -95,4 +95,4 @@ class Bitacora:
 
     def guardar(self):
         self.d.save(ARCHIVO)
-        print("Bitacora OE3 guardada (%d figuras)" % self.num)
+        print("%s guardada (%d figuras)" % (os.path.basename(ARCHIVO), self.num))

@@ -1,0 +1,236 @@
+{
+ "elegida": {
+  "segmentos": 50,
+  "relleno": "media"
+ },
+ "empatadas": [
+  [
+   50,
+   "media"
+  ],
+  [
+   50,
+   "negro"
+  ]
+ ],
+ "por_combinacion": [
+  {
+   "segmentos": 50,
+   "relleno": "media",
+   "jaccard": 0.7873015873015873,
+   "azar": 0.06694960945282392,
+   "r2": 0.708027649728748,
+   "obtenidos": 44.06666666666666
+  },
+  {
+   "segmentos": 50,
+   "relleno": "negro",
+   "jaccard": 0.7772927689594357,
+   "azar": 0.06694960945282392,
+   "r2": 0.6755776875526401,
+   "obtenidos": 44.06666666666666
+  },
+  {
+   "segmentos": 100,
+   "relleno": "media",
+   "jaccard": 0.6744708994708994,
+   "azar": 0.031372445876266565,
+   "r2": 0.6589915178772459,
+   "obtenidos": 90.8
+  },
+  {
+   "segmentos": 100,
+   "relleno": "negro",
+   "jaccard": 0.6544973544973546,
+   "azar": 0.031372445876266565,
+   "r2": 0.6146914871659627,
+   "obtenidos": 90.8
+  },
+  {
+   "segmentos": 200,
+   "relleno": "media",
+   "jaccard": 0.5641534391534391,
+   "azar": 0.015340730316531678,
+   "r2": 0.6503618462248807,
+   "obtenidos": 183.63333333333333
+  },
+  {
+   "segmentos": 200,
+   "relleno": "negro",
+   "jaccard": 0.49986772486772485,
+   "azar": 0.015340730316531678,
+   "r2": 0.6029051044279704,
+   "obtenidos": 183.63333333333333
+  }
+ ],
+ "por_region": [
+  {
+   "segmentos": 50,
+   "relleno": "media",
+   "region": "cadera",
+   "jaccard": 0.7349206349206349,
+   "azar": 0.06027882315801671,
+   "r2": 0.6975886605945899,
+   "obtenidos": 48.2
+  },
+  {
+   "segmentos": 50,
+   "relleno": "media",
+   "region": "mandibula",
+   "jaccard": 0.7317460317460317,
+   "azar": 0.06945621653808895,
+   "r2": 0.5760195490944193,
+   "obtenidos": 42.5
+  },
+  {
+   "segmentos": 50,
+   "relleno": "media",
+   "region": "rodilla",
+   "jaccard": 0.8952380952380953,
+   "azar": 0.07111378866236612,
+   "r2": 0.8504747394972346,
+   "obtenidos": 41.5
+  },
+  {
+   "segmentos": 50,
+   "relleno": "negro",
+   "region": "cadera",
+   "jaccard": 0.6616402116402116,
+   "azar": 0.06027882315801671,
+   "r2": 0.6665144984075979,
+   "obtenidos": 48.2
+  },
+  {
+   "segmentos": 50,
+   "relleno": "negro",
+   "region": "mandibula",
+   "jaccard": 0.7813492063492063,
+   "azar": 0.06945621653808895,
+   "r2": 0.4892331601526081,
+   "obtenidos": 42.5
+  },
+  {
+   "segmentos": 50,
+   "relleno": "negro",
+   "region": "rodilla",
+   "jaccard": 0.888888888888889,
+   "azar": 0.07111378866236612,
+   "r2": 0.8709854040977143,
+   "obtenidos": 41.5
+  },
+  {
+   "segmentos": 100,
+   "relleno": "media",
+   "region": "cadera",
+   "jaccard": 0.6376984126984127,
+   "azar": 0.03049369490030258,
+   "r2": 0.6529580091676177,
+   "obtenidos": 93.2
+  },
+  {
+   "segmentos": 100,
+   "relleno": "media",
+   "region": "mandibula",
+   "jaccard": 0.6349206349206349,
+   "azar": 0.032123107227817874,
+   "r2": 0.5363416758820944,
+   "obtenidos": 88.7
+  },
+  {
+   "segmentos": 100,
+   "relleno": "media",
+   "region": "rodilla",
+   "jaccard": 0.7507936507936508,
+   "azar": 0.03150053550067923,
+   "r2": 0.7876748685820256,
+   "obtenidos": 90.5
+  },
+  {
+   "segmentos": 100,
+   "relleno": "negro",
+   "region": "cadera",
+   "jaccard": 0.6473544973544973,
+   "azar": 0.03049369490030258,
+   "r2": 0.6155055405384608,
+   "obtenidos": 93.2
+  },
+  {
+   "segmentos": 100,
+   "relleno": "negro",
+   "region": "mandibula",
+   "jaccard": 0.5145502645502645,
+   "azar": 0.032123107227817874,
+   "r2": 0.41950279260163204,
+   "obtenidos": 88.7
+  },
+  {
+   "segmentos": 100,
+   "relleno": "negro",
+   "region": "rodilla",
+   "jaccard": 0.8015873015873016,
+   "azar": 0.03150053550067923,
+   "r2": 0.8090661283577949,
+   "obtenidos": 90.5
+  },
+  {
+   "segmentos": 200,
+   "relleno": "media",
+   "region": "cadera",
+   "jaccard": 0.37777777777777777,
+   "azar": 0.014671584860013045,
+   "r2": 0.6570076986442019,
+   "obtenidos": 191.7
+  },
+  {
+   "segmentos": 200,
+   "relleno": "media",
+   "region": "mandibula",
+   "jaccard": 0.575,
+   "azar": 0.015444943854257473,
+   "r2": 0.5317639596347797,
+   "obtenidos": 182.3
+  },
+  {
+   "segmentos": 200,
+   "relleno": "media",
+   "region": "rodilla",
+   "jaccard": 0.7396825396825396,
+   "azar": 0.015905662235324518,
+   "r2": 0.7623138803956603,
+   "obtenidos": 176.9
+  },
+  {
+   "segmentos": 200,
+   "relleno": "negro",
+   "region": "cadera",
+   "jaccard": 0.3915343915343915,
+   "azar": 0.014671584860013045,
+   "r2": 0.6012235784330999,
+   "obtenidos": 191.7
+  },
+  {
+   "segmentos": 200,
+   "relleno": "negro",
+   "region": "mandibula",
+   "jaccard": 0.36203703703703705,
+   "azar": 0.015444943854257473,
+   "r2": 0.43388510277226483,
+   "obtenidos": 182.3
+  },
+  {
+   "segmentos": 200,
+   "relleno": "negro",
+   "region": "rodilla",
+   "jaccard": 0.7460317460317459,
+   "azar": 0.015905662235324518,
+   "r2": 0.7736066320785465,
+   "obtenidos": 176.9
+  }
+ ],
+ "semillas": [
+  2026,
+  2027,
+  2028
+ ],
+ "muestras": 1000
+}

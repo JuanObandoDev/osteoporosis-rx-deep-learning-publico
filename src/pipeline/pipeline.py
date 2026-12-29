@@ -20,7 +20,8 @@ from pipeline import capa0, preprocesamiento as pre  # noqa: E402
 
 CONFIG = os.path.join(RAIZ, "scripts", "24_pipeline_formado", "pipeline_formado.json")
 CONFIG_CAPA0 = os.path.join(RAIZ, "scripts", "26_capa0", "capa0.json")
-PESOS = os.environ.get("PIPELINE_PESOS", "G:/Mi unidad/tesis_modelos/pipeline")
+# Pesos en la copia local de Drive dentro del repositorio (fuera de git); PIPELINE_PESOS permite apuntar a otra carpeta
+PESOS = os.environ.get("PIPELINE_PESOS", os.path.join(RAIZ, "resultados", "tesis_modelos", "pipeline"))
 ARQ = {"EfficientNet-B3": "efficientnet_b3", "ResNet34-OAI": "resnet34_oai", "Swin-T": "swin_t", "ResNet50": "resnet50",
        "DenseNet121": "densenet121", "VGG19-BN": "vgg19_bn"}
 POSICION = {"Capa 1": "capa1", "Capa 2": "capa2", "Rodilla": "rodilla", "Cadera": "cadera", "Mandíbula": "mandibula"}

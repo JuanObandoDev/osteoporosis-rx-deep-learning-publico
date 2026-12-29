@@ -1,0 +1,236 @@
+{
+ "resumen": {
+  "cadera_hueso": {
+   "n": 15,
+   "media": 0.883,
+   "mediana": 0.887,
+   "min": 0.8097,
+   "max": 0.936
+  },
+  "cadera_articulacion": {
+   "n": 15,
+   "media": 0.86,
+   "mediana": 0.879,
+   "min": 0.7008,
+   "max": 0.9176
+  },
+  "cadera_trocanter": {
+   "n": 15,
+   "media": 0.884,
+   "mediana": 0.891,
+   "min": 0.7863,
+   "max": 0.9293
+  },
+  "rodilla_hueso": {
+   "n": 15,
+   "media": 0.945,
+   "mediana": 0.955,
+   "min": 0.8488,
+   "max": 0.9801
+  },
+  "rodilla_articulacion": {
+   "n": 15,
+   "media": 0.948,
+   "mediana": 0.956,
+   "min": 0.8479,
+   "max": 0.9827
+  }
+ },
+ "detalle": [
+  {
+   "codigo2": "C901",
+   "codigo": "C008",
+   "hueso": 0.8911,
+   "articulacion": 0.8639,
+   "trocanter": 0.8925
+  },
+  {
+   "codigo2": "C902",
+   "codigo": "C021",
+   "hueso": 0.8822,
+   "articulacion": 0.8605,
+   "trocanter": 0.9077
+  },
+  {
+   "codigo2": "C903",
+   "codigo": "C033",
+   "hueso": 0.9297,
+   "articulacion": 0.879,
+   "trocanter": 0.9031
+  },
+  {
+   "codigo2": "C904",
+   "codigo": "C052",
+   "hueso": 0.9156,
+   "articulacion": 0.9164,
+   "trocanter": 0.9159
+  },
+  {
+   "codigo2": "C905",
+   "codigo": "C042",
+   "hueso": 0.8853,
+   "articulacion": 0.7229,
+   "trocanter": 0.8536
+  },
+  {
+   "codigo2": "C906",
+   "codigo": "C007",
+   "hueso": 0.8097,
+   "articulacion": 0.8972,
+   "trocanter": 0.8506
+  },
+  {
+   "codigo2": "C907",
+   "codigo": "C015",
+   "hueso": 0.829,
+   "articulacion": 0.7008,
+   "trocanter": 0.7863
+  },
+  {
+   "codigo2": "C908",
+   "codigo": "C039",
+   "hueso": 0.87,
+   "articulacion": 0.9012,
+   "trocanter": 0.905
+  },
+  {
+   "codigo2": "C909",
+   "codigo": "C040",
+   "hueso": 0.8563,
+   "articulacion": 0.8329,
+   "trocanter": 0.8906
+  },
+  {
+   "codigo2": "C910",
+   "codigo": "C036",
+   "hueso": 0.9106,
+   "articulacion": 0.8721,
+   "trocanter": 0.8803
+  },
+  {
+   "codigo2": "C911",
+   "codigo": "C027",
+   "hueso": 0.8587,
+   "articulacion": 0.8599,
+   "trocanter": 0.8802
+  },
+  {
+   "codigo2": "C912",
+   "codigo": "C037",
+   "hueso": 0.896,
+   "articulacion": 0.8787,
+   "trocanter": 0.8601
+  },
+  {
+   "codigo2": "C913",
+   "codigo": "C045",
+   "hueso": 0.8867,
+   "articulacion": 0.8918,
+   "trocanter": 0.9121
+  },
+  {
+   "codigo2": "C914",
+   "codigo": "C032",
+   "hueso": 0.936,
+   "articulacion": 0.904,
+   "trocanter": 0.9293
+  },
+  {
+   "codigo2": "C915",
+   "codigo": "C038",
+   "hueso": 0.8943,
+   "articulacion": 0.9176,
+   "trocanter": 0.8907
+  },
+  {
+   "codigo2": "R901",
+   "codigo": "R226",
+   "hueso": 0.9554,
+   "articulacion": 0.9557
+  },
+  {
+   "codigo2": "R902",
+   "codigo": "R123",
+   "hueso": 0.9801,
+   "articulacion": 0.9754
+  },
+  {
+   "codigo2": "R903",
+   "codigo": "R002",
+   "hueso": 0.9396,
+   "articulacion": 0.9563
+  },
+  {
+   "codigo2": "R904",
+   "codigo": "R315",
+   "hueso": 0.9709,
+   "articulacion": 0.9677
+  },
+  {
+   "codigo2": "R905",
+   "codigo": "R042",
+   "hueso": 0.8488,
+   "articulacion": 0.9493
+  },
+  {
+   "codigo2": "R906",
+   "codigo": "R057",
+   "hueso": 0.9757,
+   "articulacion": 0.958
+  },
+  {
+   "codigo2": "R907",
+   "codigo": "R148",
+   "hueso": 0.9619,
+   "articulacion": 0.9827
+  },
+  {
+   "codigo2": "R908",
+   "codigo": "R051",
+   "hueso": 0.9361,
+   "articulacion": 0.9478
+  },
+  {
+   "codigo2": "R909",
+   "codigo": "R231",
+   "hueso": 0.9716,
+   "articulacion": 0.9672
+  },
+  {
+   "codigo2": "R910",
+   "codigo": "R006",
+   "hueso": 0.9026,
+   "articulacion": 0.8479
+  },
+  {
+   "codigo2": "R911",
+   "codigo": "R252",
+   "hueso": 0.9397,
+   "articulacion": 0.9535
+  },
+  {
+   "codigo2": "R912",
+   "codigo": "R161",
+   "hueso": 0.9365,
+   "articulacion": 0.9228
+  },
+  {
+   "codigo2": "R913",
+   "codigo": "R108",
+   "hueso": 0.9396,
+   "articulacion": 0.916
+  },
+  {
+   "codigo2": "R914",
+   "codigo": "R204",
+   "hueso": 0.9565,
+   "articulacion": 0.9716
+  },
+  {
+   "codigo2": "R915",
+   "codigo": "R129",
+   "hueso": 0.9661,
+   "articulacion": 0.954
+  }
+ ]
+}

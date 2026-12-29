@@ -1,0 +1,98 @@
+{
+ "lime": {
+  "segmentos": 50,
+  "relleno": "media"
+ },
+ "semilla_lime": 2026,
+ "regiones": {
+  "rodilla": {
+   "radiografias": 332,
+   "por_particion": {
+    "prueba": 182,
+    "prueba_externa": 150
+   },
+   "rejilla": [
+    16,
+    16
+   ],
+   "mapas_vacios": {
+    "gradcam": 12,
+    "gradcam_pp": 7,
+    "lime": 0
+   },
+   "dif_max_probabilidad_oe3": 0.004075172672454386,
+   "dif_mediana_probabilidad_oe3": 9.814106031902359e-06,
+   "cruzan_umbral_fp32_oe3": 0,
+   "vacios_gradcam": {
+    "con_hallazgo": 0,
+    "p_max": 1.937415361093952e-06
+   },
+   "gradcam_pp_den_no_positivo_mediana": 0.0,
+   "lime_r2_mediana": 0.8310707186095462,
+   "lime_r2_p25_p75": [
+    0.783692655708804,
+    0.8696357241061476
+   ],
+   "lime_segmentos_mediana": 42.0
+  },
+  "cadera": {
+   "radiografias": 54,
+   "por_particion": {
+    "prueba": 54
+   },
+   "rejilla": [
+    16,
+    16
+   ],
+   "mapas_vacios": {
+    "gradcam": 0,
+    "gradcam_pp": 0,
+    "lime": 0
+   },
+   "dif_max_probabilidad_oe3": 0.08190108863563139,
+   "dif_mediana_probabilidad_oe3": 0.00018536585785799357,
+   "cruzan_umbral_fp32_oe3": 2,
+   "vacios_gradcam": {
+    "con_hallazgo": 0,
+    "p_max": null
+   },
+   "gradcam_pp_den_no_positivo_mediana": 0.0,
+   "lime_r2_mediana": 0.7108246627318006,
+   "lime_r2_p25_p75": [
+    0.6545624227435641,
+    0.7604445625170838
+   ],
+   "lime_segmentos_mediana": 48.0
+  },
+  "mandibula": {
+   "radiografias": 235,
+   "por_particion": {
+    "prueba": 123,
+    "prueba_externa": 112
+   },
+   "rejilla": [
+    16,
+    16
+   ],
+   "mapas_vacios": {
+    "gradcam": 0,
+    "gradcam_pp": 0,
+    "lime": 0
+   },
+   "dif_max_probabilidad_oe3": 0.0681715275162802,
+   "dif_mediana_probabilidad_oe3": 4.1017201901416556e-05,
+   "cruzan_umbral_fp32_oe3": 2,
+   "vacios_gradcam": {
+    "con_hallazgo": 0,
+    "p_max": null
+   },
+   "gradcam_pp_den_no_positivo_mediana": 0.0,
+   "lime_r2_mediana": 0.6339252916642428,
+   "lime_r2_p25_p75": [
+    0.5741848952497903,
+    0.6906582323850377
+   ],
+   "lime_segmentos_mediana": 40.0
+  }
+ }
+}

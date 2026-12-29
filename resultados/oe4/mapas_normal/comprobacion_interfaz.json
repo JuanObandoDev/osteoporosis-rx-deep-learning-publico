@@ -1,0 +1,31 @@
+{
+ "diferencia_relativa_maxima": {
+  "rodilla": {
+   "gradcam": 4.885723193186592e-08,
+   "lime": 0.0,
+   "gradcam_pp_normal": 0.0,
+   "gradcam_normal": 0.0,
+   "lime_segmentos": true,
+   "gradcam_pp": 3.526400158888475e-08
+  },
+  "cadera": {
+   "gradcam": 4.77481161316475e-08,
+   "lime": 0.0,
+   "gradcam_pp_normal": 0.0,
+   "gradcam_normal": 0.0,
+   "lime_segmentos": true,
+   "gradcam_pp": 4.359066666924707e-08
+  },
+  "mandibula": {
+   "gradcam": 5.0378776424192405e-08,
+   "lime": 0.0,
+   "gradcam_pp_normal": 0.0,
+   "gradcam_normal": 0.0,
+   "lime_segmentos": true,
+   "gradcam_pp": 4.493506701978718e-08,
+   "entrada_igual": true
+  }
+ },
+ "radiografias_por_region": 10,
+ "lime_por_region": 3
+}

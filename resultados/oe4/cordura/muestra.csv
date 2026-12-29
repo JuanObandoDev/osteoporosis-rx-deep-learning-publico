@@ -1,0 +1,91 @@
+region,hallazgo,dataset,grupo_particion,path,ruta_armonizada,lime
+rodilla,0,zenodo_rodilla,zenodo_rodilla|295,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 16.png,rodilla/zenodo_rodilla/4b9884483270e325.png,1
+rodilla,0,zenodo_rodilla,zenodo_rodilla|469,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 779.jpg,rodilla/zenodo_rodilla/c389c3947dbaa04b.png,1
+rodilla,0,zenodo_rodilla,zenodo_rodilla|2907,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 599_aug_0.jpeg,rodilla/zenodo_rodilla/6bc4ced8e93cf95e.png,1
+rodilla,0,zenodo_rodilla,zenodo_rodilla|500,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 327_aug_0.jpeg,rodilla/zenodo_rodilla/acaa7062cc2b5ce2.png,1
+rodilla,0,zenodo_rodilla,zenodo_rodilla|525,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 344.png,rodilla/zenodo_rodilla/09346986e164dddb.png,1
+rodilla,0,zenodo_rodilla,zenodo_rodilla|2915,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/val/Normal/Normal 607_aug_0.jpeg,rodilla/zenodo_rodilla/ec96c37cde336d90.png,0
+rodilla,0,zenodo_rodilla,zenodo_rodilla|214,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 114_aug_0.jpeg,rodilla/zenodo_rodilla/591e48b4f22f8816.png,0
+rodilla,0,zenodo_rodilla,zenodo_rodilla|2983,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 351.jpg,rodilla/zenodo_rodilla/a23c680113ac2439.png,0
+rodilla,0,zenodo_rodilla,zenodo_rodilla|586,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 375_aug_0.jpeg,rodilla/zenodo_rodilla/52b022a9fcb6d076.png,0
+rodilla,0,zenodo_rodilla,zenodo_rodilla|51,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/N16_aug_4.jpeg,rodilla/zenodo_rodilla/cbc3f45107eb19f6.png,0
+rodilla,0,zenodo_rodilla,zenodo_rodilla|398,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 230_aug_0.jpeg,rodilla/zenodo_rodilla/7c91ced5c9d8e8fa.png,0
+rodilla,0,zenodo_rodilla,zenodo_rodilla|2582,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Normal/Normal 735_aug_0.jpeg,rodilla/zenodo_rodilla/6a02c6a9af486988.png,0
+rodilla,0,zenodo_rodilla,zenodo_rodilla|423,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 256_aug_0.jpeg,rodilla/zenodo_rodilla/906df3c1f2a2be2e.png,0
+rodilla,0,zenodo_rodilla,zenodo_rodilla|738,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 498_aug_0.jpeg,rodilla/zenodo_rodilla/d9eff17d8be7a9a2.png,0
+rodilla,0,zenodo_rodilla,zenodo_rodilla|187,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Normal/Normal 102.jpg,rodilla/zenodo_rodilla/5fa31ec0cf17f0be.png,0
+rodilla,1,zenodo_rodilla,zenodo_rodilla|2147,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 226_aug_0.jpeg,rodilla/zenodo_rodilla/8e46aa3c9ee41b7d.png,1
+rodilla,1,zenodo_rodilla,zenodo_rodilla|2214,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 28_aug_0.jpeg,rodilla/zenodo_rodilla/d580dbef002ad72d.png,1
+rodilla,1,zenodo_rodilla,zenodo_rodilla|2774,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 744_aug_0.jpeg,rodilla/zenodo_rodilla/82575a0f4bc9e4e9.png,1
+rodilla,1,zenodo_rodilla,zenodo_rodilla|1291,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 174_aug_0.jpeg,rodilla/zenodo_rodilla/d43669985973cc61.png,1
+rodilla,1,zenodo_rodilla,zenodo_rodilla|1356,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/OP63_aug_0.jpeg,rodilla/zenodo_rodilla/ab3a303584276849.png,1
+rodilla,1,zenodo_rodilla,zenodo_rodilla|1980,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 114.JPEG,rodilla/zenodo_rodilla/98cbfb7a43d42b94.png,0
+rodilla,1,zenodo_rodilla,zenodo_rodilla|2186,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 261_aug_0.jpeg,rodilla/zenodo_rodilla/a2bdef4b8c5f1ebb.png,0
+rodilla,1,zenodo_rodilla,zenodo_rodilla|2462,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 523_aug_0.jpeg,rodilla/zenodo_rodilla/c1a6e06debbb4fbf.png,0
+rodilla,1,zenodo_rodilla,zenodo_rodilla|1859,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/OS38_aug_1.jpeg,rodilla/zenodo_rodilla/072c59c6bae19aad.png,0
+rodilla,1,zenodo_rodilla,zenodo_rodilla|2079,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 735_aug_0.jpeg,rodilla/zenodo_rodilla/f5af2b169e5a8706.png,0
+rodilla,1,zenodo_rodilla,zenodo_rodilla|2078,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/test/Osteoporosis/Osteoporosis 735.jpg,rodilla/zenodo_rodilla/071e20c449181996.png,0
+rodilla,1,zenodo_rodilla,zenodo_rodilla|2088,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 178_aug_0.jpeg,rodilla/zenodo_rodilla/f32a2d2134087c2c.png,0
+rodilla,1,zenodo_rodilla,zenodo_rodilla|1626,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 4_aug_2.jpeg,rodilla/zenodo_rodilla/19ce4429cb5d5f31.png,0
+rodilla,1,zenodo_rodilla,zenodo_rodilla|1350,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteopenia/Osteopenia 191_aug_1.jpeg,rodilla/zenodo_rodilla/de284aeccd6e39e6.png,0
+rodilla,1,zenodo_rodilla,zenodo_rodilla|2063,knee_dataset/Knee_Osteoporosis_Dataset/Knee Osteoporosis Classification/train/Osteoporosis/Osteoporosis 164_aug_0.jpeg,rodilla/zenodo_rodilla/45774a4cccd11e2c.png,0
+cadera,0,fracatlas_cadera,fracatlas_cadera|52,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000546.jpg,cadera/fracatlas_cadera/333e64e72db2bd37.png,1
+cadera,0,pelvixnet_cadera,pelvixnet_cadera|76,ds_pelvixnet/pxr-150/images_all/normal538.png,cadera/pelvixnet_cadera/a321ce8ae7218b94.png,1
+cadera,0,pelvixnet_cadera,pelvixnet_cadera|51,ds_pelvixnet/pxr-150/images_all/normal115.png,cadera/pelvixnet_cadera/60e45873813df133.png,1
+cadera,0,pelvixnet_cadera,pelvixnet_cadera|65,ds_pelvixnet/pxr-150/images_all/normal323.png,cadera/pelvixnet_cadera/c1d00d05b3a78fb4.png,1
+cadera,0,fracatlas_cadera,fracatlas_cadera|165,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0001623.jpg,cadera/fracatlas_cadera/e38c16fee452b3b2.png,1
+cadera,0,pelvixnet_cadera,pelvixnet_cadera|87,ds_pelvixnet/pxr-150/images_all/normal748.png,cadera/pelvixnet_cadera/8650bb9a806d573e.png,0
+cadera,0,fracatlas_cadera,fracatlas_cadera|296,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003363.jpg,cadera/fracatlas_cadera/1d0e9e76f22fe081.png,0
+cadera,0,fracatlas_cadera,fracatlas_cadera|154,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0002071.jpg,cadera/fracatlas_cadera/d5fe02b2222e89b7.png,0
+cadera,0,fracatlas_cadera,fracatlas_cadera|29,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000680.jpg,cadera/fracatlas_cadera/2693d92d79612282.png,0
+cadera,0,fracatlas_cadera,fracatlas_cadera|2,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000098.jpg,cadera/fracatlas_cadera/a0fccc8217d1e2a1.png,0
+cadera,0,fracatlas_cadera,fracatlas_cadera|288,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0003128.jpg,cadera/fracatlas_cadera/c6be9deca1b8efc8.png,0
+cadera,0,pelvixnet_cadera,pelvixnet_cadera|78,ds_pelvixnet/pxr-150/images_all/normal568.png,cadera/pelvixnet_cadera/999d003fd685a484.png,0
+cadera,0,fracatlas_cadera,fracatlas_cadera|39,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000462.jpg,cadera/fracatlas_cadera/230448b8fcda13dd.png,0
+cadera,0,pelvixnet_cadera,pelvixnet_cadera|55,ds_pelvixnet/pxr-150/images_all/normal176.png,cadera/pelvixnet_cadera/8c513be4de29bfd7.png,0
+cadera,0,fracatlas_cadera,fracatlas_cadera|26,ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000894.jpg,cadera/fracatlas_cadera/03e811b7494d3615.png,0
+cadera,1,pelvixnet_cadera,pelvixnet_cadera|105,ds_pelvixnet/pxr-150/images_all/pelvicfx1601.png,cadera/pelvixnet_cadera/fb4d1d5ae36ecaa6.png,1
+cadera,1,pelvixnet_cadera,pelvixnet_cadera|141,ds_pelvixnet/pxr-150/images_all/pelvicfx444.png,cadera/pelvixnet_cadera/2eca8d1a79229e9a.png,1
+cadera,1,pelvixnet_cadera,pelvixnet_cadera|23,ds_pelvixnet/pxr-150/images_all/hipfx333.png,cadera/pelvixnet_cadera/1ba53d41068a48ad.png,1
+cadera,1,pelvixnet_cadera,pelvixnet_cadera|123,ds_pelvixnet/pxr-150/images_all/pelvicfx2656.png,cadera/pelvixnet_cadera/7bce34ab72456026.png,1
+cadera,1,pelvixnet_cadera,pelvixnet_cadera|116,ds_pelvixnet/pxr-150/images_all/pelvicfx2250.png,cadera/pelvixnet_cadera/40df0f5ebc3f0027.png,1
+cadera,1,pelvixnet_cadera,pelvixnet_cadera|37,ds_pelvixnet/pxr-150/images_all/hipfx463.png,cadera/pelvixnet_cadera/2399b61c27bc9e45.png,0
+cadera,1,pelvixnet_cadera,pelvixnet_cadera|135,ds_pelvixnet/pxr-150/images_all/pelvicfx3335.png,cadera/pelvixnet_cadera/6a02c0ad8f732070.png,0
+cadera,1,pelvixnet_cadera,pelvixnet_cadera|22,ds_pelvixnet/pxr-150/images_all/hipfx288.png,cadera/pelvixnet_cadera/8f9e3709c7507a81.png,0
+cadera,1,fracatlas_cadera,fracatlas_cadera|245,ds_fracatlas/FracAtlas/images/Fractured/IMG0002339.jpg,cadera/fracatlas_cadera/854dc83f63ccd187.png,0
+cadera,1,pelvixnet_cadera,pelvixnet_cadera|0,ds_pelvixnet/pxr-150/images_all/hipfx12.png,cadera/pelvixnet_cadera/3e0daf858540045e.png,0
+cadera,1,fracatlas_cadera,fracatlas_cadera|246,ds_fracatlas/FracAtlas/images/Fractured/IMG0002341.jpg,cadera/fracatlas_cadera/df26e0a855cac804.png,0
+cadera,1,pelvixnet_cadera,pelvixnet_cadera|42,ds_pelvixnet/pxr-150/images_all/hipfx491.png,cadera/pelvixnet_cadera/95c3a640d551ca45.png,0
+cadera,1,pelvixnet_cadera,pelvixnet_cadera|9,ds_pelvixnet/pxr-150/images_all/hipfx17.png,cadera/pelvixnet_cadera/8c63430c0ea039ce.png,0
+cadera,1,pelvixnet_cadera,pelvixnet_cadera|27,ds_pelvixnet/pxr-150/images_all/hipfx373.png,cadera/pelvixnet_cadera/3365b6896102ba63.png,0
+cadera,1,pelvixnet_cadera,pelvixnet_cadera|143,ds_pelvixnet/pxr-150/images_all/pelvicfx70.png,cadera/pelvixnet_cadera/a7225a659614091f.png,0
+mandibula,0,cluj_mandibula,cluj_mandibula|333,train/images/1336.jpg,mandibula/cluj_mandibula/63f4e6792e22e382.png,1
+mandibula,0,cluj_mandibula,cluj_mandibula|354,train/images/1357.jpg,mandibula/cluj_mandibula/2a9df88f22d36678.png,1
+mandibula,0,cluj_mandibula,cluj_mandibula|662,train/images/283.jpg,mandibula/cluj_mandibula/e2c2ca512548beda.png,1
+mandibula,0,cluj_mandibula,cluj_mandibula|913,train/images/536.jpg,mandibula/cluj_mandibula/0b6d2b12f63c1717.png,1
+mandibula,0,cluj_mandibula,cluj_mandibula|1133,train/images/757.jpg,mandibula/cluj_mandibula/fb5adee76048e675.png,1
+mandibula,0,cluj_mandibula,cluj_mandibula|160,train/images/1162.jpg,mandibula/cluj_mandibula/1fd5cd21cd939137.png,0
+mandibula,0,cluj_mandibula,cluj_mandibula|596,train/images/216.jpg,mandibula/cluj_mandibula/b56beef590f43c9c.png,0
+mandibula,0,cluj_mandibula,cluj_mandibula|1617,test/images/v9.jpg,mandibula/cluj_mandibula/3369aba2b2bdacaa.png,0
+mandibula,0,cluj_mandibula,cluj_mandibula|827,train/images/449.jpg,mandibula/cluj_mandibula/078a12a17fc1e517.png,0
+mandibula,0,cluj_mandibula,cluj_mandibula|1344,train/images/969.jpg,mandibula/cluj_mandibula/ba79756d0ec8167b.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|1234,train/images/859.jpg,mandibula/cluj_mandibula/5a086a6c21315238.png,1
+mandibula,1,cluj_mandibula,cluj_mandibula|1472,valid/images/490.jpg,mandibula/cluj_mandibula/6cf434e9fdc887a2.png,1
+mandibula,1,cluj_mandibula,cluj_mandibula|1536,test/images/v16.jpg,mandibula/cluj_mandibula/7e6493fc122a3466.png,1
+mandibula,1,cluj_mandibula,cluj_mandibula|453,train/images/1465.jpg,mandibula/cluj_mandibula/1e1a5cbcd06fd6b6.png,1
+mandibula,1,cluj_mandibula,cluj_mandibula|1477,valid/images/530.jpg,mandibula/cluj_mandibula/28f7d6be62289f99.png,1
+mandibula,1,cluj_mandibula,cluj_mandibula|562,train/images/181.jpg,mandibula/cluj_mandibula/a7d75dfb8d9f6813.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|899,train/images/522.jpg,mandibula/cluj_mandibula/9af484fe22254b87.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|882,train/images/33.jpg,mandibula/cluj_mandibula/d71624b61aa9260a.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|150,train/images/1152.jpg,mandibula/cluj_mandibula/394c718f78afed35.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|845,train/images/1061.jpg,mandibula/cluj_mandibula/7ab25cbd80f885f6.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|758,train/images/38.jpg,mandibula/cluj_mandibula/1367aebd6d9876a1.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|1120,train/images/744.jpg,mandibula/cluj_mandibula/5f6a362a534f3b07.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|936,train/images/243.jpg,mandibula/cluj_mandibula/8b63344b7d794d4c.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|297,train/images/13.jpg,mandibula/cluj_mandibula/07fe77f1c0edfb25.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|470,train/images/1483.jpg,mandibula/cluj_mandibula/210de314ab72d013.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|317,train/images/132.jpg,mandibula/cluj_mandibula/57af2106076479b8.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|1196,train/images/821.jpg,mandibula/cluj_mandibula/39be87e9e26e577c.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|408,train/images/142.jpg,mandibula/cluj_mandibula/e5932de657b3ad76.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|979,train/images/602.jpg,mandibula/cluj_mandibula/dc78871072517f70.png,0
+mandibula,1,cluj_mandibula,cluj_mandibula|465,train/images/1477.jpg,mandibula/cluj_mandibula/702498e2e18f85ce.png,0

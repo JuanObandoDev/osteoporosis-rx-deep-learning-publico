@@ -1,0 +1,379 @@
+{
+ "version": 1,
+ "fecha": "2026-12-26",
+ "modelos": {
+  "rodilla": {
+   "arquitectura": "Swin-T",
+   "semilla": 44
+  },
+  "cadera": {
+   "arquitectura": "EfficientNet-B3",
+   "semilla": 43
+  },
+  "mandibula": {
+   "arquitectura": "EfficientNet-B3",
+   "semilla": 43
+  }
+ },
+ "configuracion": "scripts/24_pipeline_formado/pipeline_formado.json",
+ "datos": {
+  "corpus": "v3",
+  "particiones": [
+   "prueba",
+   "prueba_externa"
+  ],
+  "grupo_remuestreo": "grupo_particion",
+  "clases_lesion_cluj": {
+   "5": "reabsorcion osea",
+   "7": "periodontitis apical"
+  }
+ },
+ "mapas": {
+  "clase": "hallazgo",
+  "salida": "logit_hallazgo - logit_normal",
+  "solo_positivo": true,
+  "normalizacion": "suma 1 sin relleno",
+  "mapa_vacio_en_localizacion": 0
+ },
+ "tecnicas": {
+  "principal": "gradcam",
+  "complementarias": [
+   "gradcam_pp",
+   "lime"
+  ]
+ },
+ "lime": {
+  "muestras": 1000,
+  "segmentacion": "slic",
+  "semilla": 2026,
+  "seleccion": {
+   "particion": "validacion",
+   "segmentos": [
+    50,
+    100,
+    200
+   ],
+   "relleno": [
+    "media",
+    "negro"
+   ],
+   "radiografias_por_region": 10,
+   "semillas": 3,
+   "criterio": "jaccard",
+   "empate": 0.02,
+   "desempate": "r2"
+  }
+ },
+ "cordura": {
+  "metodo": "aleatorizacion en cascada",
+  "semillas": 3,
+  "radiografias_por_region": 30,
+  "radiografias_por_region_lime": 10,
+  "metricas": [
+   "spearman",
+   "ssim"
+  ],
+  "limite_spearman_abs": 0.5
+ },
+ "principal": {
+  "particion": "prueba",
+  "tecnica": "gradcam",
+  "clase": "con_hallazgo",
+  "medida": "proporcion_activacion_en_zona",
+  "regiones": {
+   "rodilla": {
+    "zona": "articulacion",
+    "n": 107
+   },
+   "cadera": {
+    "zona": "articulacion",
+    "n": 20
+   },
+   "mandibula": {
+    "zona": "lesion_anotada",
+    "n": 112
+   }
+  },
+  "ic_decision": 0.9833333333333333,
+  "correccion": "bonferroni",
+  "criterios": {
+   "enriquecimiento_ic_inferior_mayor_que": 1,
+   "diferencia_mapa_intercambiado_ic_inferior_mayor_que": 0
+  }
+ },
+ "fidelidad": {
+  "fraccion_tapada": 0.1,
+  "relleno": "media",
+  "zonas_al_azar": 10
+ },
+ "estabilidad_lime": {
+  "semillas": 5,
+  "radiografias_por_region": 30,
+  "segmentos_principales": 5
+ },
+ "zonas": {
+  "regiones": [
+   "cadera",
+   "rodilla"
+  ],
+  "n": 386,
+  "doble_marcado": 30,
+  "revision_investigador": {
+   "rodilla": 15,
+   "cadera": 15,
+   "semilla": 2026,
+   "escala": [
+    "bien",
+    "ajustar",
+    "mal"
+   ],
+   "maximo_mal_por_region": 2
+  }
+ },
+ "plausibilidad": {
+  "radiografias_por_region": 30,
+  "escala": [
+   1,
+   5
+  ],
+  "semilla": 2026,
+  "estado": "pendiente de especialistas"
+ },
+ "remuestreo": {
+  "replicas": 2000,
+  "semilla": 2026,
+  "metodo": "percentiles"
+ },
+ "enmiendas": [
+  {
+   "numero": 1,
+   "fecha": "2026-12-26",
+   "momento": "antes de marcar las zonas y de generar los mapas",
+   "zona_trocanterica_cadera": {
+    "uso": "analisis de sensibilidad: articulacion + region trocanterica",
+    "cambia_principal": false
+   },
+   "muestra_revision_por_fuente": {
+    "zenodo_rodilla": 8,
+    "mendeley_rodilla": 7,
+    "fracatlas_cadera": 8,
+    "pelvixnet_cadera": 7
+   }
+  },
+  {
+   "numero": 2,
+   "fecha": "2026-12-26",
+   "momento": "antes de elegir los parametros de LIME y de generar los mapas",
+   "lime": {
+    "muestra_validacion": {
+     "normal": 5,
+     "con_hallazgo": 5,
+     "semilla": 2026,
+     "una_por": "grupo_particion"
+    },
+    "salida": "logit_hallazgo - logit_normal",
+    "relleno_cuadrado": "no se segmenta ni se perturba",
+    "slic": {
+     "canales": 3,
+     "compactness": 10,
+     "sigma": 1
+    },
+    "jaccard": {
+     "segmentos_principales": 5,
+     "solo_positivos": true,
+     "promedio": [
+      "pares de semillas",
+      "radiografias",
+      "regiones"
+     ]
+    },
+    "reportar": [
+     "jaccard_por_azar",
+     "segmentos_obtenidos"
+    ]
+   }
+  },
+  {
+   "numero": 3,
+   "fecha": "2026-12-28",
+   "momento": "despues de generar los mapas de prueba, sin haberlos visto ni medido, y antes de las pruebas de cordura",
+   "cordura": {
+    "muestra": {
+     "rodilla": {
+      "normal": 15,
+      "con_hallazgo": 15
+     },
+     "cadera": {
+      "normal": 15,
+      "con_hallazgo": 15
+     },
+     "mandibula": {
+      "normal": 10,
+      "con_hallazgo": 20
+     },
+     "lime_por_clase": 5,
+     "semilla": 2026,
+     "una_por": "grupo_particion"
+    },
+    "pesos_al_azar": "inicializacion nueva de la arquitectura",
+    "semillas": [
+     2026,
+     2027,
+     2028
+    ],
+    "etapas": {
+     "swin_t": [
+      [
+       "cabeza"
+      ],
+      [
+       "norm",
+       "features.7"
+      ],
+      [
+       "features.6",
+       "features.5"
+      ],
+      [
+       "features.4",
+       "features.3"
+      ],
+      [
+       "features.2",
+       "features.1"
+      ],
+      [
+       "features.0"
+      ]
+     ],
+     "efficientnet_b3": [
+      [
+       "cabeza"
+      ],
+      [
+       "features.8",
+       "features.7"
+      ],
+      [
+       "features.6",
+       "features.5"
+      ],
+      [
+       "features.4",
+       "features.3"
+      ],
+      [
+       "features.2",
+       "features.1"
+      ],
+      [
+       "features.0"
+      ]
+     ]
+    },
+    "comparacion": "mapa positivo sin relleno negro",
+    "agregacion": "media de |spearman| entre semillas por radiografia; mediana entre radiografias",
+    "max_sin_comparar": 0.2,
+    "lime_bits": {
+     "swin_t": 16,
+     "efficientnet_b3": 32
+    }
+   }
+  },
+  {
+   "numero": 4,
+   "fecha": "2026-12-28",
+   "momento": "antes de medir la estabilidad de LIME y el acuerdo entre tecnicas",
+   "estabilidad_lime": {
+    "muestra": "la de las pruebas de cordura (enmienda 3)",
+    "semillas": [
+     2026,
+     2027,
+     2028,
+     2029,
+     2030
+    ],
+    "segmentos_principales": 5,
+    "solo_positivos": true
+   },
+   "acuerdo": {
+    "radiografias": "todas las de prueba, interna y externa por separado",
+    "medida": "spearman entre mapas positivos sin relleno",
+    "referencia": "mapa de la otra tecnica en otra radiografia de la misma region y particion, de otro grupo, semilla 2026",
+    "vacios": "se cuentan y no se comparan"
+   },
+   "decision": "descriptivo, sin umbral"
+  },
+  {
+   "numero": 5,
+   "fecha": "2026-12-29",
+   "momento": "antes de medir la localizacion; solo se habian visto tres mapas de prueba (ejemplos de la actividad 3)",
+   "localizacion": {
+    "espacio": "contenido de la imagen de 512, sin relleno negro",
+    "mapa_intercambiado": "media sobre todas las demas radiografias del mismo analisis, de otro grupo; fija en el remuestreo",
+    "enriquecimiento": "media de los cocientes por radiografia",
+    "sensibilidad": [
+     "mediana",
+     "activacion media / area media"
+    ],
+    "punto_maximo": {
+     "tolerancia_celdas": 1,
+     "referencia": "proporcion de la imagen que daria acierto",
+     "lime": "punto del segmento principal mas cercano a su centro"
+    },
+    "secundarios": "IC95, sin decision; gradcam_pp y lime en las tres regiones; zonas anatomicas aqui, por fuente en la actividad 6"
+   }
+  },
+  {
+   "numero": 6,
+   "fecha": "2026-12-29",
+   "momento": "antes de medir atajos y fidelidad; ya se conocia el calor fuera del hueso en radiografias con hallazgo, sin separar por fuente",
+   "atajos": {
+    "comparacion": "entre fuentes dentro de cada clase",
+    "medidas": [
+     "proporcion de activacion",
+     "enriquecimiento"
+    ],
+    "vacios": "se cuentan y no entran"
+   },
+   "fidelidad": {
+    "zona": "10 % de pixeles del contenido con mas activacion positiva",
+    "salida": "logit_hallazgo - logit_normal, 32 bits",
+    "azar": "misma forma reflejada y desplazada",
+    "repeticiones": 10,
+    "semilla": 2026,
+    "control": {
+     "candidatas": 300,
+     "iguala": "cambio medio de intensidad",
+     "tolerancia": 0.1
+    },
+    "lectura": "fiel si el limite inferior del IC95 de la diferencia media es mayor de 0 en las dos referencias"
+   },
+   "exploratorio": "AUC tapando todo lo de fuera del hueso o todo el hueso, en rodilla y cadera",
+   "decision": "descriptivo, IC95"
+  },
+  {
+   "numero": 7,
+   "fecha": "2026-12-29",
+   "momento": "antes de generar o medir mapas de la clase normal",
+   "mapas_normal": {
+    "salida": "logit_normal - logit_hallazgo",
+    "cordura": {
+     "muestra": "la de la enmienda 3",
+     "etapas": [
+      1,
+      6
+     ],
+     "minimo_radiografias": 5,
+     "vacios_originales": "no entran, se cuentan"
+    },
+    "fidelidad": {
+     "radiografias": "clasificadas como normales en el OE3, internas y externas",
+     "lectura": "mediana de la diferencia, IC95"
+    },
+    "estabilidad_lime": "5 segmentos principales a favor de normal, semillas 2026 a 2030",
+    "consecuencia": "sin cordura no se muestra en la interfaz"
+   }
+  }
+ ]
+}

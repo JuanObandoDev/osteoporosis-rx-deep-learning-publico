@@ -13,8 +13,8 @@ explicable (XAI).
 |---|---|---|---|
 | OE1 | Caracterizar las limitaciones de la interpretación clínica de radiografías óseas | Comprensión del negocio | Completo |
 | OE2 | Componer un conjunto de modelos de aprendizaje profundo con armonización de datos | Comprensión de datos, preparación y modelado | Completo |
-| OE3 | Validar los modelos con métricas generales y para datos desbalanceados y contrastarlos con especialistas | Evaluación | Planificado ([actividades](documentos/oe3/actividades_OE3.md)) |
-| OE4 | Analizar la interpretabilidad (XAI) y la coherencia clínica de las regiones de atención | Despliegue | Pendiente |
+| OE3 | Validar los modelos con métricas generales y para datos desbalanceados y contrastarlos con especialistas | Evaluación | En curso: faltan las actividades 9 y 10 ([actividades](documentos/oe3/actividades_OE3.md)) |
+| OE4 | Analizar la interpretabilidad (XAI) y la coherencia clínica de las regiones de atención | Despliegue | En curso: falta la actividad 7, con especialistas ([actividades](documentos/oe4/actividades_OE4.md)) |
 
 ## Estructura del repositorio
 

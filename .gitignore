@@ -29,3 +29,26 @@ documentos/prompt_sesion_*.md
 video/
 # Presentacion, guion y grabaciones del video final (no van a GitHub)
 documentos/presentacion/
+
+# Copia local de Drive (pesos, corpus y caches): vive en el PC, no en GitHub
+resultados/tesis_modelos/pipeline/
+resultados/tesis_modelos/a13_pesos/
+resultados/tesis_modelos/unificado_pesos/
+resultados/tesis_modelos/pesos/
+resultados/tesis_modelos/armonizacion_comun/
+resultados/tesis_modelos/armonizacion_comun_prueba/
+resultados/tesis_modelos/codigo/
+resultados/tesis_corpus/v3/
+resultados/tesis_corpus/v3_ext_mandibula/
+*.parcial
+
+# Documentos que se quedan solo en el PC (decision del autor)
+documentos/informe/Informe_Final_InvestigacionII.*
+documentos/busqueda_datos/
+documentos/impactomaker_bitacoras.docx
+
+# Muestra de revision de zonas del OE4 (radiografias de terceros)
+documentos/oe4/revision_zonas/*.png
+
+# Ejemplos de cajas de mandibula del OE4 (radiografias de terceros)
+documentos/oe4/revision_cajas/*.png

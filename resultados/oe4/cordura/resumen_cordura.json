@@ -1,0 +1,820 @@
+{
+ "criterio": 0.5,
+ "semillas": [
+  2026,
+  2027,
+  2028
+ ],
+ "por_etapa": [
+  {
+   "tecnica": "gradcam",
+   "region": "cadera",
+   "etapa": 1,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.3341494976632917,
+   "ic95": [
+    0.25206218030698924,
+    0.38853635069450665
+   ],
+   "spearman_con_signo_mediana": 0.26394079517772356,
+   "ssim_mediana": 0.4794318574144333,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "cadera",
+   "etapa": 2,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.1126891659746311,
+   "ic95": [
+    0.09232273759771732,
+    0.13819513773446113
+   ],
+   "spearman_con_signo_mediana": 0.05008982587681245,
+   "ssim_mediana": 0.3323528887340341,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "cadera",
+   "etapa": 3,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.11865624791200113,
+   "ic95": [
+    0.09088708660074604,
+    0.1470871321264791
+   ],
+   "spearman_con_signo_mediana": 0.0034999345547807002,
+   "ssim_mediana": 0.2863383691453631,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "cadera",
+   "etapa": 4,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.1398956361067608,
+   "ic95": [
+    0.10337496403507017,
+    0.17679100273114345
+   ],
+   "spearman_con_signo_mediana": 0.08259694003931756,
+   "ssim_mediana": 0.2927047869352699,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "cadera",
+   "etapa": 5,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.18896528541479715,
+   "ic95": [
+    0.15703253870953304,
+    0.25337971003116877
+   ],
+   "spearman_con_signo_mediana": -0.18258232125589147,
+   "ssim_mediana": 0.32468643463655444,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "cadera",
+   "etapa": 6,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.2483725026639249,
+   "ic95": [
+    0.17061726618545703,
+    0.32475939435377943
+   ],
+   "spearman_con_signo_mediana": -0.1228345205263135,
+   "ssim_mediana": 0.29260567170437723,
+   "decision": "pasa"
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "mandibula",
+   "etapa": 1,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.3350177256250319,
+   "ic95": [
+    0.29698321742301,
+    0.3948020150997906
+   ],
+   "spearman_con_signo_mediana": 0.30233428701006704,
+   "ssim_mediana": 0.4125994770379494,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "mandibula",
+   "etapa": 2,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.12752643041188577,
+   "ic95": [
+    0.11335491166716291,
+    0.15343722849124758
+   ],
+   "spearman_con_signo_mediana": -0.06680543984893195,
+   "ssim_mediana": 0.27252414703114997,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "mandibula",
+   "etapa": 3,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.09081440417995776,
+   "ic95": [
+    0.06854970671352922,
+    0.12264107096574837
+   ],
+   "spearman_con_signo_mediana": -0.01798370056232365,
+   "ssim_mediana": 0.3202051672372142,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "mandibula",
+   "etapa": 4,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.1319157808890158,
+   "ic95": [
+    0.1116889907068049,
+    0.1467094965137158
+   ],
+   "spearman_con_signo_mediana": 0.08239451801186176,
+   "ssim_mediana": 0.34104150830309343,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "mandibula",
+   "etapa": 5,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.15852786805205016,
+   "ic95": [
+    0.1292943093393556,
+    0.19788078097306555
+   ],
+   "spearman_con_signo_mediana": -0.0980153045549624,
+   "ssim_mediana": 0.26585580837074513,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "mandibula",
+   "etapa": 6,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.21350517129873742,
+   "ic95": [
+    0.16320720176498063,
+    0.28000253489571514
+   ],
+   "spearman_con_signo_mediana": -0.11696331593075805,
+   "ssim_mediana": 0.27819774741134784,
+   "decision": "pasa"
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "rodilla",
+   "etapa": 1,
+   "radiografias": 28,
+   "sin_comparar": 0.06666666666666667,
+   "spearman_abs_mediana": 0.3293862353686121,
+   "ic95": [
+    0.2698470823097499,
+    0.3738569593454524
+   ],
+   "spearman_con_signo_mediana": 0.1278504009891102,
+   "ssim_mediana": 0.27486040044832827,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "rodilla",
+   "etapa": 2,
+   "radiografias": 28,
+   "sin_comparar": 0.06666666666666667,
+   "spearman_abs_mediana": 0.33795780497022476,
+   "ic95": [
+    0.28266233076756675,
+    0.4965514216805319
+   ],
+   "spearman_con_signo_mediana": -0.07475942117633941,
+   "ssim_mediana": 0.2700516605218924,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "rodilla",
+   "etapa": 3,
+   "radiografias": 28,
+   "sin_comparar": 0.06666666666666667,
+   "spearman_abs_mediana": 0.3650193691154474,
+   "ic95": [
+    0.24923661185254026,
+    0.4865321034440389
+   ],
+   "spearman_con_signo_mediana": 0.0787145474974439,
+   "ssim_mediana": 0.34181851129493934,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "rodilla",
+   "etapa": 4,
+   "radiografias": 28,
+   "sin_comparar": 0.06666666666666667,
+   "spearman_abs_mediana": 0.4411023921199088,
+   "ic95": [
+    0.3075743527422128,
+    0.5343381916893655
+   ],
+   "spearman_con_signo_mediana": 0.3092298102903015,
+   "ssim_mediana": 0.36571232985526625,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "rodilla",
+   "etapa": 5,
+   "radiografias": 28,
+   "sin_comparar": 0.6777777777777778,
+   "spearman_abs_mediana": 0.37453180180669987,
+   "ic95": [
+    0.24341308136798484,
+    0.4877934854617769
+   ],
+   "spearman_con_signo_mediana": -0.3700193738163883,
+   "ssim_mediana": 0.20943952321560316,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam",
+   "region": "rodilla",
+   "etapa": 6,
+   "radiografias": 28,
+   "sin_comparar": 0.06666666666666667,
+   "spearman_abs_mediana": 0.3256997035715917,
+   "ic95": [
+    0.231659887989709,
+    0.44059432797867704
+   ],
+   "spearman_con_signo_mediana": 0.147323215889124,
+   "ssim_mediana": 0.3475135799663207,
+   "decision": "pasa"
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "cadera",
+   "etapa": 1,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.9337325613447822,
+   "ic95": [
+    0.899174402443347,
+    0.952045963513062
+   ],
+   "spearman_con_signo_mediana": 0.930744423534388,
+   "ssim_mediana": 0.8398318948379242,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "cadera",
+   "etapa": 2,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.1628550588671184,
+   "ic95": [
+    0.14503586552006598,
+    0.19161963919862454
+   ],
+   "spearman_con_signo_mediana": 0.12561291826334334,
+   "ssim_mediana": 0.31249932421388993,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "cadera",
+   "etapa": 3,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.11683831722743142,
+   "ic95": [
+    0.10139662576703237,
+    0.13681338324665554
+   ],
+   "spearman_con_signo_mediana": -0.03268975023565045,
+   "ssim_mediana": 0.2897014629809481,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "cadera",
+   "etapa": 4,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.14234814585300187,
+   "ic95": [
+    0.12793915064771863,
+    0.16738969147238206
+   ],
+   "spearman_con_signo_mediana": 0.12518296985171762,
+   "ssim_mediana": 0.3169271918711014,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "cadera",
+   "etapa": 5,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.24919290390769183,
+   "ic95": [
+    0.19235584296348457,
+    0.3360527833397447
+   ],
+   "spearman_con_signo_mediana": -0.2644921906654605,
+   "ssim_mediana": 0.30648050186244,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "cadera",
+   "etapa": 6,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.20055851791870188,
+   "ic95": [
+    0.1708445889274325,
+    0.23244608047098447
+   ],
+   "spearman_con_signo_mediana": -0.08074872951565454,
+   "ssim_mediana": 0.33317038441283653,
+   "decision": "pasa"
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "mandibula",
+   "etapa": 1,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.9545604667112855,
+   "ic95": [
+    0.9341264573308982,
+    0.9661146027933211
+   ],
+   "spearman_con_signo_mediana": 0.952887428945702,
+   "ssim_mediana": 0.8933718395856278,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "mandibula",
+   "etapa": 2,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.1431335025504672,
+   "ic95": [
+    0.11796956739773451,
+    0.17645587274070673
+   ],
+   "spearman_con_signo_mediana": 0.01122906175874415,
+   "ssim_mediana": 0.30421201367541995,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "mandibula",
+   "etapa": 3,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.09753088564942283,
+   "ic95": [
+    0.07916533192068922,
+    0.1179861098304059
+   ],
+   "spearman_con_signo_mediana": -0.04908985582557695,
+   "ssim_mediana": 0.29627617172695875,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "mandibula",
+   "etapa": 4,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.16515180069547522,
+   "ic95": [
+    0.1420789677483853,
+    0.18374779231538224
+   ],
+   "spearman_con_signo_mediana": 0.1299258036394631,
+   "ssim_mediana": 0.30952121636138996,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "mandibula",
+   "etapa": 5,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.20859294251296512,
+   "ic95": [
+    0.1567520615076804,
+    0.2532431058656202
+   ],
+   "spearman_con_signo_mediana": -0.19999612088559654,
+   "ssim_mediana": 0.29433157514133446,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "mandibula",
+   "etapa": 6,
+   "radiografias": 30,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.11427931841299419,
+   "ic95": [
+    0.09336615965998776,
+    0.13867863927886756
+   ],
+   "spearman_con_signo_mediana": 0.0487668448938297,
+   "ssim_mediana": 0.3205737289287051,
+   "decision": "pasa"
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "rodilla",
+   "etapa": 1,
+   "radiografias": 29,
+   "sin_comparar": 0.03333333333333333,
+   "spearman_abs_mediana": 0.2938068680785312,
+   "ic95": [
+    0.2166714273836786,
+    0.37949759603194694
+   ],
+   "spearman_con_signo_mediana": -0.0035380289832485,
+   "ssim_mediana": 0.24125699641363593,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "rodilla",
+   "etapa": 2,
+   "radiografias": 29,
+   "sin_comparar": 0.03333333333333333,
+   "spearman_abs_mediana": 0.33655264886239156,
+   "ic95": [
+    0.2464939922744449,
+    0.4917960625979665
+   ],
+   "spearman_con_signo_mediana": -0.0294452629667933,
+   "ssim_mediana": 0.25651748951187786,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "rodilla",
+   "etapa": 3,
+   "radiografias": 29,
+   "sin_comparar": 0.03333333333333333,
+   "spearman_abs_mediana": 0.37260081277756907,
+   "ic95": [
+    0.2611546935274172,
+    0.44281124502322977
+   ],
+   "spearman_con_signo_mediana": 0.1010797112092233,
+   "ssim_mediana": 0.34318141659572987,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "rodilla",
+   "etapa": 4,
+   "radiografias": 29,
+   "sin_comparar": 0.03333333333333333,
+   "spearman_abs_mediana": 0.37948183320359835,
+   "ic95": [
+    0.27522566125465703,
+    0.43666843347969725
+   ],
+   "spearman_con_signo_mediana": 0.2492058095835733,
+   "ssim_mediana": 0.3504010194088633,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "rodilla",
+   "etapa": 5,
+   "radiografias": 29,
+   "sin_comparar": 0.6777777777777778,
+   "spearman_abs_mediana": 0.0831927977976412,
+   "ic95": [
+    0.0689065268143823,
+    0.116507495164054
+   ],
+   "spearman_con_signo_mediana": 0.0140948119537149,
+   "ssim_mediana": 0.315609448931557,
+   "decision": null
+  },
+  {
+   "tecnica": "gradcam_pp",
+   "region": "rodilla",
+   "etapa": 6,
+   "radiografias": 29,
+   "sin_comparar": 0.03333333333333333,
+   "spearman_abs_mediana": 0.29348431079416054,
+   "ic95": [
+    0.17499824151937615,
+    0.35332856425935644
+   ],
+   "spearman_con_signo_mediana": -0.0800371724374338,
+   "ssim_mediana": 0.28881055948576834,
+   "decision": "pasa"
+  },
+  {
+   "tecnica": "lime",
+   "region": "cadera",
+   "etapa": 1,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.2299458040682315,
+   "ic95": [
+    0.17802070561861208,
+    0.2925765252092497
+   ],
+   "spearman_con_signo_mediana": 0.05595978550956901,
+   "ssim_mediana": 0.328614774554213,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "cadera",
+   "etapa": 2,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.19516302233414518,
+   "ic95": [
+    0.10676193605830367,
+    0.23239525674718184
+   ],
+   "spearman_con_signo_mediana": 0.011096502491912002,
+   "ssim_mediana": 0.32203269432195536,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "cadera",
+   "etapa": 3,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.13509158842842817,
+   "ic95": [
+    0.10490091508585535,
+    0.18372326061351604
+   ],
+   "spearman_con_signo_mediana": -0.0241096436847495,
+   "ssim_mediana": 0.3729508866071259,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "cadera",
+   "etapa": 4,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.12328883325703033,
+   "ic95": [
+    0.09778292170706467,
+    0.16093549275959618
+   ],
+   "spearman_con_signo_mediana": -0.030378226465741003,
+   "ssim_mediana": 0.2986659009351599,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "cadera",
+   "etapa": 5,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.11397440409334335,
+   "ic95": [
+    0.08658078222182168,
+    0.1760383384293952
+   ],
+   "spearman_con_signo_mediana": 0.016346957735432502,
+   "ssim_mediana": 0.3566480121619542,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "cadera",
+   "etapa": 6,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.14112597653642384,
+   "ic95": [
+    0.097752205734202,
+    0.226404128549975
+   ],
+   "spearman_con_signo_mediana": 0.0888348136103905,
+   "ssim_mediana": 0.36425383083828755,
+   "decision": "pasa"
+  },
+  {
+   "tecnica": "lime",
+   "region": "mandibula",
+   "etapa": 1,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.24641124266397352,
+   "ic95": [
+    0.14760641549375866,
+    0.3531326820308971
+   ],
+   "spearman_con_signo_mediana": 0.1220173315607915,
+   "ssim_mediana": 0.36050380666794135,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "mandibula",
+   "etapa": 2,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.1712663787432875,
+   "ic95": [
+    0.1330980560455865,
+    0.18787240043800002
+   ],
+   "spearman_con_signo_mediana": -0.10043415182947,
+   "ssim_mediana": 0.2778341344968617,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "mandibula",
+   "etapa": 3,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.16396809207939753,
+   "ic95": [
+    0.0666910633595405,
+    0.2285591390071962
+   ],
+   "spearman_con_signo_mediana": 0.052885748074813506,
+   "ssim_mediana": 0.3066649205232822,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "mandibula",
+   "etapa": 4,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.14699152252656117,
+   "ic95": [
+    0.11557926138656967,
+    0.2128730514713397
+   ],
+   "spearman_con_signo_mediana": 0.010164574701723,
+   "ssim_mediana": 0.29605515326226634,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "mandibula",
+   "etapa": 5,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.22047971965198918,
+   "ic95": [
+    0.10320708781541933,
+    0.25865716695048135
+   ],
+   "spearman_con_signo_mediana": -0.061541899915953505,
+   "ssim_mediana": 0.255573179219217,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "mandibula",
+   "etapa": 6,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.22261297571242766,
+   "ic95": [
+    0.13627107910600736,
+    0.36235967853550505
+   ],
+   "spearman_con_signo_mediana": -0.0157998198169805,
+   "ssim_mediana": 0.28421533622736006,
+   "decision": "pasa"
+  },
+  {
+   "tecnica": "lime",
+   "region": "rodilla",
+   "etapa": 1,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.3234284422472667,
+   "ic95": [
+    0.2422229417185117,
+    0.42160615220558034
+   ],
+   "spearman_con_signo_mediana": 0.043137913078015004,
+   "ssim_mediana": 0.430702773992755,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "rodilla",
+   "etapa": 2,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.1975076126892905,
+   "ic95": [
+    0.15993571407665433,
+    0.276468834829723
+   ],
+   "spearman_con_signo_mediana": 0.0712895938646165,
+   "ssim_mediana": 0.42198199914494966,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "rodilla",
+   "etapa": 3,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.21003037275635733,
+   "ic95": [
+    0.07964745537548266,
+    0.499544646894859
+   ],
+   "spearman_con_signo_mediana": -0.042341840017181505,
+   "ssim_mediana": 0.35438751725833006,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "rodilla",
+   "etapa": 4,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.17405606579615152,
+   "ic95": [
+    0.09937308576459784,
+    0.43586247790023636
+   ],
+   "spearman_con_signo_mediana": 0.07303905335234451,
+   "ssim_mediana": 0.3231075756409072,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "rodilla",
+   "etapa": 5,
+   "radiografias": 10,
+   "sin_comparar": 0.0,
+   "spearman_abs_mediana": 0.17038092170670904,
+   "ic95": [
+    0.07384634243270267,
+    0.34400498970236976
+   ],
+   "spearman_con_signo_mediana": -0.057815027714328004,
+   "ssim_mediana": 0.250776993068043,
+   "decision": null
+  },
+  {
+   "tecnica": "lime",
+   "region": "rodilla",
+   "etapa": 6,
+   "radiografias": 10,
+   "sin_comparar": 0.03333333333333333,
+   "spearman_abs_mediana": 0.16977569066979117,
+   "ic95": [
+    0.09721673192673451,
+    0.3590849451157554
+   ],
+   "spearman_con_signo_mediana": -0.039359584364173,
+   "ssim_mediana": 0.38068153884527967,
+   "decision": "pasa"
+  }
+ ]
+}

@@ -26,7 +26,7 @@ mimetypes.add_type("image/webp", ".webp")
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(RAIZ, "src"))
 from pipeline.pipeline import Pipeline  # noqa: E402
-from pipeline.mapa_calor import gradcam  # noqa: E402
+from pipeline.mapa_calor import mapa_lime, mapas_cam  # noqa: E402
 
 EXTENSIONES = (".jpg", ".jpeg", ".png", ".dcm", ".dicom")
 TAMANO_MAXIMO = 50 * 1024 * 1024
@@ -70,8 +70,8 @@ def _limitar(peticion):
     cola.append(ahora)
 
 
-@app.post("/api/analizar")
-def analizar(peticion: Request, archivo: UploadFile = File(...)):
+def _recibir(peticion, archivo):
+    """(bytes, nombre) del archivo, con los limites de solicitudes, formato y tamano."""
     _limitar(peticion)
     if ESTADO["pipeline"] is None:
         raise HTTPException(503, "El servicio de análisis no está disponible en este momento.")
@@ -81,15 +81,20 @@ def analizar(peticion: Request, archivo: UploadFile = File(...)):
     datos = archivo.file.read(TAMANO_MAXIMO + 1)
     if len(datos) > TAMANO_MAXIMO:
         raise HTTPException(413, "El archivo pesa más de 50 MB. Sube uno más liviano.")
+    return datos, nombre
+
+
+@app.post("/api/analizar")
+def analizar(peticion: Request, archivo: UploadFile = File(...)):
+    datos, nombre = _recibir(peticion, archivo)
     t0 = time.time()
     try:
         with CANDADO:
             r = ESTADO["pipeline"].analizar(datos, nombre)
             r["ms"] = round(1000 * (time.time() - t0))     # tiempo del pipeline, sin el mapa de calor
             try:
-                # Mapa preliminar (no cambia el resultado); si falla, el resultado se entrega igual
-                if r.get("region") != "mandibula":
-                    r["mapa"] = gradcam(ESTADO["pipeline"], datos, nombre, r)
+                # Grad-CAM y Grad-CAM++ (no cambian el resultado); si fallan, el resultado se entrega igual
+                r["mapa"] = mapas_cam(ESTADO["pipeline"], datos, nombre, r)
             except Exception:
                 r["mapa"] = None
     except Exception:
@@ -97,6 +102,24 @@ def analizar(peticion: Request, archivo: UploadFile = File(...)):
     finally:
         del datos
     return r
+
+
+@app.post("/api/lime")
+def lime(peticion: Request, archivo: UploadFile = File(...)):
+    """LIME tarda varios segundos: la interfaz lo pide aparte, con la misma radiografia, porque la API no guarda imagenes."""
+    datos, nombre = _recibir(peticion, archivo)
+    try:
+        with CANDADO:
+            r = ESTADO["pipeline"].analizar(datos, nombre)
+            if r.get("estado") != "resultado":
+                raise HTTPException(400, "Esta imagen no tiene un resultado para explicar.")
+            return {"calor": mapa_lime(ESTADO["pipeline"], datos, nombre, r)}
+    except HTTPException:
+        raise
+    except Exception:
+        raise HTTPException(500, "No se pudo calcular el mapa de LIME. Inténtalo de nuevo.")
+    finally:
+        del datos
 
 
 @app.get("/{ruta:path}", include_in_schema=False)
