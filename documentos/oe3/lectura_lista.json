@@ -1,0 +1,14 @@
+{
+ "sha256_clave": "357366f3709d589eda6a3357058610262a979775a6172d4458b8622825bd3757",
+ "radiografias": 60,
+ "composicion": {
+  "cadera|fracatlas_cadera|0|original": 7,
+  "cadera|fracatlas_cadera|1|original": 3,
+  "cadera|pelvixnet_cadera|0|original": 8,
+  "cadera|pelvixnet_cadera|1|original": 12,
+  "rodilla|zenodo_rodilla|0|original": 9,
+  "rodilla|zenodo_rodilla|0|aumentada": 6,
+  "rodilla|zenodo_rodilla|1|original": 9,
+  "rodilla|zenodo_rodilla|1|aumentada": 6
+ }
+}

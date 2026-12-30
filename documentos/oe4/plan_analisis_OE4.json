@@ -137,7 +137,7 @@
    5
   ],
   "semilla": 2026,
-  "estado": "pendiente de especialistas"
+  "estado": "reemplazada por la enmienda 8"
  },
  "remuestreo": {
   "replicas": 2000,
@@ -373,6 +373,22 @@
     },
     "estabilidad_lime": "5 segmentos principales a favor de normal, semillas 2026 a 2030",
     "consecuencia": "sin cordura no se muestra en la interfaz"
+   }
+  },
+  {
+   "numero": 8,
+   "fecha": "2026-12-30",
+   "momento": "antes de la primera lectura de especialistas",
+   "plausibilidad": {
+    "reemplaza": "escala de 1 a 5",
+    "regiones": [
+     "rodilla",
+     "cadera"
+    ],
+    "radiografias_por_region": 30,
+    "medida": "enriquecimiento de Grad-CAM de hallazgo en las zonas del lector, respuestas con hallazgo",
+    "referencia": "mapas de las demas radiografias sobre las mismas zonas",
+    "mandibula": "sin calificar por el acuerdo de uso del dataset"
    }
   }
  ]

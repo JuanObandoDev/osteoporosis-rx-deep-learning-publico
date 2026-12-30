@@ -1,0 +1,336 @@
+/* Lectura a ciegas de los especialistas */
+.lectura {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: clamp(1rem, 3vh, 2rem) clamp(1rem, 3vw, 2.5rem);
+}
+.lectura-cabeza {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.2rem;
+  margin-bottom: 1rem;
+}
+.lectura-cabeza h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.1rem);
+}
+.lectura-cabeza h1:focus {
+  outline: none;
+}
+.lectura .boton-secundario {
+  min-height: 44px;
+  padding: 0.4rem 1rem;
+}
+.sesion {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0 0 0 auto;
+  font-weight: 700;
+}
+.nota-prueba {
+  padding: 0.6rem 0.9rem;
+  border-radius: 6px;
+  background: var(--aviso-fondo);
+  color: var(--aviso-texto);
+}
+.indicaciones {
+  margin: 0 0 1.6rem;
+  padding-left: 1.2rem;
+  max-width: 75ch;
+}
+.indicaciones li {
+  margin-bottom: 0.3rem;
+}
+.regiones-lectura {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 1.2rem;
+}
+.region-lectura,
+.cierre {
+  padding: 1.3rem;
+  border: 1px solid var(--borde-suave);
+  border-radius: 10px;
+  background: var(--superficie);
+}
+.tandas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+  gap: 0.6rem;
+  margin: 0 0 1.2rem;
+  padding: 0;
+  list-style: none;
+}
+.tandas button {
+  display: grid;
+  gap: 0.15rem;
+  width: 100%;
+  height: 100%;
+  min-height: 64px;
+  padding: 0.6rem 0.8rem;
+  font: inherit;
+  text-align: left;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  background: var(--superficie-2);
+  color: var(--tinta);
+  cursor: pointer;
+}
+.tandas button span {
+  font-size: 0.85rem;
+  color: var(--tinta-suave);
+}
+.tandas button.cerrada span {
+  color: var(--normal);
+}
+.tandas button:disabled {
+  border-style: dashed;
+  background: transparent;
+  color: var(--tinta-suave);
+  cursor: not-allowed;
+}
+.pasos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.pasos button {
+  min-width: 52px;
+  min-height: 44px;
+  font: inherit;
+  font-weight: 700;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  background: var(--superficie);
+  color: var(--tinta);
+  cursor: pointer;
+}
+.pasos button.hecha {
+  color: var(--normal);
+}
+.pasos button[aria-current] {
+  border-color: var(--primario);
+  background: var(--primario);
+  color: var(--sobre-primario);
+}
+.lector {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(300px, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.placa-ventana {
+  overflow: auto;
+  height: min(72vh, 760px);
+  display: grid;
+  background: #000;
+  border-radius: 8px;
+}
+.placa-lienzo {
+  position: relative;
+  margin: auto;
+  /* Cabe entera en la ventana con zoom 1 */
+  width: calc(min(100%, min(72vh, 760px) * var(--prop)) * var(--zoom));
+  aspect-ratio: var(--prop);
+}
+.placa-lienzo img,
+.placa-lienzo svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.placa-lienzo svg.marcando {
+  cursor: crosshair;
+  touch-action: none;
+}
+.placa-lienzo svg.moviendo {
+  cursor: grab;
+}
+.placa-lienzo circle {
+  fill: none;
+  vector-effect: non-scaling-stroke;
+}
+.placa-lienzo .zona-borde {
+  stroke: #000;
+  stroke-width: 5;
+}
+.placa-lienzo .zona-linea {
+  stroke: #ffd000;
+  stroke-width: 2.5;
+}
+.placa-lienzo g:focus-visible {
+  outline: none;
+}
+.placa-lienzo g:focus-visible .zona-linea {
+  stroke: #fff;
+  stroke-width: 4;
+}
+.placa-lienzo text {
+  fill: #ffd000;
+  stroke: #000;
+  paint-order: stroke;
+  text-anchor: middle;
+  dominant-baseline: central;
+  font-weight: 700;
+  pointer-events: none;
+  user-select: none;
+}
+.placa-controles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.1rem;
+  margin-top: 0.7rem;
+}
+.placa-controles button,
+.lista-zonas button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.3rem 0.8rem;
+  font: inherit;
+  font-weight: 700;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  background: var(--superficie);
+  color: var(--tinta);
+  cursor: pointer;
+}
+.placa-controles button[aria-pressed="true"] {
+  background: var(--primario);
+  border-color: var(--primario);
+  color: var(--sobre-primario);
+}
+.placa-controles button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.placa-controles label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.placa-controles input {
+  width: 110px;
+}
+.grupo-zoom {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.grupo-zoom output {
+  min-width: 3.6rem;
+  text-align: center;
+}
+.lector-preguntas {
+  display: grid;
+  gap: 1.1rem;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.lector-preguntas .pregunta {
+  margin: 0 0 0.4rem;
+  font-weight: 700;
+}
+.lectura .ayuda,
+.extremos {
+  margin: 0 0 0.5rem;
+  font-size: 0.92rem;
+  color: var(--tinta-suave);
+}
+.extremos {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.3rem 0 0;
+  max-width: none;
+}
+.opciones {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 0.5rem;
+}
+.opciones label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 48px;
+  font-weight: 700;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  background: var(--superficie-2);
+  cursor: pointer;
+}
+.opciones label:has(:checked) {
+  border-color: var(--primario);
+  background: var(--primario-suave);
+  box-shadow: inset 0 0 0 1px var(--primario);
+}
+.opciones.escala label {
+  gap: 0.25rem;
+}
+.casilla {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 44px;
+}
+.casilla input {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+.lista-zonas {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lista-zonas li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.lector textarea {
+  width: 100%;
+  padding: 0.6rem;
+  font: inherit;
+  font-weight: 400;
+  resize: vertical;
+  border: 1px solid var(--tinta-suave);
+  border-radius: 4px;
+  background: var(--superficie);
+  color: var(--tinta);
+}
+.lector .campo,
+.lector .error {
+  margin: 0;
+}
+@media (max-width: 860px) {
+  .lector {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .placa-ventana {
+    height: 56vh;
+  }
+  .placa-lienzo {
+    width: calc(min(100%, 56vh * var(--prop)) * var(--zoom));
+  }
+}
+.solo-lector {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

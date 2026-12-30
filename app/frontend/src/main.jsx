@@ -7,6 +7,7 @@ import "@fontsource/atkinson-hyperlegible/400.css";
 import "@fontsource/atkinson-hyperlegible/700.css";
 import "./index.css";
 import "./estructura.css";
+import "./lectura.css";
 import App from "./App.jsx";
 import { aplicarTemaInicial } from "./componentes/Tema.jsx";
 import { ProveedorIdioma } from "./idioma.jsx";

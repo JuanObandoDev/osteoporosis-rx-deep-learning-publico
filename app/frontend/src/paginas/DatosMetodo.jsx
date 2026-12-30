@@ -164,8 +164,8 @@ export default function DatosMetodo() {
         </li>
         <li>
           {t(
-            "La comparación con especialistas usa valores publicados; la lectura de especialistas propios está en pausa.",
-            "The comparison with specialists uses published values; reading by our own specialists is on hold.",
+            "La comparación con especialistas usa valores publicados; la lectura con especialistas propios, en rodilla y cadera, aún no se ha hecho.",
+            "The comparison with specialists uses published values; reading by our own specialists, for knee and hip, has not been done yet.",
           )}
         </li>
       </ul>

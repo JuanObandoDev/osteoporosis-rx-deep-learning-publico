@@ -667,6 +667,7 @@ body {
 @media (max-width: 860px) {
   .marco {
     grid-template-columns: minmax(0, 1fr);
+    align-content: start;
   }
   .barra-movil {
     display: flex;

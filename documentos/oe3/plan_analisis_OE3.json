@@ -1,6 +1,6 @@
 {
- "version": 1,
- "fecha": "2026-11-12",
+ "version": 3,
+ "fecha": "2026-12-30",
  "configuracion": [
   {
    "posicion": "Capa 1",
@@ -175,6 +175,36 @@
    "fecha": "2026-11-20",
    "cambio": "Referencia principal de rodilla: C25 (columna) -> C28 (Xie 2024, seis radiologos en radiografia de rodilla; binario calculado de las matrices publicadas). Rodilla sigue fuera de Holm.",
    "momento": "posterior a conocer los resultados de prueba; el veredicto con C25 ya era no inferior"
+  },
+  {
+   "version": 3,
+   "fecha": "2026-12-30",
+   "momento": "antes de la primera lectura; despues de los resultados de prueba",
+   "cambio": "Lectura con especialistas propios en rodilla y cadera; mandibula no se lee por el acuerdo de uso del dataset",
+   "lectura": {
+    "por_region": 30,
+    "normales": 15,
+    "hallazgo": 15,
+    "tandas": 6,
+    "tamano_tanda": 5,
+    "semilla": 2026,
+    "rodilla": {
+     "originales_por_clase": 9,
+     "aumentadas_por_clase": 6
+    },
+    "cadera": {
+     "pelvixnet_cadera": {
+      "0": 8,
+      "1": 12
+     },
+     "fracatlas_cadera": {
+      "0": 7,
+      "1": 3
+     }
+    },
+    "analisis": "descriptivo",
+    "remuestreo": 2000
+   }
   }
  ]
 }

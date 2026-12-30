@@ -38,8 +38,8 @@ Repetir LIME con varias semillas y medir cuánto coinciden las tres técnicas en
 - Tapar la zona más activa y medir cuánto cambia la predicción frente a tapar una zona al azar.
 
 ## Actividad 7 — Plausibilidad clínica
-Uno o varios especialistas califican una muestra de mapas de 1 a 5. **Pendiente hasta conseguir
-especialistas.**
+Los especialistas marcan a ciegas las zonas que los llevaron a decidir, en la misma lectura del OE3, y se mide cuánto coinciden
+con los mapas (Enmienda 8). Rodilla y cadera. **Pendiente hasta conseguir especialistas.**
 
 ## Actividad 8 — Síntesis y despliegue
 Resumen por región, limitaciones y mapas en la interfaz, solo con las técnicas que pasen las pruebas de cordura.

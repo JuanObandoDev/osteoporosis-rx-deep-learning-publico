@@ -129,6 +129,8 @@ especialista.
 
 ## 8. Plausibilidad clínica
 
+> La Enmienda 8 reemplaza la calificación de 1 a 5 por las zonas que marca el especialista, en rodilla y cadera.
+
 - **Muestra:** 30 radiografías por región (90), estratificadas por resultado (acierto o error) y clase, semilla 2026.
 - **Qué ve el lector:** la radiografía y su mapa de la técnica principal, en orden aleatorio, sin la etiqueta real ni si
   el modelo acertó.
@@ -254,3 +256,17 @@ modelo eligió, también cuando es «sin hallazgo». Hasta ahora solo se evaluar
    lectura usa la mediana de la diferencia; se reporta también la media.
 4. **Estabilidad de LIME.** Jaccard de los 5 segmentos principales a favor de normal, con las explicaciones de la Actividad 4.
 5. **Consecuencia.** Una técnica que no pase la cordura en una región no muestra su mapa de normal en la interfaz.
+
+**Enmienda 8 (30 de diciembre de 2026), antes de la primera lectura de especialistas.** Reemplaza la calificación de 1 a 5 de la sección 8.
+
+1. **Una sola lectura a ciegas.** El especialista marca las zonas que lo llevaron a decidir, en la misma lectura del OE3 (Enmienda 2 de ese plan), y
+   nunca ve el mapa. Así el mapa no influye en su respuesta. Es una medida de coincidencia, no la opinión del especialista sobre el mapa.
+2. **Regiones.** Rodilla y cadera, 30 radiografías cada una. Mandíbula queda sin calificar y se declara: el acuerdo de uso de su dataset no permite dar
+   acceso a terceros.
+3. **Medida principal.** Grad-CAM de hallazgo frente a las zonas marcadas, en las radiografías donde el lector ve un hallazgo: enriquecimiento
+   (proporción del calor dentro de las zonas dividida por la proporción del área que ocupan), mediana por lector y región, IC95 por remuestreo de
+   radiografías.
+4. **Referencia.** El mapa de las demás radiografías de la misma región sobre las mismas zonas, como en la Actividad 5. También se reporta si el punto
+   más activo cae dentro de una zona. Grad-CAM++ y LIME son secundarios.
+5. **Zonas en respuestas «sin hallazgo».** Son opcionales y solo se describen.
+6. **Lectura descriptiva.** Los mapas vacíos se cuentan y no entran al enriquecimiento.

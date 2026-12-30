@@ -7,6 +7,7 @@ Arranque (desde la raiz del repositorio; la interfaz compilada se sirve en la mi
     npm --prefix app/frontend run build
     .venv_gpu\\Scripts\\python.exe -m uvicorn app.backend.main:app --port 8000
 """
+import json
 import mimetypes
 import os
 import sys
@@ -18,13 +19,14 @@ from collections import defaultdict, deque
 
 from fastapi import FastAPI, File, HTTPException, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, JSONResponse
 
 # Windows no siempre registra .webp: sin esto la portada se serviría como application/octet-stream
 mimetypes.add_type("image/webp", ".webp")
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(RAIZ, "src"))
+from app.backend.lectura import api as api_lectura, es_local  # noqa: E402
 from pipeline.pipeline import Pipeline  # noqa: E402
 from pipeline.mapa_calor import mapa_lime, mapas_cam  # noqa: E402
 
@@ -49,6 +51,7 @@ async def ciclo(_app):
 app = FastAPI(title="Pipeline de radiografias", lifespan=ciclo)
 app.add_middleware(CORSMiddleware, allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
                    allow_methods=["GET", "POST"], allow_headers=["*"])
+app.include_router(api_lectura)
 
 
 @app.get("/api/salud")
@@ -123,12 +126,20 @@ def lime(peticion: Request, archivo: UploadFile = File(...)):
 
 
 @app.get("/{ruta:path}", include_in_schema=False)
-def interfaz(ruta: str):
+def interfaz(ruta: str, peticion: Request):
     """Entrega la interfaz compilada; las rutas de la aplicacion (p. ej. /especialistas) devuelven index.html."""
     if ruta.startswith("api/"):
         raise HTTPException(404, "Ruta no encontrada.")
     archivo = os.path.realpath(os.path.join(INTERFAZ, ruta))
     if ruta and archivo.startswith(os.path.realpath(INTERFAZ) + os.sep) and os.path.isfile(archivo):
+        # Fuera de este PC no se entregan los ejemplos de mandibula: su dataset no permite dar acceso a terceros
+        partes = os.path.relpath(archivo, os.path.realpath(INTERFAZ)).lower().split(os.sep)
+        if partes[0] == "ejemplos" and not es_local(peticion):
+            if "mandibula" in partes[-1]:
+                raise HTTPException(404, "Ejemplo no disponible.")
+            if partes[-1] == "banco.json":
+                with open(archivo, encoding="utf-8") as f:
+                    return JSONResponse({k: v for k, v in json.load(f).items() if not k.startswith("mandibula")})
         return FileResponse(archivo)
     indice = os.path.join(INTERFAZ, "index.html")
     if not os.path.exists(indice):

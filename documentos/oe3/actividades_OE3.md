@@ -116,6 +116,9 @@ Escribir y versionar el plan **antes** de calcular cualquier métrica de prueba.
 
 ## Actividad 9 — Diseño y preparación de la lectura de especialistas
 
+> **Actualización, 30 de diciembre de 2026:** el diseño quedó en la Enmienda 2 del plan de análisis (rodilla y cadera, 30 radiografías por
+> región, la misma lista para todos). La página de lectura está en la interfaz, sección Especialistas.
+
 > **En pausa:** sin respuesta de David hasta ahora. Las actividades 9 y 10 se retoman si hay un lector disponible; mientras
 > tanto, la comparación con especialistas se hace con la literatura (Actividad 8).
 

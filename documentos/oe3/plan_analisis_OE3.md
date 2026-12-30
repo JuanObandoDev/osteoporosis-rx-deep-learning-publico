@@ -143,3 +143,31 @@ nosotros a partir de las matrices publicadas (los lectores clasificaron en tres 
 
 C28: H. Xie et al., «A few-shot learning framework for the diagnosis of osteopenia and osteoporosis using knee X-ray
 images», J. Int. Med. Res., vol. 52, n.º 9, 2024, doi: 10.1177/03000605241274576 (tablas 1 a 3).
+
+## 8. Enmienda 2: lectura con especialistas propios (versión 3, 30 de diciembre de 2026)
+
+Se anota **antes de la primera lectura** y después de conocer los resultados de la prueba. No cambia modelos, umbrales ni resultados.
+
+**Regiones.** Rodilla y cadera. **La mandíbula no se lee:** el acuerdo de uso del dataset de Cluj-Napoca no permite dar acceso a terceros. Se
+declara como limitación y su comparación queda con la literatura (Actividad 8).
+
+**Radiografías.** 30 por región de la prueba interna, 15 normales y 15 con hallazgo, una por grupo de partición, semilla 2026. Se sortean sin
+mirar la predicción del modelo. La lista es la misma para todos los lectores y va en 6 tandas de 5; el orden dentro de la tanda cambia por lector.
+- **Rodilla:** en cada clase, 9 originales y 6 copias aumentadas por el dataset, porque solo hay 9 originales con hallazgo. Las originales van
+  primero. Todas miden 224 × 224, como las publica el dataset.
+- **Cadera:** 12 fracturas de PelviXNet y 3 de FracAtlas; 8 normales de PelviXNet (todas) y 7 de FracAtlas. «Hallazgo» es fractura de cadera o de
+  pelvis, como en la etiqueta del corpus.
+
+**Qué responde el lector.** Hallazgo sí o no, confianza de 1 a 5, si la calidad limita la lectura y las zonas que lo llevaron a decidir (obligatorias
+si responde sí). No ve la etiqueta, la fuente, la predicción ni el mapa. Puede declarar que una región no es de su área. Una tanda cerrada no se cambia
+y solo las tandas cerradas entran al análisis. Las cuentas de prueba no entran.
+
+**Análisis.**
+- **Lectores entre sí:** acuerdo y kappa sobre las radiografías leídas por todos (Cohen con dos lectores, Fleiss con tres o más), IC95 por
+  remuestreo de radiografías, por región.
+- **Modelo y cada lector:** sensibilidad y especificidad frente a la etiqueta con intervalo de Wilson, McNemar exacto sobre los aciertos y kappa entre
+  ambos. El modelo usa las decisiones del OE3.
+- **Lectura descriptiva.** Con 30 radiografías por región no se prueba la no inferioridad. En una simulación con un kappa real de 0,70 y tres
+  lectores, el estimado cae entre 0,50 y 0,87.
+
+**Limitaciones previstas.** Baja resolución en rodilla, prevalencia fijada en 50 %, pocos lectores y lectura en la pantalla de cada uno.

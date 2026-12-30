@@ -29,9 +29,12 @@ export function validarArchivo(archivo) {
   return null;
 }
 
-// Radiografías del corpus para probar la interfaz: banco de imágenes de la partición de PRUEBA (corpus v3), que el
+// Radiografías del corpus para probar la interfaz: banco de imágenes de PRUEBA (corpus v3; rodilla, prueba externa), que el
 // modelo no vio en el entrenamiento (scripts/30_interfaz_datos/exportar_ejemplos.py). Cada vez que se elige un caso
 // se toma una al azar. El nombre indica la etiqueta del dataset, no el resultado del modelo: puede no coincidir.
+// Fuera de este PC no se muestran los de mandíbula: su dataset no permite dar acceso a terceros (el servidor tampoco los entrega).
+const EN_ESTE_PC = ["localhost", "127.0.0.1"].includes(location.hostname);
+
 export const CASOS_DE_EJEMPLO = [
   {
     id: "rodilla_hallazgo",
@@ -81,7 +84,7 @@ export const CASOS_DE_EJEMPLO = [
     nombreEn: "Region not available (another body part)",
     imagen: "region.png",
   },
-];
+].filter((c) => EN_ESTE_PC || !c.id.startsWith("mandibula"));
 
 let banco = null;
 const ultima = {};
