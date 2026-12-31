@@ -66,8 +66,20 @@ def coincide(clave, guardada):
 NADIE = cifrar(secrets.token_hex(8))      # para tardar lo mismo cuando el usuario no existe
 
 
+EN_LA_NUBE = "K_SERVICE" in os.environ     # Cloud Run siempre define esta variable
+
+
+def ip_cliente(peticion):
+    """IP real de la persona: Cloud Run la agrega al final de X-Forwarded-For; el tunel de Cloudflare, en CF-Connecting-IP."""
+    if EN_LA_NUBE:
+        return (peticion.headers.get("x-forwarded-for") or "?").split(",")[-1].strip()
+    return peticion.headers.get("cf-connecting-ip") or (peticion.client.host if peticion.client else "?")
+
+
 def es_local(peticion):
     """Verdadero solo si se abre en este PC; por el tunel de Cloudflare el host y las cabeceras son otros."""
+    if EN_LA_NUBE:
+        return False
     host = (peticion.headers.get("host") or "").rsplit(":", 1)[0]
     return host in ("localhost", "127.0.0.1") and "cf-connecting-ip" not in peticion.headers and "cf-ray" not in peticion.headers
 
@@ -144,7 +156,7 @@ api = APIRouter(prefix="/api/lectura")
 
 @api.post("/entrar")
 def entrar(d: Ingreso, peticion: Request, salida: Response):
-    ip = peticion.headers.get("cf-connecting-ip") or (peticion.client.host if peticion.client else "?")
+    ip = ip_cliente(peticion)
     cola, t = FALLIDOS[ip], time.time()
     while cola and t - cola[0] > VENTANA_INTENTOS:
         cola.popleft()

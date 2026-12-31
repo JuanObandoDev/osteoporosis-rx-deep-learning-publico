@@ -20,6 +20,7 @@ import entrenamiento as ent  # noqa: E402
 from pipeline import preprocesamiento as pre  # noqa: E402
 
 SEGMENTOS, MUESTRAS, SEMILLA, LOTE = 50, 1000, 2026, 32
+LOTE_CPU = 4       # sin GPU: mismas muestras, en grupos pequenos para gastar menos memoria
 # Escala de color igual a la de la interfaz (--calor): azul, verde, amarillo, rojo
 _PARADAS = np.array([0, .42, .72, 1.0])
 _COLORES = np.array([[0x15, 0x64, 0xff], [0x17, 0xc9, 0xa0], [0xff, 0xd0, 0x00], [0xff, 0x3b, 0x1f]], float)
@@ -96,8 +97,9 @@ def mapa_cam(rejilla, caja):
     return m[y0:y1, x0:x1]
 
 
-def pesos_lime(modelo, arq, cuadro, caja):
-    """(segmentos, pesos con signo hacia hallazgo). Las perturbaciones se arman en la GPU; lo demas es el paquete lime."""
+def pesos_lime(modelo, arq, cuadro, caja, avance=None):
+    """(segmentos, pesos con signo hacia hallazgo). Las perturbaciones se arman en la GPU; lo demas es el paquete lime.
+    avance(fraccion) se llama tras cada grupo; si lanza una excepcion, el calculo se detiene."""
     from lime import lime_image
     from skimage.segmentation import slic
     y0, y1, x0, x1 = caja
@@ -105,6 +107,12 @@ def pesos_lime(modelo, arq, cuadro, caja):
     s = slic(np.repeat(img[..., None], 3, 2), n_segments=SEGMENTOS, compactness=10, sigma=1, start_label=0, channel_axis=-1)
     seg = np.unique(s, return_inverse=True)[1].reshape(s.shape)
     base = torch.from_numpy(cuadro.copy()).to(ent.DEVICE)
+    cpu = ent.DEVICE.type == "cpu"
+    lote = LOTE_CPU if cpu else LOTE
+    # Sin GPU, EfficientNet va mas rapido con los canales al final (solo cambia el orden de los datos en memoria)
+    orden = torch.channels_last if cpu and arq.startswith("efficientnet") else torch.preserve_format
+    if orden is torch.channels_last:
+        modelo = modelo.to(memory_format=orden)
 
     class Explicador(lime_image.LimeImageExplainer):
         @torch.inference_mode()
@@ -115,16 +123,18 @@ def pesos_lime(modelo, arq, cuadro, caja):
             g = lambda a: torch.from_numpy(np.ascontiguousarray(a)).to(ent.DEVICE)
             im, fu, sg, d = g(image[..., 0]), g(fudged_image[..., 0]), g(segments.astype(np.int64)), g(datos.astype(bool))
             z = []
-            for k in range(0, num_samples, LOTE):
-                b = d[k:k + LOTE]
+            for k in range(0, num_samples, lote):
+                b = d[k:k + lote]
                 x = base.expand(len(b), -1, -1).clone()
                 x[:, y0:y1, x0:x1] = torch.where(b[:, sg], im, fu)
-                e = ent.entrada(x, arq)
+                e = ent.entrada(x, arq).to(memory_format=orden)
                 with torch.autocast(ent.DEVICE.type, dtype=torch.float16, enabled=ent.DEVICE.type == "cuda"):
                     r = modelo(e).float()
                 if not torch.isfinite(r).all():
                     r = modelo(e).float()
                 z.append(r[:, 1] - r[:, 0])
+                if avance:
+                    avance(min(1.0, (k + lote) / num_samples))
             z = torch.cat(z).cpu().numpy()
             return datos, np.c_[-z, z]
 
@@ -180,8 +190,8 @@ def mapas_cam(pipeline, origen, nombre, resultado):
             "calores": {"gradcam": _pintar(mapa_cam(gc, caja), True), "gradcam_pp": _pintar(mapa_cam(pp, caja), True)}}
 
 
-def mapa_lime(pipeline, origen, nombre, resultado):
+def mapa_lime(pipeline, origen, nombre, resultado, avance=None):
     """Calor de LIME (PNG) para la clase elegida, o None si no hay evidencia a favor."""
     modelo, arq, cuadro, caja, signo = _preparar(pipeline, origen, nombre, resultado)
-    seg, w = pesos_lime(modelo, arq, cuadro, caja)
+    seg, w = pesos_lime(modelo, arq, cuadro, caja, avance)
     return _pintar(np.maximum(signo * w, 0)[seg], False)

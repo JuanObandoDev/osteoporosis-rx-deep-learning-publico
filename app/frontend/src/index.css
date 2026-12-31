@@ -550,6 +550,10 @@ p {
 .espera-mapa {
   color: var(--tinta-suave);
 }
+.espera-mapa progress {
+  width: 100%;
+  margin: 0.35rem 0 0.6rem;
+}
 .imagen-marco .mapa-segmentos {
   image-rendering: pixelated;
 }

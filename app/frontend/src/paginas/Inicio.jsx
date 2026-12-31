@@ -27,6 +27,7 @@ export default function Inicio() {
   const [mapa, setMapa] = useState(null);
   const [lime, setLime] = useState(SIN_LIME);
   const turno = useRef(0); // descarta un LIME que llega cuando ya se cambió de radiografía
+  const cancelarLime = useRef(null);
   const [opacidad, setOpacidad] = useState(0.6);
 
   useEffect(
@@ -35,6 +36,9 @@ export default function Inicio() {
     },
     [urlImagen],
   );
+
+  // Al salir de la página se cancela el LIME en curso
+  useEffect(() => () => cancelarLime.current?.abort(), []);
 
   // En pantallas angostas el panel queda debajo del visor: al terminar el análisis se lleva a la vista
   const panel = useRef(null);
@@ -56,6 +60,7 @@ export default function Inicio() {
 
   const limpiarMapas = () => {
     turno.current += 1;
+    cancelarLime.current?.abort();
     setMapa(null);
     setLime(SIN_LIME);
   };
@@ -65,9 +70,19 @@ export default function Inicio() {
     setMapa(id);
     if (id !== "lime" || ["cargando", "listo"].includes(lime.estado)) return;
     const mio = turno.current;
+    const inicio = Date.now();
+    cancelarLime.current = new AbortController();
     setLime({ estado: "cargando", calor: null });
     try {
-      const calor = await calcularLime(archivo);
+      const calor = await calcularLime(
+        archivo,
+        (avance) => {
+          if (mio !== turno.current) return;
+          const restan = (((Date.now() - inicio) / 1000) * (1 - avance)) / avance;
+          setLime({ estado: "cargando", calor: null, avance, restan });
+        },
+        cancelarLime.current.signal,
+      );
       if (mio === turno.current) setLime({ estado: "listo", calor });
     } catch (e) {
       if (mio === turno.current)

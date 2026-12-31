@@ -128,6 +128,41 @@ function Aviso({ titulo, children, onReiniciar }) {
   );
 }
 
+// Sin tarjeta gráfica LIME puede tardar varios minutos: muestra el avance y lo que falta
+function EsperaLime({ avance = 0, restan }) {
+  const t = useT();
+  const minutos = Math.round(restan / 60);
+  return (
+    <div className="espera-mapa">
+      <p>
+        {t(
+          "Calculando LIME: el modelo revisa 1 000 versiones de la radiografía.",
+          "Computing LIME: the model checks 1,000 versions of the radiograph.",
+        )}{" "}
+        {avance < 0.02
+          ? t("Puede tardar varios minutos.", "It may take several minutes.")
+          : minutos >= 1
+            ? t(
+                `Faltan cerca de ${minutos} min.`,
+                `About ${minutos} min left.`,
+              )
+            : t("Falta menos de un minuto.", "Less than a minute left.")}
+      </p>
+      <progress
+        max="1"
+        value={avance}
+        aria-label={t("Avance de LIME", "LIME progress")}
+      />
+      <p>
+        {t(
+          "Mientras tanto puedes ver los otros mapas. Si cambias de radiografía, se cancela.",
+          "Meanwhile you can view the other maps. If you change the radiograph, it is canceled.",
+        )}
+      </p>
+    </div>
+  );
+}
+
 export default function Resultado({
   respuesta,
   hayImagen,
@@ -277,12 +312,7 @@ export default function Resultado({
           </div>
           <div role="status">
             {mapa === "lime" && lime.estado === "cargando" && (
-              <p className="espera-mapa">
-                {t(
-                  "Calculando LIME: el modelo revisa 1 000 versiones de la radiografía. Tarda unos segundos.",
-                  "Computing LIME: the model checks 1,000 versions of the radiograph. It takes a few seconds.",
-                )}
-              </p>
+              <EsperaLime avance={lime.avance} restan={lime.restan} />
             )}
             {mapa === "lime" && lime.estado === "error" && (
               <p className="error">{lime.mensaje}</p>

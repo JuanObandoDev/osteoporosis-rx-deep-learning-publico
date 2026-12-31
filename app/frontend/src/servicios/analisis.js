@@ -116,7 +116,8 @@ export async function cargarImagenDeEjemplo(caso) {
   return new File([await respuesta.blob()], `${caso.id}.png`, { type: tipo });
 }
 
-async function enviar(ruta, archivo) {
+// alAvanzar: para respuestas largas que llegan en varias líneas JSON; recibe cada una y la última es el resultado
+async function enviar(ruta, archivo, { alAvanzar, signal } = {}) {
   const formulario = new FormData();
   formulario.append("archivo", archivo);
   const sinConexion = tx(
@@ -128,9 +129,34 @@ async function enviar(ruta, archivo) {
     respuesta = await fetch(ruta, {
       method: "POST",
       body: formulario,
+      signal,
     });
   } catch {
     throw new Error(sinConexion);
+  }
+  if (respuesta.ok && alAvanzar) {
+    const lector = respuesta.body
+      .pipeThrough(new TextDecoderStream())
+      .getReader();
+    let texto = "";
+    let ultimo = {};
+    try {
+      for (;;) {
+        const { value, done } = await lector.read();
+        if (done) break;
+        const lineas = (texto + value).split("\n");
+        texto = lineas.pop();
+        for (const linea of lineas) {
+          ultimo = JSON.parse(linea);
+          alAvanzar(ultimo);
+        }
+      }
+    } catch {
+      throw new Error(sinConexion);
+    }
+    if (ultimo.error) throw new Error(ultimo.error);
+    if (!("calor" in ultimo)) throw new Error(sinConexion);
+    return ultimo;
   }
   const datos = await respuesta.json().catch(() => ({}));
   if (!respuesta.ok) {
@@ -151,5 +177,11 @@ export const analizarRadiografia = (archivo) =>
   enviar("/api/analizar", archivo);
 
 // Imagen del mapa, o null si LIME no encontró zonas a favor del resultado
-export const calcularLime = async (archivo) =>
-  (await enviar("/api/lime", archivo)).calor;
+// alAvanzar recibe la fracción calculada (0 a 1); signal lo cancela y el servidor deja de calcular
+export const calcularLime = async (archivo, alAvanzar, signal) =>
+  (
+    await enviar("/api/lime", archivo, {
+      alAvanzar: (x) => "avance" in x && alAvanzar(x.avance),
+      signal,
+    })
+  ).calor;

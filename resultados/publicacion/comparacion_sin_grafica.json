@@ -1,0 +1,117 @@
+{
+ "radiografias": 938,
+ "cambian_de_destino": 0,
+ "cambian_de_region": 0,
+ "dif_maxima_capa1": 0.32517172346420287,
+ "capa3": {
+  "cadera | prueba": {
+   "n": 54,
+   "cambian": 2,
+   "dif_mediana": 0.00018640448979559068,
+   "dif_maxima": 0.08242100477218622,
+   "sensibilidad": [
+    1.0,
+    1.0
+   ],
+   "especificidad": [
+    0.7941,
+    0.7941
+   ]
+  },
+  "mandibula | prueba": {
+   "n": 123,
+   "cambian": 2,
+   "dif_mediana": 2.1815299987681946e-05,
+   "dif_maxima": 0.06791412830352783,
+   "sensibilidad": [
+    0.7965,
+    0.7965
+   ],
+   "especificidad": [
+    0.5,
+    0.5
+   ]
+  },
+  "mandibula | prueba_externa": {
+   "n": 112,
+   "cambian": 0,
+   "dif_mediana": 7.700920104974918e-05,
+   "dif_maxima": 0.055388033390045166,
+   "sensibilidad": [
+    0.6729,
+    0.6729
+   ],
+   "especificidad": [
+    0.2,
+    0.2
+   ]
+  },
+  "rodilla | prueba": {
+   "n": 182,
+   "cambian": 0,
+   "dif_mediana": 3.5295961423818236e-06,
+   "dif_maxima": 0.007206380367278997,
+   "sensibilidad": [
+    0.9346,
+    0.9346
+   ],
+   "especificidad": [
+    0.7867,
+    0.7867
+   ]
+  },
+  "rodilla | prueba_externa": {
+   "n": 150,
+   "cambian": 0,
+   "dif_mediana": 6.774067878728696e-05,
+   "dif_maxima": 0.005066663026809637,
+   "sensibilidad": [
+    0.8455,
+    0.8455
+   ],
+   "especificidad": [
+    0.3333,
+    0.3333
+   ]
+  }
+ },
+ "cambios_capa3": [
+  {
+   "clave": "fracatlas_cadera::ds_fracatlas/FracAtlas/images/Non_fractured/IMG0000323.jpg",
+   "region": "cadera",
+   "particion": "prueba",
+   "hallazgo_dataset": "0",
+   "p_oe3": 0.05883,
+   "p_sin_grafica": 0.10569,
+   "umbral": 0.10186
+  },
+  {
+   "clave": "pelvixnet_cadera::ds_pelvixnet/pxr-150/images_all/normal789.png",
+   "region": "cadera",
+   "particion": "prueba",
+   "hallazgo_dataset": "0",
+   "p_oe3": 0.11457,
+   "p_sin_grafica": 0.10173,
+   "umbral": 0.10186
+  },
+  {
+   "clave": "cluj_mandibula::train/images/33.jpg",
+   "region": "mandibula",
+   "particion": "prueba",
+   "hallazgo_dataset": "1",
+   "p_oe3": 0.9969,
+   "p_sin_grafica": 0.99657,
+   "umbral": 0.99676
+  },
+  {
+   "clave": "cluj_mandibula::valid/images/610.jpg",
+   "region": "mandibula",
+   "particion": "prueba",
+   "hallazgo_dataset": "1",
+   "p_oe3": 0.99646,
+   "p_sin_grafica": 0.99684,
+   "umbral": 0.99676
+  }
+ ],
+ "cambios_destino": []
+}
